@@ -11,7 +11,7 @@ Creates a new Workflow.  Upon success a [Json][1] representation of the Workflow
 ##### Method: `POST`   
 ##### Path: `/rest/workflows`
 ##### Content-Type: `application/json`
-##### Return: `[Json][1] representation of Workflow with id set`
+##### Return: `Json representation of Workflow with id set` [Example Json][1]
 ##### Error: `Returns 500 Internal Service Error`
 
 Example **CURL** call:
