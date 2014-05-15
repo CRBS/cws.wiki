@@ -31,12 +31,12 @@ https://crbsworkflow.appspot.com/rest/workflows
 Use the following **GET** call to get a single Workflow
 
 ##### Method: `GET`   
-##### Path: `/rest/workflow/<WORKFLOW ID>`  WORKFLOW ID -- is a number ie 234234
+##### Path: `/rest/workflow/<WORKFLOW ID>`
 ##### Content-Type: `application/json`
-##### Return: `Json representation of Workflow with id set` [Example return][1]
+##### Return: `Json representation of Workflow` [Example return][1]
 ##### Error: `Returns 500 Internal Service Error`
 
-```
+``` bash
 curl -X GET \ 
 https://crbsworkflow.appspot.com/rest/workflows/1
 ```
