@@ -15,8 +15,11 @@ Path:
 ##### `/rest/workflows`
 
 Content-Type:
+##### `application/json`
 
-###### `application/json`
+Return:
+
+##### `Json representation of Workflow with id set`
 
 
 Example **CURL** call:
