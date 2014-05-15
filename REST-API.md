@@ -1,9 +1,12 @@
+1: (/CAMERA/cws/wiki/Workflow-Json)
 # REST API
 
 The CRBS Workflow Service REST API provides methods to create workflows and tasks as well as obtain a list of those objects.
 
 
 ## Create a Workflow
+
+To create a new Workflow in CWS simply invoke a **POST** call on **/rest/workflows** with 
 
 Method:
 ### `POST`   
