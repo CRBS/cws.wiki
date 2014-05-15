@@ -26,7 +26,7 @@ https://crbsworkflow.appspot.com/rest/workflows
 Obtains a single Workflow
 
 ##### Method: `GET`   
-##### Path: `/rest/workflow/<WORKFLOW ID>`
+##### Path: `/rest/workflows/<WORKFLOW ID>`
 ##### Content-Type: `application/json`
 ##### Return: `Json representation of Workflow` [Example return][1]
 ##### Error: `Returns 500 Internal Service Error`
@@ -42,57 +42,19 @@ https://crbsworkflow.appspot.com/rest/workflows/1
 
 ## Get a list of Workflows
 
-```
-curl -X GET https://crbsworkflow.appspot.com/rest/workflows
-```
+Gets a list of Workflows in [Json][1] format.  
 
-``` JSON
-[{
-  "id" : 10,
-  "name" : "workflowname",
-  "createDate" : 1400194264631,
-  "version" : 2,
-  "description" : "Contains description of workflow displayable to the user",
-  "releaseNotes" : "Contains release notes for this release of Workflow",
-  "parameters" : [ {
-    "name" : "foo",
-    "value" : "initial value to put in text field",
-    "type" : "text",
-    "displayName" : "Example text field parameter",
-    "help" : "Tooltip information goes here.\nThis Parameter is a basic html text field.\nDisplayName is the label that should be shown\nto the user\n",
-    "maxLength" : 50,
-    "validationHelp" : "Text to display to user if validation fails",
-    "validationType" : "string",
-    "validationRegex" : "^cheese|wine$",
-    "maxValue" : 0.0,
-    "minValue" : 0.0,
-    "isAdvanced" : false,
-    "isRequired" : false,
-    "delimiterValue" : null,
-    "maxFileSize" : 0,
-    "valueMap" : null
-  }, {
-    "name" : "bar",
-    "value" : "7",
-    "type" : "number",
-    "displayName" : "Bar",
-    "help" : "Tooltip goes here.  This is just a number field",
-    "maxLength" : 0,
-    "validationHelp" : null,
-    "validationType" : null,
-    "validationRegex" : null,
-    "maxValue" : 100.0,
-    "minValue" : 0.0,
-    "isAdvanced" : false,
-    "isRequired" : false,
-    "delimiterValue" : null,
-    "maxFileSize" : 0,
-    "valueMap" : null
-  } ],
-  "parentWorkflow" : null
-}]
-```
+##### Method: `GET`   
+##### Path: `/rest/workflows`
+##### Content-Type: `application/json`
+##### Return: `Json representation of Workflows` [Example return][1]
+##### Error: `Returns 500 Internal Service Error`
 
+Example **CURL** call:
+``` bash
+curl -X GET \ 
+https://crbsworkflow.appspot.com/rest/workflows
+```
 
 ## Create a Task
 
