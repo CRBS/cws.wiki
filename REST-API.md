@@ -6,6 +6,8 @@ To create a Workflow make a **POST** command to *URL*/rest/workflows setting the
 
 Example **CURL** call:
 
+`code`
+
 ``` Bash
 curl -X POST -H "Content-Type: application/json" \
 -d 'SEE WORKFLOW JSON EXAMPLE' \ 
