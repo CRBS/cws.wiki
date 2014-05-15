@@ -1,4 +1,3 @@
-
 # REST API
 
 ### Create a Workflow
@@ -12,7 +11,7 @@ curl -X POST -H "Content-Type: application/json" \
 -d 'SEE WORKFLOW JSON EXAMPLE' \ 
 https://crbsworkflow.appspot.com/rest/workflows
 ```
-[SEE WORKFLOW JSON EXAMPLE](/SEE WORKFLOW JSON EXAMPLE)
+[SEE WORKFLOW JSON EXAMPLE](/SEE-WORKFLOW-JSON-EXAMPLE)
 
 
 Response is a json representation of the **Workflow** with the **Id** set as shown below:
