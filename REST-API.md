@@ -8,10 +8,10 @@ The CRBS Workflow Service REST API provides methods to create workflows and task
 
 Creates a new Workflow
 
-#### Method: `POST`   
-#### Path: `/rest/workflows`
-#### Content-Type: `application/json`
-#### Return: `Json representation of Workflow with id set`
+##### Method: `POST`   
+##### Path: `/rest/workflows`
+##### Content-Type: `application/json`
+##### Return: `Json representation of Workflow with id set`
 
 
 Example **CURL** call:
