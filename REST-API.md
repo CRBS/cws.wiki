@@ -62,7 +62,59 @@ Response is a json representation of the **Workflow** with the **Id** set as sho
 
 ```
 
+
 ### Get a Workflow
+
+Use the following **GET** call to get a single Workflow
+
+```
+curl -X GET \ 
+https://crbsworkflow.appspot.com/rest/workflows/1
+```
+
+Returns this JSON which represents the Workflow
+
+```JSON
+{"name":"wf1",
+ "id":1,
+ "parameters":[{"type":null,
+                "hidden":false,
+                "displayName":"displayP",
+                "required":false,
+                "valueMap":null,
+                "help":null,
+                "delimiterValue":null,
+                "validationType":null,
+                "advanced":false,
+                "validationHelp":null,
+                "maxValue":0.0,
+                "minValue":0.0,
+                "maxLength":0,
+                "validationRegex":null,
+                "maxFileSize":0,
+                "name":"pname",
+                "value":"theValue"},
+               {"type":null,
+                "hidden":false,
+                "displayName":"displayP2",
+                "required":false,
+                "valueMap":null,
+                "help":null,
+                "delimiterValue":null,
+                "validationType":null,
+                "advanced":false,
+                "validationHelp":null,
+                "maxValue":0.0,
+                "minValue":0.0,
+                "maxLength":0,
+                "validationRegex":null,
+                "maxFileSize":0,
+                "name":"pname2",
+                "value":"theValue2"}],
+ "description":"workflow 1"
+}
+```
+
 
 ### Get a list of Workflows
 
