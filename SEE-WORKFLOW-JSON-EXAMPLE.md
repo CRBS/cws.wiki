@@ -1,3 +1,4 @@
+``` JSON
 {
   "id" : 10,
   "name" : "workflowname",
@@ -42,3 +43,4 @@
   } ],
   "parentWorkflow" : null
 }
+```
