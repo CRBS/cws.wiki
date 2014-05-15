@@ -5,9 +5,11 @@ The CRBS Workflow Service REST API provides methods to create workflows and task
 
 ## Create a Workflow
 
+Method:
 ### `POST`   
 
-##### `URL/rest/workflows`
+Path:
+##### `/rest/workflows`
 
 Example **CURL** call:
 
