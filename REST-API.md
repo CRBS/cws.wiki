@@ -6,11 +6,11 @@ To create a Workflow make a **POST** command to *URL*/rest/workflows setting the
 
 Example **CURL** call:
 
-<pre>
+``` Bash
 curl -X POST -H "Content-Type: application/json" \
 -d 'SEE WORKFLOW JSON EXAMPLE' \ 
 https://crbsworkflow.appspot.com/rest/workflows
-</pre>
+```
 
 Response is a json representation of the **Workflow** with the **Id** set as shown below:
 
