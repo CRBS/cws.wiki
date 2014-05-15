@@ -2,11 +2,17 @@
 
 ### Create a Workflow
 
+To create a Workflow make a **POST** command to *URL*/rest/workflows setting the **Content-Type** to **application/json**
+
+Example **CURL** call:
+
 ```
 curl -X POST -H "Content-Type: application/json" \
 -d 'See Workflow JSON' \ 
 https://crbsworkflow.appspot.com/rest/workflows
 ```
+
+Response is a json representation of the **Workflow** with the **Id** set as shown below:
 
 ``` JSON
 {
