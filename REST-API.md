@@ -15,13 +15,11 @@ Creates a new Workflow.  Upon success a [Json][1] representation of the Workflow
 
 Example **CURL** call:
 
-``` Bash
+`
 curl -X POST -H "Content-Type: application/json" \
--d 'SEE WORKFLOW JSON EXAMPLE' \ 
+-d '[SEE WORKFLOW JSON EXAMPLE][1]' \ 
 https://crbsworkflow.appspot.com/rest/workflows
-```
-[SEE WORKFLOW JSON EXAMPLE](/CAMERA/cws/wiki/Workflow-Json)
-
+`
 
 Response is a json representation of the **Workflow** with the **Id** set as shown below:
 
