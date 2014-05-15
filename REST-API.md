@@ -21,7 +21,7 @@ curl -X POST -H "Content-Type: application/json" \
 https://crbsworkflow.appspot.com/rest/workflows
 ```
 
-### Get a Workflow
+## Get a Workflow
 
 Obtains a single Workflow
 
