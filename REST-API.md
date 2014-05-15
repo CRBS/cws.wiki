@@ -8,7 +8,7 @@ Example **CURL** call:
 
 ```
 curl -X POST -H "Content-Type: application/json" \
--d 'See Workflow JSON' \ 
+-d 'SEE WORKFLOW JSON EXAMPLE' \ 
 https://crbsworkflow.appspot.com/rest/workflows
 ```
 
