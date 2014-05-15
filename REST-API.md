@@ -3,9 +3,9 @@
 The CRBS Workflow Service REST API provides methods to create workflows and tasks as well as obtain a list of those objects.
 
 
-### Create a Workflow
+## Create a Workflow
 
-#### `POST`   
+### `POST`   
 
 ##### `URL/rest/workflows`
 
@@ -123,7 +123,7 @@ Returns this JSON which represents the Workflow
 ```
 
 
-### Get a list of Workflows
+## Get a list of Workflows
 
 ```
 curl -X GET https://crbsworkflow.appspot.com/rest/workflows
@@ -177,10 +177,10 @@ curl -X GET https://crbsworkflow.appspot.com/rest/workflows
 ```
 
 
-### Create a Task
+## Create a Task
 
-### Update a Task
+## Update a Task
 
-### Get a Task
+## Get a Task
 
-### Get a list of Tasks
+## Get a list of Tasks
