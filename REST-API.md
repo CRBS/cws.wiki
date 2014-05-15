@@ -11,7 +11,7 @@ Creates a new Workflow
 Method:
 ### `POST`   
 
-Path:  ##### `/rest/workflows`
+Path:  ##### `/rest/workflows` #####
 
 Content-Type:
 ##### `application/json`
