@@ -1,4 +1,4 @@
-[1]: (/CAMERA/cws/wiki/Workflow-Json)
+[1]: /CAMERA/cws/wiki/Workflow-Json
 # REST API
 
 The CRBS Workflow Service REST API provides methods to create workflows and tasks as well as obtain a list of those objects.
