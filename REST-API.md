@@ -6,13 +6,18 @@ The CRBS Workflow Service REST API provides methods to create workflows and task
 
 ## Create a Workflow
 
-To create a new Workflow in CWS simply invoke a **POST** call on **/rest/workflows** with [Json][1] as content and **Content-Type** set to **application/json**
+Creates a new Workflow
 
 Method:
 ### `POST`   
 
 Path:
 ##### `/rest/workflows`
+
+Content-Type:
+
+###### `application/json`
+
 
 Example **CURL** call:
 
