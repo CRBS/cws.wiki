@@ -69,7 +69,7 @@ Creates a Task
 
 [Json][2] representation of Task.  If create date is not set, it is set to time of insert.  A Workflow must be set in Task with at least the **id** field set.  
 
-##### Return: `Json representation of Workflow with id set` [Example return][2]
+##### Return: `Json representation of Task with id set` [Example return][2]
 ##### Error: `Returns 500 Internal Service Error`
 
 Example **CURL** call:
