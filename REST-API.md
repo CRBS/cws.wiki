@@ -12,6 +12,7 @@ Creates a new Workflow.  Upon success a [Json][1] representation of the Workflow
 ##### Method: `POST`   
 ##### Path: `/rest/workflows`
 ##### Content-Type: `application/json`
+##### Content: `Json representation of workflow.  If version is 0 or less it is set to 1.  If workflow has id then a lookup is done to see if it exists already.  If the workflow already exists this workflow is given a new id and the old id is set as parent.  The version is also incremented by one`
 ##### Return: `Json representation of Workflow with id set` [Example return][1]
 ##### Error: `Returns 500 Internal Service Error`
 
