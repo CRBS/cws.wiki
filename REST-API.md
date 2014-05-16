@@ -135,6 +135,7 @@ Obtains a list of Tasks in [Json][2] format.  The list can be filtered by parame
 * item 1
 ** item 1.2
 * item 3
+
 ##### Return: `Json representation of Task` [Example return][2]
 ##### Error: `Returns 500 Internal Service Error`
 
