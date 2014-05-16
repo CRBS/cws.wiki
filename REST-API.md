@@ -42,9 +42,6 @@ curl -X GET \
 https://crbsworkflow.appspot.com/rest/workflows/1
 ```
 
-
-
-
 ## Get a list of Workflows
 
 Gets a list of Workflows in [Json][1] format.  
@@ -107,6 +104,38 @@ https://crbsworkflow.appspot.com/rest/tasks
 ```
 
 ## Update a Task
+
+Updates a Task using Query Parameters attached to end of URL.  
+
+##### Method: `POST`   
+##### Path: `/rest/tasks/<TASK ID>?status=[]&estcpu=[]&estruntime=[]&estdisk=[]&submitdate=[]&startdate=[]&finishdate=[]&submittedtosched=[]&jobid=[]`
+##### Content-Type: `application/json`
+##### Content:
+
+Just pass **{}** since the **id** of the Task is passed in the URL.  
+
+##### Query Parameters:
+
+* **status**
+* **estcpu**
+* **estruntime**
+* **estdisk**
+* **submitdate**
+* **startdate**
+* **finishdate**
+* **submittedtosched**
+* **jobid**
+* **downloadurl**
+
+##### Return: `Json representation of Task with changes` [Example return][2]
+##### Error: `Returns 500 Internal Service Error`
+
+Example **CURL** call:
+``` bash
+curl -X POST -H "Content-Type: application/json" \
+-d '{}' \ 
+https://crbsworkflow.appspot.com/rest/tasks/123234?status=Error&estcpu=123&estruntime=4444&estdisk=234234&submitdate=1400201297000&startdate=1400201297000&finishdate=1400201297000&submittedtosched=true&jobid=34545
+```
 
 ## Get a Task
 
