@@ -129,12 +129,14 @@ https://crbsworkflow.appspot.com/rest/tasks/1
 Obtains a list of Tasks in [Json][2] format.  The list can be filtered by parameters added to the URL.
 
 ##### Method: `GET`   
-##### Path: `/rest/tasks/<TASK ID>`
+##### Path: `/rest/tasks/<TASK ID>?status=[]&owner=[]&noparams=[]&noworkflowparams=[]&notsubmittedtoscheduler=[]`
 ##### Content-Type: `application/json`
 ##### Query Parameters:
-* item 1
-** item 1.2
-* item 3
+* **status** Only return tasks matching status
+* **owner** Only return tasks matching owner
+* **noparams** If set to true omit Parameters for Task
+* **noworkflowparams** If set to true omit Parameters in Workflow
+* **notsubmittedtoscheduler** If set to true return Tasks that have **NOT** been submitted to cluster for processing
 
 ##### Return: `Json representation of Task` [Example return][2]
 ##### Error: `Returns 500 Internal Service Error`
