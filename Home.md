@@ -3,10 +3,10 @@
 
 CRBS Worfklow Service is a REST based web service to run [Kepler][kepler] workflows.  
 
-This wiki is the main source for documentation for **developers** and **users** for setup and usage of CRBS Workflow Service
-
+This wiki is the main source for documentation for **developers** for setup and usage of CRBS Workflow Service
 
 ##### [About](cws-overview)
 
-##### [Technical Documentation](technical-documentation)
+##### [Setup Guide](cws-setup-guide)
 
+##### [Technical Documentation](technical-documentation)
