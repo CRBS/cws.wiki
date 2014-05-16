@@ -1,5 +1,6 @@
 [1]: /CAMERA/cws/wiki/Workflow-Json
 [2]: /CAMERA/cws/wiki/Task-Json
+[3]: http://en.wikipedia.org/wiki/Unix_time
 # REST API
 
 The CRBS Workflow Service REST API provides methods to create workflows and tasks as well as obtain a list of those objects.
@@ -119,9 +120,9 @@ Just pass **{}** since the **id** of the Task is passed in the URL.
 * **estcpu** Sets estimated CPU in seconds needed to complete this task
 * **estruntime** Sets estimated walltime of task in seconds
 * **estdisk**  Sets estimated disk that will be consumed in bytes
-* **submitdate** Sets Task submit date.  Should be milliseconds since EPOCH 1970-01-01-01 
-* **startdate** Sets Task start date.  Should be milliseconds since EPOCH 1970-01-01-01
-* **finishdate** Sets Task Finish date.  Should be milliseconds since EPOCH 1970-01-01-01
+* **submitdate** Sets Task submit date.  Should be milliseconds since Epoch[3]
+* **startdate** Sets Task start date.  Should be milliseconds since Epoch[3]
+* **finishdate** Sets Task Finish date.  Should be milliseconds since Epoch[3]
 * **submittedtosched** Set to true if Task has been submitted to cluster or false if not.
 * **jobid** Sets the cluster job id
 * **downloadurl**
