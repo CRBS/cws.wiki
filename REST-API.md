@@ -14,7 +14,7 @@ Creates a new Workflow.  Upon success a [Json][1] representation of the Workflow
 ##### Content-Type: `application/json`
 ##### Content: 
 
-Json representation of workflow.  If version is 0 or less it is set to 1.  If workflow has id then a lookup is done to see if it exists already.  If the workflow already exists this workflow is given a new id and the old id is set as parent.  The version is also incremented by one
+[Json][1] representation of workflow.  If version is 0 or less it is set to 1.  If workflow has id then a lookup is done to see if it exists already.  If the workflow already exists this workflow is given a new id and the old id is set as parent.  The version is also incremented by one
 
 ##### Return: `Json representation of Workflow with id set` [Example return][1]
 ##### Error: `Returns 500 Internal Service Error`
@@ -68,6 +68,10 @@ Creates a Task
 ##### Method: `POST`   
 ##### Path: `/rest/tasks`
 ##### Content-Type: `application/json`
+##### Content:
+
+[Json][2] representation of Task.  If create date is not set, it is set to time of insert.  A Workflow must be set in Task with at least the **id** field set.  
+
 ##### Return: `Json representation of Workflow with id set` [Example return][2]
 ##### Error: `Returns 500 Internal Service Error`
 
