@@ -23,7 +23,7 @@ https://crbsworkflow.appspot.com/rest/workflows
 
 ## Get a Workflow
 
-Obtains a single Workflow
+Obtains a single Workflow in [Json][1] format
 
 ##### Method: `GET`   
 ##### Path: `/rest/workflows/<WORKFLOW ID>`
