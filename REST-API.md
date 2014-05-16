@@ -91,12 +91,6 @@ curl -X POST -H "Content-Type: application/json" \
   } ],
   "workflow" : {
     "id" : 10,
-    "name" : "workflowname",
-    "createDate" : 1400194264639,
-    "version" : 2,
-    "description" : "Contains description of workflow displayable to the user",
-    "releaseNotes" : "Contains release notes for this release of Workflow",
-    "parameters" : null,
     "parentWorkflow" : null
   }
 }
