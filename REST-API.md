@@ -144,5 +144,5 @@ Obtains a list of Tasks in [Json][2] format.  The list can be filtered by parame
 Example **CURL** call:
 ``` bash
 curl -X GET \ 
-https://crbsworkflow.appspot.com/rest/tasks/1
+https://crbsworkflow.appspot.com/rest/tasks/1?status=Running&owner=bob&noparams=true&noworkflowparams=true&notsubmittedtoscheduler=true
 ```
