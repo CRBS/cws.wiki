@@ -98,8 +98,7 @@ curl -X POST -H "Content-Type: application/json" \
     "id" : 10,
     "parentWorkflow" : null
   }
-}
-' \ 
+}' \ 
 https://crbsworkflow.appspot.com/rest/tasks
 ```
 
@@ -116,15 +115,15 @@ Just pass **{}** since the **id** of the Task is passed in the URL.
 
 ##### Query Parameters:
 
-* **status**
-* **estcpu**
-* **estruntime**
-* **estdisk**
-* **submitdate**
-* **startdate**
-* **finishdate**
-* **submittedtosched**
-* **jobid**
+* **status** Sets status of Task
+* **estcpu** Sets estimated CPU in seconds needed to complete this task
+* **estruntime** Sets estimated walltime of task in seconds
+* **estdisk**  Sets estimated disk that will be consumed in bytes
+* **submitdate** Sets Task submit date.  Should be milliseconds since EPOCH 1970-01-01-01 
+* **startdate** Sets Task start date.  Should be milliseconds since EPOCH 1970-01-01-01
+* **finishdate** Sets Task Finish date.  Should be milliseconds since EPOCH 1970-01-01-01
+* **submittedtosched** Set to true if Task has been submitted to cluster or false if not.
+* **jobid** Sets the cluster job id
 * **downloadurl**
 
 ##### Return: `Json representation of Task with changes` [Example return][2]
