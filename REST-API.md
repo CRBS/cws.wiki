@@ -58,6 +58,15 @@ https://crbsworkflow.appspot.com/rest/workflows
 
 ## Create a Task
 
+Creates a Task
+
+##### Method: `POST`   
+##### Path: `/rest/tasks`
+##### Content-Type: `application/json`
+##### Return: `Json representation of Workflow with id set` [Example return][1]
+##### Error: `Returns 500 Internal Service Error`
+
+
 ## Update a Task
 
 ## Get a Task
