@@ -110,4 +110,18 @@ https://crbsworkflow.appspot.com/rest/tasks
 
 ## Get a Task
 
+Obtains a single Task in [Json][2] format by **id**
+
+##### Method: `GET`   
+##### Path: `/rest/tasks/<TASK ID>`
+##### Content-Type: `application/json`
+##### Return: `Json representation of Task` [Example return][2]
+##### Error: `Returns 500 Internal Service Error`
+
+Example **CURL** call:
+``` bash
+curl -X GET \ 
+https://crbsworkflow.appspot.com/rest/tasks/1
+```
+
 ## Get a list of Tasks
