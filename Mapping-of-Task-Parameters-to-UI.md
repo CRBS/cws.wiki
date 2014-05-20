@@ -1,7 +1,7 @@
 This page describes how to map Task Parameters to HTML Input fields.  
 
 
-Below is a Task Parameter extracted from a Task in JSON format.  Below this example is a description of each field and what the values mean.
+Below is a Task Parameter extracted from a Task in JSON format.  
 
 ``` JSON
 {
@@ -24,8 +24,9 @@ Below is a Task Parameter extracted from a Task in JSON format.  Below this exam
   }
 ```
 
+## Description of each field in Task Parameter
 
-#### **type** field
+#### **type**
 ```JSON
 {
     "type" : "text|number|file|hidden",
