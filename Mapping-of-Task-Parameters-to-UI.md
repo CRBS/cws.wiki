@@ -25,7 +25,7 @@ Below is a Task Parameter extracted from a Task in JSON format.
   }
 ```
 
-# Description of each field in Task Parameter
+# Description of each field
 
 ### **type**
 
