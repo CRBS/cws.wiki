@@ -55,8 +55,21 @@ Currently supported types and what they mean:
 
 ### **displayName**
 
+Text to display to user next to input field defined by **type** above.
+
 ```JSON
 {
 "displayName" : "Text to display next to field for user",
 }
 ```
+
+### **help**
+
+Tooltip text to display to user via a mouse over or help icon that can provide information on how to set an appropriate value for the given Parameter
+
+```JSON 
+{
+ "help" : "Tooltip to display for user",
+}
+```
+
