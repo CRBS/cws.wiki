@@ -1,3 +1,4 @@
+[htmlinputlink]: http://www.w3schools.com/tags/att_input_type.asp
 This page describes how to map Task Parameters to HTML Input fields.  
 
 
@@ -26,7 +27,7 @@ Below is a Task Parameter extracted from a Task in JSON format.
 
 ## Description of each field in Task Parameter
 
-#### **type**
+#### **type** Field is a html [text][htmlinputlink] field that can accept ASCII characters
 ```JSON
 {
     "type" : "text|number|file|hidden",
