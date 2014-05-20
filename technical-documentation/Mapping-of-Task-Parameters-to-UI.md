@@ -39,7 +39,7 @@ The **type** field defines the type of input the parameter requires.
 }
 ```
 
-Currently supported types and what they mean:
+Currently supported types:
 * **text**  is a html input control with attribute **type** set to [text][htmlinputlink]
 
 
