@@ -32,3 +32,10 @@ Below is a Task Parameter extracted from a Task in JSON format.
     "type" : "text|number|file|hidden",
 }
 ```
+The **type** field defines the type of input the parameter requires.  
+
+Currently supported types and what they mean:
+* text
+* number
+* file
+* hidden
