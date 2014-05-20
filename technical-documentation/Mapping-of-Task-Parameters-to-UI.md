@@ -129,6 +129,33 @@ HTML UI
 
 ### Number Parameter
 
+JSON
+```JSON
+{
+    "type" : "number",
+    "displayName" : "Some Number Parameter",
+    "help" : "Tooltip to display for user",
+    "maxLength" : 20,
+    "validationHelp" : null,
+    "validationType" : null,
+    "validationRegex" : null,
+    "maxValue" : 0.0,
+    "minValue" : 0.0,
+    "delimiterValue" : null,
+    "isAdvanced" : false,
+    "isRequired" : true,
+    "maxFileSize" : 0,
+    "valueMap" : null,
+    "name" : "numparam",
+    "value" : "20"
+  }
+```
+HTML
+```HTML
+Some Number Parameter: <input type="text" value="20" name="numparam">
+```
+*HTML support for **number** is bad so just use **text** *
+
 ### File Parameter
 
 ### Hidden Parameter
