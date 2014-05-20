@@ -125,6 +125,8 @@ Some Text Parameter: <input type="text" value="hi" name="yikes">
 ```
 HTML UI
 
+![HTML UI Text Field](technical-documentation/images/textfield.png)
+
 [Kepler][kepler]
 
 ### Number Parameter
