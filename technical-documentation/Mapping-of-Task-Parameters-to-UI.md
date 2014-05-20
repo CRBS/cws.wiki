@@ -96,6 +96,30 @@ Default or initial value to set the field to when displaying to the user.
 
 ### Text Parameter
 
+JSON
+```JSON
+{
+    "type" : "text",
+    "displayName" : "Some Text Parameter",
+    "help" : "Tooltip to display for user",
+    "maxLength" : 20,
+    "validationHelp" : null,
+    "validationType" : null,
+    "validationRegex" : null,
+    "maxValue" : 0.0,
+    "minValue" : 0.0,
+    "delimiterValue" : null,
+    "isAdvanced" : false,
+    "isRequired" : true,
+    "maxFileSize" : 0,
+    "valueMap" : null,
+    "name" : "yikes",
+    "value" : "hi"
+  }
+```
+```HTML
+Some Text Parameter: <input type="text" value="hi" name="yikes">
+```
 ### Number Parameter
 
 ### File Parameter
