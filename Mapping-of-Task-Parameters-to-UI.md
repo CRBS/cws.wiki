@@ -72,4 +72,22 @@ Tooltip text to display to user via a mouse over or help icon that can provide i
  "help" : "Tooltip to display for user",
 }
 ```
+### **name**
 
+Internal name for Parameter.  This value matches the internal name of the Parameter in the Kepler workflow.
+
+```JSON
+{
+    "name" : "examplefileparam",
+}
+```
+
+### **value**
+
+Default or initial value to set the field to when displaying to the user.  
+
+```JSON
+{
+    "value" : "/somepath"
+}
+```
