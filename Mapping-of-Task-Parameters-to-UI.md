@@ -36,11 +36,11 @@ Below is a Task Parameter extracted from a Task in JSON format.
 The **type** field defines the type of input the parameter requires.  
 
 Currently supported types and what they mean:
-* **text**  Field is a html [text][htmlinputlink] field that can accept ASCII characters
+* **text**  is a html input control of type [text][htmlinputlink]
 
-asdf
 
-* **number**
+
+* **number** is a html input control of type [number][htmlinputlink] 
 
 
 
