@@ -35,7 +35,9 @@ The **type** field defines the type of input the parameter requires.
 
 ```JSON
 {
+    .
     "type" : "text|number|file|hidden",
+    .
 }
 ```
 
