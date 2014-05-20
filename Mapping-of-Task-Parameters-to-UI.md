@@ -51,3 +51,10 @@ Currently supported types and what they mean:
 * **hidden**  is a html input control with attribute **type** set to [hidden][htmlinputlink]  These Parameters should **NOT** be displayed to the user, but passed on when creating the Task.
 
 
+#### **displayName**
+
+```JSON
+{
+"displayName" : "Text to display next to field for user",
+}
+```
