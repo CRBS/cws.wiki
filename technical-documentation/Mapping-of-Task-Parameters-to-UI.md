@@ -1,10 +1,10 @@
 [htmlinputlink]: http://www.w3schools.com/tags/att_input_type.asp
 [kepler]: https://kepler-project.org/
 [taskjson]: Task-Json
-This page describes how to map Task Parameters to HTML Input fields.  
+This page describes how to map Task Parameters to HTML Input fields.  Each [Task][taskjson] can have multiple Parameters.
 
 
-Below is a [Task][taskjson] Parameter extracted from a [Task][taskjson] in JSON format.  
+Below is a Parameter extracted from a [Task][taskjson] in JSON format.
 
 ``` JSON
 {
