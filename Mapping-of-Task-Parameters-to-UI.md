@@ -1,13 +1,16 @@
+This page describes how to map Task Parameters to HTML Input fields.
 
-Example
+
+Below is a Task Parameter extracted from a Task in JSON format:
+
 ``` JSON
 {
-    "type" : "file",
-    "displayName" : "Example File Param",
-    "help" : "Query sequence(s) in fasta format to be used for a BLAST seach.",
+    "type" : "text|number|file|hidden",
+    "displayName" : "Text to display next to field for user",
+    "help" : "Tooltip to display for user",
     "maxLength" : 0,
-    "validationHelp" : "Must be set to an uncompressed file less then 20 megabytes\n in size in a fasta format compatible with\n blastn: http://www.ncbi.nlm.nih.gov/blast/fasta.shtml",
-    "validationType" : "NUCLEOTIDEFASTA",
+    "validationHelp" : "Text to display upon validation failure",
+    "validationType" : "digits|string|NUCLEOTIDEFASTA",
     "validationRegex" : null,
     "maxValue" : 0.0,
     "minValue" : 0.0,
