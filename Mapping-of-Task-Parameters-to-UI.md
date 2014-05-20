@@ -27,7 +27,7 @@ Below is a Task Parameter extracted from a Task in JSON format.
 
 ## Description of each field in Task Parameter
 
-#### **type**
+### **type**
 ```JSON
 {
     "type" : "text|number|file|hidden",
@@ -51,7 +51,7 @@ Currently supported types and what they mean:
 * **hidden**  is a html input control with attribute **type** set to [hidden][htmlinputlink]  These Parameters should **NOT** be displayed to the user, but passed on when creating the Task.
 
 
-#### **displayName**
+### **displayName**
 
 ```JSON
 {
