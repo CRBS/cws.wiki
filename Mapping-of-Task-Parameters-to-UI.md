@@ -36,10 +36,17 @@ The **type** field defines the type of input the parameter requires.
 
 Currently supported types and what they mean:
 * **text**
-blah blah
+
+asdf
+
 * **number**
+
 asdf
+
 * **file**
+
 asdf
+
 * **hidden**
+
 asdf
