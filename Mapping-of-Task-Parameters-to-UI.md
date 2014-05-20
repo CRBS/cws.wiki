@@ -27,7 +27,7 @@ Below is a Task Parameter extracted from a Task in JSON format.
 
 ## Description of each field in Task Parameter
 
-#### **type** Field is a html [text][htmlinputlink] field that can accept ASCII characters
+#### **type**
 ```JSON
 {
     "type" : "text|number|file|hidden",
@@ -36,18 +36,17 @@ Below is a Task Parameter extracted from a Task in JSON format.
 The **type** field defines the type of input the parameter requires.  
 
 Currently supported types and what they mean:
-* **text**
+* **text**  Field is a html [text][htmlinputlink] field that can accept ASCII characters
 
 asdf
 
 * **number**
 
-asdf
+
 
 * **file**
 
-asdf
+
 
 * **hidden**
 
-asdf
