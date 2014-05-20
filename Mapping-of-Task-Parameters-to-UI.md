@@ -25,5 +25,7 @@ Below is a Task Parameter extracted from a Task in JSON format.  Below this exam
 ```
 
 ```JSON
+{
     "type" : "text|number|file|hidden",
+}
 ```
