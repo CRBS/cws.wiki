@@ -93,3 +93,11 @@ Default or initial value to set the field to when displaying to the user.
 ```
 
 # Examples
+
+### Text Parameter
+
+### Number Parameter
+
+### File Parameter
+
+### Hidden Parameter
