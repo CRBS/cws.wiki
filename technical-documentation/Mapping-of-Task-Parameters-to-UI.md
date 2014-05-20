@@ -1,4 +1,5 @@
 [htmlinputlink]: http://www.w3schools.com/tags/att_input_type.asp
+[kepler]: https://kepler-project.org/
 This page describes how to map Task Parameters to HTML Input fields.  
 
 
@@ -74,7 +75,7 @@ Tooltip text to display to user via a mouse over or help icon that can provide i
 ```
 ### **name**
 
-Internal name for Parameter.  This value matches the internal name of the Parameter in the Kepler workflow.
+Internal name for Parameter.  This value matches the internal name of the Parameter in the [Kepler][kepler] workflow.
 
 ```JSON
 {
@@ -123,7 +124,7 @@ Some Text Parameter: <input type="text" value="hi" name="yikes">
 ```
 HTML UI
 
-Kepler
+[Kepler][kepler]
 
 ### Number Parameter
 
