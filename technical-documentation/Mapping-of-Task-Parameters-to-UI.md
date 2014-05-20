@@ -44,7 +44,7 @@ Currently supported types:
 
 
 
-* **number** is a html input control with attribute **type** set to [number][htmlinputlink] 
+* **number** is a html input control with attribute **type** set to [text][htmlinputlink] 
 
 
 
