@@ -28,12 +28,14 @@ Below is a Task Parameter extracted from a Task in JSON format.
 ## Description of each field in Task Parameter
 
 ### **type**
+
+The **type** field defines the type of input the parameter requires.  
+
 ```JSON
 {
     "type" : "text|number|file|hidden",
 }
 ```
-The **type** field defines the type of input the parameter requires.  
 
 Currently supported types and what they mean:
 * **text**  is a html input control with attribute **type** set to [text][htmlinputlink]
