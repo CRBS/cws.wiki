@@ -127,10 +127,34 @@ HTML UI
 
 ![HTML UI Text Field](technical-documentation/images/textfield.png)
 
-[Kepler][kepler]
-
 ### Number Parameter
 
 ### File Parameter
 
 ### Hidden Parameter
+
+JSON
+```JSON
+{
+    "type" : "hidden",
+    "displayName" : "Can be anything cause its not displayed to user",
+    "help" : null,
+    "maxLength" : 0,
+    "validationHelp" : null,
+    "validationType" : null,
+    "validationRegex" : null,
+    "maxValue" : 0.0,
+    "minValue" : 0.0,
+    "delimiterValue" : null,
+    "isAdvanced" : false,
+    "isRequired" : true,
+    "maxFileSize" : 0,
+    "valueMap" : null,
+    "name" : "yikes",
+    "value" : "hi"
+  }
+```
+HTML
+```HTML
+Some Text Parameter: <input type="hidden" value="hi" name="yikes">
+```
