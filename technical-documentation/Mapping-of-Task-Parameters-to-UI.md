@@ -154,7 +154,7 @@ HTML
 ```HTML
 Some Number Parameter: <input type="text" value="20" name="numparam">
 ```
-*HTML support for **number** is bad so just use **text** *
+*HTML support for* **number** *is bad so just use* **text**
 
 ### File Parameter
 
