@@ -52,7 +52,7 @@ Currently supported types:
 
 
 
-* **hidden**  is a html input control with attribute **type** set to [hidden][htmlinputlink]  These Parameters should **NOT** be displayed to the user, but passed on when creating the Task.
+* **hidden**  is a html input control with attribute **type** set to [hidden][htmlinputlink]  *These Parameters should* **NOT** *be displayed to the user, but passed on when creating the Task.*
 
 
 ### **displayName**
