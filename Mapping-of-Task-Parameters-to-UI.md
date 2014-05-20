@@ -36,17 +36,18 @@ Below is a Task Parameter extracted from a Task in JSON format.
 The **type** field defines the type of input the parameter requires.  
 
 Currently supported types and what they mean:
-* **text**  is a html input control of type [text][htmlinputlink]
+* **text**  is a html input control with attribute **type** set to [text][htmlinputlink]
 
 
 
-* **number** is a html input control of type [number][htmlinputlink] 
+* **number** is a html input control with attribute **type** set to [number][htmlinputlink] 
 
 
 
-* **file**
+* **file** is a html input control with attribute **type** set to [file][htmlinputlink] 
 
 
 
-* **hidden**
+* **hidden**  is a html input control with attribute **type** set to [hidden][htmlinputlink]  These Parameters should **NOT** be displayed to the user, but passed on when creating the Task.
+
 
