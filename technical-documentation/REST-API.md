@@ -11,7 +11,7 @@ The CRBS Workflow Service REST API provides methods to create workflows and task
 Creates a new Workflow.  Upon success a [Json][1] representation of the Workflow is returned with **id** set.  
 
 ##### Method: `POST`   
-##### Path: `/rest/workflows`
+##### Path: `/rest/workflows?userlogin=<LOGIN USERNAME>&usertoken=<TOKEN STRING>`
 ##### Content-Type: `application/json`
 ##### Content: 
 
@@ -32,7 +32,7 @@ https://crbsworkflow.appspot.com/rest/workflows
 Obtains a single Workflow in [Json][1] format
 
 ##### Method: `GET`   
-##### Path: `/rest/workflows/<WORKFLOW ID>`
+##### Path: `/rest/workflows/<WORKFLOW ID>?userlogin=<LOGIN USERNAME>&usertoken=<TOKEN STRING>`
 ##### Content-Type: `application/json`
 ##### Return: `Json representation of Workflow` [Example return][1]
 ##### Error: `Returns 500 Internal Service Error`
@@ -48,7 +48,7 @@ https://crbsworkflow.appspot.com/rest/workflows/1
 Gets a list of Workflows in [Json][1] format.  
 
 ##### Method: `GET`   
-##### Path: `/rest/workflows`
+##### Path: `/rest/workflows?userlogin=<LOGIN USERNAME>&usertoken=<TOKEN STRING>`
 ##### Content-Type: `application/json`
 ##### Return: `Json representation of Workflows` [Example return][1]
 ##### Error: `Returns 500 Internal Service Error`
@@ -64,7 +64,7 @@ https://crbsworkflow.appspot.com/rest/workflows
 Creates a Task
 
 ##### Method: `POST`   
-##### Path: `/rest/tasks`
+##### Path: `/rest/tasks?userlogin=<LOGIN USERNAME>&usertoken=<TOKEN STRING>`
 ##### Content-Type: `application/json`
 ##### Content:
 
@@ -108,7 +108,7 @@ https://crbsworkflow.appspot.com/rest/tasks
 Updates a Task using Query Parameters attached to end of URL.  
 
 ##### Method: `POST`   
-##### Path: `/rest/tasks/<TASK ID>?status=[]&estcpu=[]&estruntime=[]&estdisk=[]&submitdate=[]&startdate=[]&finishdate=[]&submittedtosched=[]&jobid=[]`
+##### Path: `/rest/tasks/<TASK ID>?userlogin=<LOGIN USERNAME>&usertoken=<TOKEN STRING>&status=[]&estcpu=[]&estruntime=[]&estdisk=[]&submitdate=[]&startdate=[]&finishdate=[]&submittedtosched=[]&jobid=[]`
 ##### Content-Type: `application/json`
 ##### Content:
 
@@ -142,7 +142,7 @@ https://crbsworkflow.appspot.com/rest/tasks/123234?status=Error&estcpu=123&estru
 Obtains a single Task in [Json][2] format by **id**
 
 ##### Method: `GET`   
-##### Path: `/rest/tasks/<TASK ID>`
+##### Path: `/rest/tasks/<TASK ID>?userlogin=<LOGIN USERNAME>&usertoken=<TOKEN STRING>`
 ##### Content-Type: `application/json`
 ##### Return: `Json representation of Task` [Example return][2]
 ##### Error: `Returns 500 Internal Service Error`
@@ -158,7 +158,7 @@ https://crbsworkflow.appspot.com/rest/tasks/1
 Obtains a list of Tasks in [Json][2] format.  The list can be filtered by parameters added to the URL.
 
 ##### Method: `GET`   
-##### Path: `/rest/tasks/<TASK ID>?status=[]&owner=[]&noparams=[]&noworkflowparams=[]&notsubmittedtoscheduler=[]`
+##### Path: `/rest/tasks/<TASK ID>?userlogin=<LOGIN USERNAME>&usertoken=<TOKEN STRING>&status=[]&owner=[]&noparams=[]&noworkflowparams=[]&notsubmittedtoscheduler=[]`
 ##### Content-Type: `application/json`
 ##### Query Parameters:
 * **status** Only return tasks matching status
