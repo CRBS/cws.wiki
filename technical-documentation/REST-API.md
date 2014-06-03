@@ -29,7 +29,7 @@ Example **CURL** call:
 ``` bash
 curl -X POST -H "Content-Type: application/json" \
 -d '{"name":"wf9","id":9,"parameters":[{"type":null,"hidden":false,"displayName":"displayP","required":false,"valueMap":null,"help":null,"delimiterValue":null,"validationType":null,"advanced":false,"validationHelp":null,"maxValue":0.0,"minValue":0.0,"maxLength":0,"validationRegex":null,"maxFileSize":0,"name":"pname","value":"theValue"},{"type":null,"hidden":false,"displayName":"displayP2","required":false,"valueMap":null,"help":null,"delimiterValue":null,"validationType":null,"advanced":false,"validationHelp":null,"maxValue":0.0,"minValue":0.0,"maxLength":0,"validationRegex":null,"maxFileSize":0,"name":"pname2","value":"theValue2"}],"description":"workflow 9"}' \ 
-https://crbsworkflow.appspot.com/rest/workflows
+https://crbsworkflow.appspot.com/rest/workflows?userlogin=bob&usertoken=23490fsdf890sdf0
 ```
 
 ## Get a Workflow
@@ -45,7 +45,7 @@ Obtains a single Workflow in [Json][1] format
 Example **CURL** call:
 ``` bash
 curl -X GET \ 
-https://crbsworkflow.appspot.com/rest/workflows/1
+https://crbsworkflow.appspot.com/rest/workflows/1?userlogin=bob&usertoken=23490fsdf890sdf0
 ```
 
 ## Get a list of Workflows
@@ -61,7 +61,7 @@ Gets a list of Workflows in [Json][1] format.
 Example **CURL** call:
 ``` bash
 curl -X GET \ 
-https://crbsworkflow.appspot.com/rest/workflows
+https://crbsworkflow.appspot.com/rest/workflows?userlogin=bob&usertoken=23490fsdf890sdf0
 ```
 
 ## Create a Task
@@ -105,7 +105,7 @@ curl -X POST -H "Content-Type: application/json" \
     "parentWorkflow" : null
   }
 }' \ 
-https://crbsworkflow.appspot.com/rest/tasks
+https://crbsworkflow.appspot.com/rest/tasks?userlogin=bob&usertoken=23490fsdf890sdf0
 ```
 
 ## Update a Task
@@ -139,7 +139,7 @@ Example **CURL** call:
 ``` bash
 curl -X POST -H "Content-Type: application/json" \
 -d '{}' \ 
-https://crbsworkflow.appspot.com/rest/tasks/123234?status=Error&estcpu=123&estruntime=4444&estdisk=234234&submitdate=1400201297000&startdate=1400201297000&finishdate=1400201297000&submittedtosched=true&jobid=34545
+https://crbsworkflow.appspot.com/rest/tasks/123234?userlogin=bob&usertoken=23490fsdf890sdf0&status=Error&estcpu=123&estruntime=4444&estdisk=234234&submitdate=1400201297000&startdate=1400201297000&finishdate=1400201297000&submittedtosched=true&jobid=34545
 ```
 
 ## Get a Task
@@ -155,7 +155,7 @@ Obtains a single Task in [Json][2] format by **id**
 Example **CURL** call:
 ``` bash
 curl -X GET \ 
-https://crbsworkflow.appspot.com/rest/tasks/1
+https://crbsworkflow.appspot.com/rest/tasks/1?userlogin=bob&usertoken=23490fsdf890sdf0
 ```
 
 ## Get a list of Tasks
@@ -178,5 +178,5 @@ Obtains a list of Tasks in [Json][2] format.  The list can be filtered by parame
 Example **CURL** call:
 ``` bash
 curl -X GET \ 
-https://crbsworkflow.appspot.com/rest/tasks/1?status=Running&owner=bob&noparams=true&noworkflowparams=true&notsubmittedtoscheduler=true
+https://crbsworkflow.appspot.com/rest/tasks/1?userlogin=bob&usertoken=23490fsdf890sdf0&status=Running&owner=bob&noparams=true&noworkflowparams=true&notsubmittedtoscheduler=true
 ```
