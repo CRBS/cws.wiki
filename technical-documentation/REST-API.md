@@ -5,6 +5,10 @@
 
 The CRBS Workflow Service REST API provides methods to create workflows and tasks as well as obtain a list of those objects.
 
+**Every REST call below requires the following 2 query parameters to be appended to the URL:
+* userlogin
+* usertoken
+
 
 ## Create a Workflow
 
