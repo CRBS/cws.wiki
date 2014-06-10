@@ -101,11 +101,11 @@ Defines the type of data expected for this parameter.
 
 Currently supported types:
 
-* **number** Allow only floating point numbers or numbers with decimals (24.5, 12, -1234.23433)
+* **number** Allow only floating point numbers or numbers with decimals (24.5, 12, -1234.23433). Can be limited by **maxValue** and **minValue** 
 
-* **digits** Allow only digits that are wholenumbers ie (1,2,3,34,-1,-10). A (-) at the start is allowed to denote negative numbers
+* **digits** Allow only digits that are wholenumbers ie (1,2,3,34,-1,-10). A (-) at the start is allowed to denote negative numbers.  Can be limited by **maxValue** and **minValue** 
 
-* **string** Allow ASCI characters
+* **string** Allow ASCI characters.  Can be limited by **validationRegex** 
 
 * **fasta** If set, code should verify input is a valid fasta file
 
