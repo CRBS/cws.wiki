@@ -89,6 +89,15 @@ Internal name for Parameter.  This value matches the internal name of the Parame
 }
 ```
 
+### **validationType**
+
+Defines the type of data expected for this parameter.
+
+```JSON
+{
+  "validationType" : 
+}
+
 ### **value**
 
 Default or initial value to set the field to when displaying to the user.  
