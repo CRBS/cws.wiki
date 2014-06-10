@@ -118,6 +118,7 @@ Text to display upon validation failure.
 {
    "validationHelp" : "Please enter a whole number between 1 and 10"
 }
+```
 ### **name**
 
 Internal name for Parameter.  This value matches the internal name of the Parameter in the [Kepler][kepler] workflow.
