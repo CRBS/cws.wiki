@@ -110,6 +110,14 @@ Defines number of columns to display for **textarea** parameter type
 }
 ```
 
+### **validationHelp**
+
+Text to display upon validation failure.  
+
+```JSON
+{
+   "validationHelp" : "Please enter a whole number between 1 and 10"
+}
 ### **name**
 
 Internal name for Parameter.  This value matches the internal name of the Parameter in the [Kepler][kepler] workflow.
@@ -126,7 +134,7 @@ Defines the type of data expected for this parameter.
 
 ```JSON
 {
-  "validationType" : "number|digits|string|fasta|nucleotidefasta|peptidefasta"
+  "validationType" : "number|digits|string"
 }
 ```
 
@@ -137,14 +145,6 @@ Currently supported types:
 * **digits** Allow only digits that are wholenumbers ie (1,2,3,34,-1,-10). A (-) at the start is allowed to denote negative numbers.  Can be limited by **maxValue** and **minValue** 
 
 * **string** Allow ASCI characters.  Can be limited by **validationRegex** 
-
-* **fasta** If set, code should verify input is a valid fasta file
-
-* **nucleotidefasta** If set, code should verify input is a valid nucleotide fasta file
-
-* **peptidefasta** If set, code should verify input is a valid peptide fasta file
-
-
 
 
 ### **value**
