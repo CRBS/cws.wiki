@@ -12,7 +12,7 @@ Below is a Parameter extracted from a [Task][taskjson] in JSON format.
     "type" : "text|textarea|number|file|hidden",
     "displayName" : "Text to display next to field for user",
     "help" : "Tooltip to display for user",
-    "maxLength" : 0,
+    "maxLength" : 0,   kljlkj
     "rows" : 0,
     "columns" : 0,
     "validationHelp" : "Text to display upon validation failure",
