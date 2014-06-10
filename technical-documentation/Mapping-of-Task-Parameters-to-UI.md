@@ -1,4 +1,5 @@
 [htmlinputlink]: http://www.w3schools.com/tags/att_input_type.asp
+[htmltextarealink]: http://www.w3schools.com/tags/tag_textarea.asp
 [kepler]: https://kepler-project.org/
 [taskjson]: Task-Json
 This page describes how to map Task Parameters to HTML Input fields.  Each [Task][taskjson] can have multiple Parameters.
@@ -8,10 +9,12 @@ Below is a Parameter extracted from a [Task][taskjson] in JSON format.
 
 ``` JSON
 {
-    "type" : "text|number|file|hidden",
+    "type" : "text|textarea|number|file|hidden",
     "displayName" : "Text to display next to field for user",
     "help" : "Tooltip to display for user",
     "maxLength" : 0,
+    "rows" : 0,
+    "columns" : 0,
     "validationHelp" : "Text to display upon validation failure",
     "validationType" : "digits|string|NUCLEOTIDEFASTA",
     "validationRegex" : null,
@@ -35,13 +38,15 @@ The **type** field defines the type of input the parameter requires.
 
 ```JSON
 {
-    "type" : "text|number|file|hidden",
+    "type" : "text|textarea|number|file|hidden",
 }
 ```
 
 Currently supported types:
 * **text**  is a html input control with attribute **type** set to [text][htmlinputlink]
 
+
+* **textarea**  is a html [textarea tag][htmltextarealink]
 
 
 * **number** is a html input control with attribute **type** set to [text][htmlinputlink] 
