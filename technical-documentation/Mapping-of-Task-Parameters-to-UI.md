@@ -79,6 +79,37 @@ Tooltip text to display to user via a mouse over or help icon that can provide i
  "help" : "Tooltip to display for user",
 }
 ```
+
+### **maxLength**
+
+Defines maximum length in characters that are allowed for **text** parameter type
+
+```JSON
+{
+    "maxLength" : 25
+}
+```
+
+### **rows**
+
+Defines number of rows to display for **textarea** parameter type
+
+```JSON
+{
+   "rows" : 4
+}
+```
+
+### **columns**
+
+Defines number of columns to display for **textarea** parameter type
+
+```JSON
+{
+   "columns" : 50
+}
+```
+
 ### **name**
 
 Internal name for Parameter.  This value matches the internal name of the Parameter in the [Kepler][kepler] workflow.
