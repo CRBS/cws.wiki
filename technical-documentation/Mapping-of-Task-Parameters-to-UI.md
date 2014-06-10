@@ -16,7 +16,7 @@ Below is a Parameter extracted from a [Task][taskjson] in JSON format.
     "rows" : 0,
     "columns" : 0,
     "validationHelp" : "Text to display upon validation failure",
-    "validationType" : "digits|string|NUCLEOTIDEFASTA",
+    "validationType" : "number|digits|string|NUCLEOTIDEFASTA",
     "validationRegex" : null,
     "maxValue" : 0.0,
     "minValue" : 0.0,
@@ -95,8 +95,10 @@ Defines the type of data expected for this parameter.
 
 ```JSON
 {
-  "validationType" : 
+  "validationType" : "number|digits|string|FASTA|NUCLEOTIDEFASTA|PEPTIDEFASTA|FASTA"
 }
+
+
 
 ### **value**
 
