@@ -95,8 +95,24 @@ Defines the type of data expected for this parameter.
 
 ```JSON
 {
-  "validationType" : "number|digits|string|FASTA|NUCLEOTIDEFASTA|PEPTIDEFASTA|FASTA"
+  "validationType" : "number|digits|string|fasta|nucleotidefasta|peptidefasta"
 }
+```
+
+Currently supported types:
+
+* **number** Allow only floating point numbers or numbers with decimals (24.5, 12, -1234.23433)
+
+* **digits** Allow only digits that are wholenumbers ie (1,2,3,34,-1,-10). A (-) at the start is allowed to denote negative numbers
+
+* **string** Allow ASCI characters
+
+* **fasta** If set, code should verify input is a valid fasta file
+
+* **nucleotidefasta** If set, code should verify input is a valid nucleotide fasta file
+
+* **peptidefasta** If set, code should verify input is a valid peptide fasta file
+
 
 
 
