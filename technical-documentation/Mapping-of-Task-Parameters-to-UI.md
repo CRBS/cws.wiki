@@ -9,7 +9,7 @@ Below is a Parameter extracted from a [Task][taskjson] in JSON format.
 
 ``` JSON
 {
-    "type" : "text|textarea|number|file|hidden",
+    "type" : "text|textarea|file|hidden",
     "displayName" : "Text to display next to field for user",
     "help" : "Tooltip to display for user",
     "maxLength" : 0,
@@ -49,12 +49,7 @@ Currently supported types:
 * **textarea**  is a html [textarea tag][htmltextarealink]
 
 
-* **number** is a html input control with attribute **type** set to [text][htmlinputlink] 
-
-
-
 * **file** is a html input control with attribute **type** set to [file][htmlinputlink] 
-
 
 
 * **hidden**  is a html input control with attribute **type** set to [hidden][htmlinputlink]  *These Parameters should* **NOT** *be displayed to the user, but passed on when creating the Task.*
@@ -223,36 +218,6 @@ Some Textarea Parameter: <textarea> rows="2" cols="10">hi</textarea>
 HTML UI
 
 ![HTML UI Textarea Field](technical-documentation/images/textareafield.png)
-
-
-### Number Parameter
-
-JSON
-```JSON
-{
-    "type" : "number",
-    "displayName" : "Some Number Parameter",
-    "help" : "Tooltip to display for user",
-    "maxLength" : 20,
-    "validationHelp" : null,
-    "validationType" : null,
-    "validationRegex" : null,
-    "maxValue" : 0.0,
-    "minValue" : 0.0,
-    "delimiterValue" : null,
-    "isAdvanced" : false,
-    "isRequired" : true,
-    "maxFileSize" : 0,
-    "valueMap" : null,
-    "name" : "numparam",
-    "value" : "20"
-  }
-```
-HTML
-```HTML
-Some Number Parameter: <input type="text" value="20" name="numparam">
-```
-*HTML support for* **number** *is bad so just use* **text**
 
 ### File Parameter
 
