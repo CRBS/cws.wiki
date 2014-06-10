@@ -191,6 +191,40 @@ HTML UI
 
 ![HTML UI Text Field](technical-documentation/images/textfield.png)
 
+### Text Parameter
+
+JSON
+```JSON
+{
+    "type" : "textarea",
+    "displayName" : "Some Textarea Parameter",
+    "help" : "Tooltip to display for user",
+    "maxLength" : 20,
+    "rows" : 2,
+    "columns" : 10,
+    "validationHelp" : null,
+    "validationType" : null,
+    "validationRegex" : null,
+    "maxValue" : 0.0,
+    "minValue" : 0.0,
+    "delimiterValue" : null,
+    "isAdvanced" : false,
+    "isRequired" : true,
+    "maxFileSize" : 0,
+    "valueMap" : null,
+    "name" : "yikes",
+    "value" : "hi"
+  }
+```
+HTML
+```HTML
+Some Textarea Parameter: <textarea> rows="2" cols="10">hi</textarea>
+```
+HTML UI
+
+![HTML UI Textarea Field](technical-documentation/images/textareafield.png)
+
+
 ### Number Parameter
 
 JSON
