@@ -1,5 +1,6 @@
 [htmlinputlink]: http://www.w3schools.com/tags/att_input_type.asp
 [htmltextarealink]: http://www.w3schools.com/tags/tag_textarea.asp
+[htmlselectlink]: http://www.w3schools.com/tags/tag_select.asp
 [kepler]: https://kepler-project.org/
 [taskjson]: Task-Json
 This page describes how to map Task Parameters to HTML Input fields.  Each [Task][taskjson] can have multiple Parameters.
@@ -9,7 +10,7 @@ Below is a Parameter extracted from a [Task][taskjson] in JSON format.
 
 ``` JSON
 {
-    "type" : "text|textarea|file|hidden",
+    "type" : "text|textarea|dropdown|file|hidden",
     "displayName" : "Text to display next to field for user",
     "help" : "Tooltip to display for user",
     "maxLength" : 0,
@@ -38,7 +39,7 @@ The **type** field defines the type of input the parameter requires.
 
 ```JSON
 {
-    "type" : "text|textarea|number|file|hidden",
+    "type" : "text|textarea|dropdown|number|file|hidden",
 }
 ```
 
@@ -48,9 +49,9 @@ Currently supported types:
 
 * **textarea**  is a html [textarea tag][htmltextarealink]
 
+* **dropdown** is a html [select tag][htmlselectlink]
 
 * **file** is a html input control with attribute **type** set to [file][htmlinputlink] 
-
 
 * **hidden**  is a html input control with attribute **type** set to [hidden][htmlinputlink]  *These Parameters should* **NOT** *be displayed to the user, but passed on when creating the Task.*
 
