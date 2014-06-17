@@ -160,11 +160,11 @@ Default or initial value to set the field to when displaying to the user.
 
    If the type is **dropdown** this value should be set to a web URL and will be fetched by the service when a single workflow is requested.  Some services require authentication to be passed on and this service will detect and replace the following tags in the URL with values described:
 
-**${userlogin}** -- Any instances of this in URL will be replaced with the **userlogin** query parameter value
+**@@userlogin@@** -- Any instances of this in URL will be replaced with the **userlogin** query parameter value
 
-**${usertoken}** -- Any instances of this in URL will be replaced with the **usertoken** query parameter value
+**@@usertoken@@** -- Any instances of this in URL will be replaced with the **usertoken** query parameter value
 
-**${logintorunas}** -- Any instances of this in URL will be replaced with the **runasuser** query parameter value
+**@@user@@** -- Any instances of this in URL will be replaced with the **runasuser** query parameter value
 
 **${requestorip}** -- Any instances of this in URL will be replaced with requestors ip address
 
