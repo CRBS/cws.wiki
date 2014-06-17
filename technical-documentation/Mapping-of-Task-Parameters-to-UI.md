@@ -166,9 +166,6 @@ Default or initial value to set the field to when displaying to the user.
 
 **@@user@@** -- Any instances of this in URL will be replaced with the **runasuser** query parameter value
 
-**${requestorip}** -- Any instances of this in URL will be replaced with requestors ip address
-
-
 
 ```JSON
 {
