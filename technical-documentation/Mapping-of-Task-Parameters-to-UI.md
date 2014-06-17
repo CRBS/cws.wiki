@@ -21,7 +21,8 @@ Below is a Parameter extracted from a [Task][taskjson] in JSON format.
     "validationRegex" : null,
     "maxValue" : 0.0,
     "minValue" : 0.0,
-    "delimiterValue" : null,
+    "nameValueDelimiter" : null,
+    "lineDelimiter" : null,
     "isAdvanced" : false,
     "isRequired" : true,
     "maxFileSize" : 20000000,
@@ -143,13 +144,13 @@ Currently supported types:
 * **string** Allow ASCI characters.  Can be limited by **validationRegex** 
 
 
-### **delimiterValue**
+### **nameValueDelimiter**
 
 Defines the delimiter used when parsing data from URL in **value** field for parameters of type **dropdown**.  A default delimiter is **==**
 
 ```JSON
 {
-  "delimiterValue" : "=="
+  "nameValueDelimiter" : "=="
 }
 ```
 
@@ -192,7 +193,8 @@ JSON
     "validationRegex" : null,
     "maxValue" : 0.0,
     "minValue" : 0.0,
-    "delimiterValue" : null,
+    "nameValueDelimiter" : null,
+    "lineDelimiter" : null,
     "isAdvanced" : false,
     "isRequired" : true,
     "maxFileSize" : 0,
@@ -225,7 +227,8 @@ JSON
     "validationRegex" : null,
     "maxValue" : 0.0,
     "minValue" : 0.0,
-    "delimiterValue" : null,
+    "nameValueDelimiter" : null,
+    "lineDelimiter" : null,
     "isAdvanced" : false,
     "isRequired" : true,
     "maxFileSize" : 0,
@@ -258,7 +261,8 @@ JSON
     "validationRegex" : null,
     "maxValue" : 0.0,
     "minValue" : 0.0,
-    "delimiterValue" : null,
+    "nameValueDelimiter" : null,
+    "lineDelimiter" : null,
     "isAdvanced" : false,
     "isRequired" : true,
     "maxFileSize" : 0,
