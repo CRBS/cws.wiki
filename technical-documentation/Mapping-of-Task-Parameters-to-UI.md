@@ -154,6 +154,11 @@ Default or initial value to set the field to when displaying to the user.
 }
 ```
 
+**NOTE:** In the case of **type** **dropdown** the value should be set to a web URL 
+(ie http://www.myservice..) and when retrieving a single Workflow the service will fetch the URL and
+set its contents in the value map.  
+
+
 # Examples
 
 ### Text Parameter
