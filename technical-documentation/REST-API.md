@@ -9,7 +9,7 @@ The CRBS Workflow Service REST API provides methods to create workflows and task
 * userlogin -- Your login
 * usertoken -- A unique token string
 
-**Every REST call can also optionally take this query parameter which lets the caller perform an operation on behalf of another user. 
+**Every REST call can also optionally take this query parameter which lets the caller perform an operation on behalf of another user.**
 
  * runasuser -- login of user to perform the operation as.  The authentication still relies on values of **userlogin** and **usertoken**.  This is useful for web gateways running jobs for other users
 
