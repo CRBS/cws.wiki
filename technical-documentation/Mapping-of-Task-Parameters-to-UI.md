@@ -135,6 +135,16 @@ Defines the type of data expected for this parameter.
 }
 ```
 
+### **delimiterValue**
+
+Defines the delimiter used when parsing data from URL in **value** field for parameters of type **dropdown**.  A default delimiter is **==**
+
+```JSON
+{
+  "delimiterValue" : "=="
+}
+```
+
 Currently supported types:
 
 * **number** Allow only floating point numbers or numbers with decimals (24.5, 12, -1234.23433). Can be limited by **maxValue** and **minValue** 
