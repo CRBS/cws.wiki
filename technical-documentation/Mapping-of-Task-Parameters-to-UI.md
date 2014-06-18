@@ -17,7 +17,7 @@ Below is a Parameter extracted from a [Task][taskjson] in JSON format.
     "rows" : 0,
     "columns" : 0,
     "validationHelp" : "Text to display upon validation failure",
-    "validationType" : "number|digits|string|NUCLEOTIDEFASTA",
+    "validationType" : "number|digits|string",
     "validationRegex" : null,
     "maxValue" : 0.0,
     "minValue" : 0.0,
