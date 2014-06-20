@@ -3,10 +3,11 @@
 [htmlselectlink]: http://www.w3schools.com/tags/tag_select.asp
 [kepler]: https://kepler-project.org/
 [taskjson]: Task-Json
-This page describes how to map Task Parameters to HTML Input fields.  Each [Task][taskjson] can have multiple Parameters.
+[workflowjson]: Workflow-Json
+This page describes how to map Workflow Parameters to HTML Input fields.  Each [Workflow][workflowjson] can have multiple Parameters.
 
 
-Below is a Parameter extracted from a [Task][taskjson] in JSON format.
+Below is a Parameter extracted from a [Workflow][workflowjson] in JSON format.
 
 ``` JSON
 {
