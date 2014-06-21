@@ -174,9 +174,16 @@ Default or initial value to set the field to when displaying to the user.
     "value" : "/somepath"
 }
 ```
-### *selected*
+### **selected**
 
 Defines selected value for parameters of type **dropdown**  This value is the value displayed to the user from the **valuemap** or what is known as the **name** in the **name=>value** map
+
+```JSON
+{
+   "selected" : "red"
+}
+```
+
 
 # Examples
 
