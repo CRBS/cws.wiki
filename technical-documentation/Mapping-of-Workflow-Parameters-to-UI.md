@@ -219,7 +219,7 @@ HTML UI
 
 ![HTML UI Text Field](technical-documentation/images/textfield.png)
 
-### Text Parameter
+### Textarea Parameter
 
 JSON
 ```JSON
