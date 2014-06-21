@@ -29,7 +29,8 @@ Below is a Parameter extracted from a [Workflow][workflowjson] in JSON format.
     "maxFileSize" : 20000000,
     "valueMap" : null,
     "name" : "examplefileparam",
-    "value" : "/somepath"
+    "value" : "/somepath",
+    "selected" : "Defines selected name for parameters of type dropdown"
   }
 ```
 
