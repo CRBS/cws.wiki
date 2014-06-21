@@ -26,7 +26,8 @@
     "isRequired" : false,
     "delimiterValue" : null,
     "maxFileSize" : 0,
-    "valueMap" : null
+    "valueMap" : null,
+    "selected" : null
   }, {
     "name" : "bar",
     "value" : "7",
@@ -47,7 +48,8 @@
     "isRequired" : false,
     "delimiterValue" : null,
     "maxFileSize" : 0,
-    "valueMap" : null
+    "valueMap" : null,
+    "selected" : null
   } ],
   "parentWorkflow" : null
 }
