@@ -197,5 +197,11 @@ Obtains a list of WorkspaceFiles in [Json][4] format.
 
 * **synced** If set to **true** returns only [WorkspaceFiles][4] that have been synchronized to cluster
 
-##### Return: Json representation of WorkspaceFile [Example return][4]
-##### Error: Returns 500 Internal Service Error 
+##### Return: `Json representation of WorkspaceFile [Example return][4]`
+##### Error: `Returns 500 Internal Service Error`
+
+Example **CURL** call:
+``` bash
+curl -X GET \ 
+https://crbsworkflow.appspot.com/rest/workspacefiles?userlogin=bob&usertoken=23490fsdf890sdf0&synced=true
+```
