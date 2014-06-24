@@ -1,6 +1,7 @@
 [1]: /CAMERA/cws/wiki/Workflow-Json
 [2]: /CAMERA/cws/wiki/Task-Json
 [3]: http://en.wikipedia.org/wiki/Unix_time
+[4]: /CAMERA/cws/wiki/WorkspaceFile-Json
 # REST API
 
 The CRBS Workflow Service REST API provides methods to create workflows and tasks as well as obtain a list of those objects.
@@ -184,3 +185,17 @@ Example **CURL** call:
 curl -X GET \ 
 https://crbsworkflow.appspot.com/rest/tasks/1?userlogin=bob&usertoken=23490fsdf890sdf0&status=Running&owner=bob&noparams=true&noworkflowparams=true&notsubmittedtoscheduler=true
 ```
+
+## Get a list of Workspace Files
+
+Obtains a list of WorkspaceFiles in [Json][4] format.  
+
+##### Method: `GET`   
+##### Path: `/rest/workspacefiles?userlogin=<LOGIN USERNAME>&usertoken=<TOKEN STRING>&synced=[]`
+##### Content-Type: `application/json`
+##### Query Parameters:
+
+* **synced** If set to **true** returns only [WorkspaceFiles][4] that have been synchronized to cluster
+
+##### Return: Json representation of WorkspaceFile [Example return][4]
+##### Error: Returns 500 Internal Service Error 
