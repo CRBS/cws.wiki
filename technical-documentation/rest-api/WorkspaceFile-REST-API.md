@@ -40,3 +40,23 @@ curl -X GET \
 https://crbsworkflow.appspot.com/rest/workspacefiles/1?userlogin=bob&usertoken=23490fsdf890sdf0&adduploadurl=true
 ```
 
+## Create WorkspaceFile
+
+Creates a new WorkspaceFile.  Upon success a [Json][4] representation of the WorkspaceFile is returned with **id** set and depending on **query parameters** set the **uploadURL** is alos set.
+
+##### Method: `POST`   
+##### Path: `/rest/workspacefile?userlogin=<LOGIN USERNAME>&usertoken=<TOKEN STRING>&adduploadurl=[]`
+##### Content-Type: `application/json`
+##### Content: 
+
+[Json][4] representation of WorkspaceFile.  If create date is not set it is set to time of insert.  The **id** is ignored at present
+
+##### Return: `Json representation of WorkspaceFile with id set` [Example return][4]
+##### Error: `Returns 500 Internal Service Error`
+
+Example **CURL** call:
+``` bash
+curl -X POST -H "Content-Type: application/json" \
+-d '{"createDate" : null,"description" : "text about file","blobKey" : null,"md5" : null,"deleted" : false, "dir" : false, "sourceTaskId" : null, "uploadURL" : null, "owner" : "bob", "id" : null, "type" : "png", "path" : null, "name" : "foo.png", "size" : 123123}' https://crbsworkflow.appspot.com/rest/workspacefile?userlogin=bob&usertoken=23490fsdf890sdf0
+```
+
