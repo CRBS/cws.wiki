@@ -195,7 +195,7 @@ Obtains a list of WorkspaceFiles in [Json][4] format.
 ##### Content-Type: `application/json`
 ##### Query Parameters:
 
-* **synced** If set to **true** returns only [WorkspaceFiles][4] that have been synchronized to cluster
+* **synced**  If set to **true** returns only [WorkspaceFiles][4] that have been synchronized to cluster (valid values **true**|**false**)
 
 ##### Return: `Json representation of WorkspaceFile [Example return][4]`
 ##### Error: `Returns 500 Internal Service Error`
