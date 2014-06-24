@@ -11,7 +11,7 @@ Obtains a list of WorkspaceFiles in [Json][4] format.
 
 * **synced**  If set to **true** returns only [WorkspaceFiles][4] that have been synchronized to cluster (valid values **true**|**false**)
 
-##### Return: `Json representation of WorkspaceFiles [Example return][4]`
+##### Return: `Json representation of WorkspaceFiles` [Example return][4]
 ##### Error: `Returns 500 Internal Service Error`
 
 Example **CURL** call:
@@ -31,7 +31,7 @@ Obtains a single WorkspaceFile in [Json][4] format.  An optional parameter cause
 
 * **adduploadurl** Set to **true** will result in **uploadurl** to be set in resulting [Json][4] which can be **POSTED** to for file upload
 
-##### Return: `Json representation of WorkspaceFile [Example return][4]`
+##### Return: `Json representation of WorkspaceFile` [Example return][4]
 ##### Error: `Returns 500 Internal Service Error`
 
 Example **CURL** call:
