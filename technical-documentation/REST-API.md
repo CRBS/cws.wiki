@@ -2,6 +2,7 @@
 [2]: /CAMERA/cws/wiki/Task-Json
 [3]: http://en.wikipedia.org/wiki/Unix_time
 [4]: /CAMERA/cws/wiki/WorkspaceFile-Json
+[5]: /CAMERA/cws/wiki/WorkspaceFile-REST-API
 # REST API
 
 The CRBS Workflow Service REST API provides methods to create workflows and tasks as well as obtain a list of those objects.
@@ -15,6 +16,7 @@ The CRBS Workflow Service REST API provides methods to create workflows and task
  * *runasuser* -- login of user to perform the operation as.  The authentication still relies on values of **userlogin** and **usertoken**.  This is useful for web gateways running jobs for other users
 
 
+## [WorkspaceFiles][5]
 
 ## Create a Workflow
 
@@ -186,42 +188,3 @@ curl -X GET \
 https://crbsworkflow.appspot.com/rest/tasks/1?userlogin=bob&usertoken=23490fsdf890sdf0&status=Running&owner=bob&noparams=true&noworkflowparams=true&notsubmittedtoscheduler=true
 ```
 
-## Get a list of Workspace Files
-
-Obtains a list of WorkspaceFiles in [Json][4] format.  
-
-##### Method: `GET`   
-##### Path: `/rest/workspacefiles?userlogin=<LOGIN USERNAME>&usertoken=<TOKEN STRING>&synced=[]`
-##### Content-Type: `application/json`
-##### Query Parameters:
-
-* **synced**  If set to **true** returns only [WorkspaceFiles][4] that have been synchronized to cluster (valid values **true**|**false**)
-
-##### Return: `Json representation of WorkspaceFiles [Example return][4]`
-##### Error: `Returns 500 Internal Service Error`
-
-Example **CURL** call:
-``` bash
-curl -X GET \ 
-https://crbsworkflow.appspot.com/rest/workspacefiles?userlogin=bob&usertoken=23490fsdf890sdf0&synced=true
-```
-
-## Get a Workspace File
-
-Obtains a single WorkspaceFile in [Json][4] format.  An optional parameter causes inclusion of upload URL that can be used to a upload a file, see **Query Parameters** below.
-
-##### Method: `GET`   
-##### Path: `/rest/workspacefiles/<WORKSPACEFILE ID>?userlogin=<LOGIN USERNAME>&usertoken=<TOKEN STRING>&adduploadurl=[]`
-##### Content-Type: `application/json`
-##### Query Parameters:
-
-* **adduploadurl** Set to **true** will result in **uploadurl** to be set in resulting [Json][4] which can be **POSTED** to for file upload
-
-##### Return: `Json representation of WorkspaceFile [Example return][4]`
-##### Error: `Returns 500 Internal Service Error`
-
-Example **CURL** call:
-``` bash
-curl -X GET \ 
-https://crbsworkflow.appspot.com/rest/workspacefiles/1?userlogin=bob&usertoken=23490fsdf890sdf0&adduploadurl=true
-```
