@@ -1,4 +1,5 @@
 [4]: /CAMERA/cws/wiki/WorkspaceFile-Json
+[5]: /CAMERA/cws/wiki/Posting-workspace-file-to-upload-url
 
 ## Get a list of Workspace Files
 
@@ -42,7 +43,7 @@ https://crbsworkflow.appspot.com/rest/workspacefiles/1?userlogin=bob&usertoken=2
 
 ## Create WorkspaceFile
 
-Creates a new WorkspaceFile.  Upon success a [Json][4] representation of the WorkspaceFile is returned with **id** set and depending on **query parameters** set the **uploadURL** is also set.  The caller can then post the file to this url setting the id to workspace id. 
+Creates a new WorkspaceFile.  Upon success a [Json][4] representation of the WorkspaceFile is returned with **id** set and depending on **query parameters** set the **uploadURL** is also set.  The caller can then post the file to this url setting the id to workspace id. [See for example][5]
 
 ##### Method: `POST`   
 ##### Path: `/rest/workspacefile?userlogin=<LOGIN USERNAME>&usertoken=<TOKEN STRING>&adduploadurl=[]`
