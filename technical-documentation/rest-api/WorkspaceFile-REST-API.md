@@ -58,14 +58,14 @@ Creates a new WorkspaceFile.  Upon success a [Json][4] representation of the Wor
 Example **CURL** call:
 ``` bash
 curl -X POST -H "Content-Type: application/json" \
--d '{"createDate" : null,"description" : "text about file","blobKey" : null,"md5" : null,"deleted" : false, "dir" : false, "sourceTaskId" : null, "uploadURL" : null, "owner" : "bob", "id" : null, "type" : "png", "path" : null, "name" : "foo.png", "size" : 123123}' https://crbsworkflow.appspot.com/rest/workspacefile?userlogin=bob&usertoken=23490fsdf890sdf0
+-d '{"createDate" : null,"description" : "text about file","blobKey" : null,"md5" : null,"deleted" : false, "dir" : false, "sourceTaskId" : null, "uploadURL" : null, "owner" : "bob", "id" : null, "type" : "png", "path" : null, "name" : "foo.png", "size" : 123123}' https://crbsworkflow.appspot.com/rest/workspacefiles?userlogin=bob&usertoken=23490fsdf890sdf0
 ```
 ## Update WorkspaceFile
 
 Updates an existing WorkspaceFile.  At the moment update lets caller update the **path** via a **query parameter**
 
 ##### Method: `POST`   
-##### Path: `/rest/workspacefile/<WORKSPACEFILE_ID>?userlogin=<LOGIN USERNAME>&usertoken=<TOKEN STRING>&path=[]`
+##### Path: `/rest/workspacefiles/<WORKSPACEFILE_ID>?userlogin=<LOGIN USERNAME>&usertoken=<TOKEN STRING>&path=[]`
 ##### Content-Type: `application/json`
 ##### Content: 
 
@@ -81,6 +81,6 @@ None
 Example **CURL** call:
 ``` bash
 curl -X POST -H "Content-Type: application/json" \
--d '{}' https://crbsworkflow.appspot.com/rest/workspacefile/1?userlogin=bob&usertoken=23490fsdf890sdf0&path=%2Fhome%2Ffoo%2Ffoo.png
+-d '{}' https://crbsworkflow.appspot.com/rest/workspacefiles/1?userlogin=bob&usertoken=23490fsdf890sdf0&path=%2Fhome%2Ffoo%2Ffoo.png
 ```
 
