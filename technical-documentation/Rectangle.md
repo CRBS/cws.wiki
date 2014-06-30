@@ -6,6 +6,9 @@ Description of **Rectangle** from Kepler documentation:
 
 Example of Kepler with **Rectangle** on the canvas
 
-![Example Workflow](technical-documentation/images/rectangle.png)
+![Example Workflow](technical-documentation/images/rectangle_labeled.png)
 
+The arrow above next to label **Drag from here** is the location under the **Components**
+where the **Rectangle** can be found and the arrow under **Rectangle on canvas** shows
+a **Rectangle** on the canvas of the workflow.  
 
