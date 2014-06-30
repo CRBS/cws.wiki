@@ -2,9 +2,3 @@ CRBS Workflow Service Workflows are Kepler Workflows built following a set of co
 
 Here is an example workflow which generates a UI shown in the screen shot below
 ![Example Workflow](technical-documentation/images/example_wf_zoomedout.png)
-
-
-<form>
-First name: <input type="text" name="firstname"><br>
-Last name: <input type="text" name="lastname">
-</form> 
