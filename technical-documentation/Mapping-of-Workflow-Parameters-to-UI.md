@@ -54,7 +54,7 @@ Currently supported types:
 
 * **dropdown** is a html [select tag][htmlselectlink]
 
-* **file** is a html input control with attribute **type** set to [file][htmlinputlink] 
+* **file** is a html input control with attribute **type** set to [file][htmlinputlink] See (File-Parameter-Type) for more information.
 
 * **hidden**  is a html input control with attribute **type** set to [hidden][htmlinputlink]  *These Parameters should* **NOT** *be displayed to the user, but passed on when creating the Task.*
 
