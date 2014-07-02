@@ -1,0 +1,1 @@
+The File Parameter Type is a special parameter in that its value in the Task is not the value to use, but should be the id of a workspacefile.  
