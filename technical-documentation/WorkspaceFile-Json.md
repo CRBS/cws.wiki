@@ -7,7 +7,7 @@
   "path" : "/home/foo/bob/123/foo.png",
   "owner" : "bob",
   "dir" : false,
-  "sourceTaskId" : null,
+  "sourceJobId" : null,
   "md5" : "cec200b3e7c2c013fecdaaa5cceaf526",
   "uploadURL" : null,
   "createDate" : 1405827699198,

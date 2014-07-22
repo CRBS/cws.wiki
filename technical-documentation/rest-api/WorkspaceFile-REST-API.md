@@ -58,7 +58,7 @@ Creates a new WorkspaceFile.  Upon success a [Json][4] representation of the Wor
 Example **CURL** call:
 ``` bash
 curl -X POST -H "Content-Type: application/json" \
--d '{"createDate" : null,"description" : "text about file","blobKey" : null,"md5" : null,"deleted" : false, "dir" : false, "sourceTaskId" : null, "uploadURL" : null, "owner" : "bob", "id" : null, "type" : "png", "path" : null, "name" : "foo.png", "size" : 123123}' https://crbsworkflow.appspot.com/rest/workspacefiles?userlogin=bob&usertoken=23490fsdf890sdf0
+-d '{"createDate" : null,"description" : "text about file","blobKey" : null,"md5" : null,"deleted" : false, "dir" : false, "sourceJobId" : null, "uploadURL" : null, "owner" : "bob", "id" : null, "type" : "png", "path" : null, "name" : "foo.png", "size" : 123123}' https://crbsworkflow.appspot.com/rest/workspacefiles?userlogin=bob&usertoken=23490fsdf890sdf0
 ```
 ## Update WorkspaceFile
 

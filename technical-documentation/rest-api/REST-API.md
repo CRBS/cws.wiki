@@ -1,9 +1,9 @@
 [5]: /CAMERA/cws/wiki/WorkspaceFile-REST-API
 [6]: /CAMERA/cws/wiki/Workflow-REST-API
-[7]: /CAMERA/cws/wiki/Task-REST-API
+[7]: /CAMERA/cws/wiki/Job-REST-API
 # REST API
 
-The CRBS Workflow Service REST API provides methods to create workflows, tasks, and workspace files as well as obtain a list of those objects.
+The CRBS Workflow Service REST API provides methods to create workflows, jobs, and workspace files as well as obtain a list of those objects.
 
 **Every REST call below requires the following 2 query parameters to be appended to the URL as part of the authentication.**
 * *userlogin* -- Your login
@@ -18,7 +18,7 @@ The CRBS Workflow Service REST API provides methods to create workflows, tasks, 
 
 ### [Workflows][6]
 
-### [Tasks][7]
+### [Jobs][7]
 
 
 

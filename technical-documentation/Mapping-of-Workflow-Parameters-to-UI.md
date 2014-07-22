@@ -2,7 +2,7 @@
 [htmltextarealink]: http://www.w3schools.com/tags/tag_textarea.asp
 [htmlselectlink]: http://www.w3schools.com/tags/tag_select.asp
 [kepler]: https://kepler-project.org/
-[taskjson]: Task-Json
+[jobjson]: Job-Json
 [workflowjson]: Workflow-Json
 This page describes how to map Workflow Parameters to HTML Input fields.  Each [Workflow][workflowjson] can have multiple Parameters.
 
@@ -56,7 +56,7 @@ Currently supported types:
 
 * **file** is a html input control with attribute **type** set to [file][htmlinputlink] See [File Parameter Type](File-Parameter-Type) for more information.
 
-* **hidden**  is a html input control with attribute **type** set to [hidden][htmlinputlink]  *These Parameters should* **NOT** *be displayed to the user, but passed on when creating the Task.*
+* **hidden**  is a html input control with attribute **type** set to [hidden][htmlinputlink]  *These Parameters should* **NOT** *be displayed to the user, but passed on when creating the Job.*
 
 
 ### **displayName**

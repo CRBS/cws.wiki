@@ -1,0 +1,114 @@
+[1]: /CAMERA/cws/wiki/Workflow-Json
+[2]: /CAMERA/cws/wiki/Job-Json
+[3]: http://en.wikipedia.org/wiki/Unix_time
+[4]: /CAMERA/cws/wiki/WorkspaceFile-Json
+[5]: /CAMERA/cws/wiki/WorkspaceFile-REST-API
+[6]: /CAMERA/cws/wiki/Workflow-REST-API
+
+
+## Create a Job
+
+Creates a Job
+
+##### Method: `POST`   
+##### Path: `/rest/jobs?userlogin=<LOGIN USERNAME>&usertoken=<TOKEN STRING>`
+##### Content-Type: `application/json`
+##### Content:
+
+[Json][2] representation of Job.  If create date is not set, it is set to time of insert.  A Workflow must be set in Job with at least the **id** field set.  
+
+##### Return: `Json representation of Job with id set` [Example return][2]
+##### Error: `Returns 500 Internal Service Error`
+
+Example **CURL** call:
+``` bash
+curl -X POST -H "Content-Type: application/json" \
+-d '{
+  "id" : null,
+  "name" : "some job",
+  "owner" : "someuser",
+  "parameters" : [ {
+    "name" : "param1",
+    "value" : "some value"
+  } ],
+  "workflow" : {
+    "id" : 10,
+    "parentWorkflow" : null
+  }
+}' \ 
+https://crbsworkflow.appspot.com/rest/jobs?userlogin=bob&usertoken=23490fsdf890sdf0
+```
+
+## Update a Job
+
+Updates a Job using Query Parameters attached to end of URL.  
+
+##### Method: `POST`   
+##### Path: `/rest/jobs/<JOB ID>?userlogin=<LOGIN USERNAME>&usertoken=<TOKEN STRING>&status=[]&estcpu=[]&estruntime=[]&estdisk=[]&submitdate=[]&startdate=[]&finishdate=[]&submittedtosched=[]&jobid=[]`
+##### Content-Type: `application/json`
+##### Content:
+
+Just pass **{}** since the **id** of the Job is passed in the URL.  
+
+##### Query Parameters:
+
+* **status** Sets status of Job
+* **estcpu** Sets estimated CPU in seconds needed to complete this Job
+* **estruntime** Sets estimated walltime of Job in seconds
+* **estdisk**  Sets estimated disk that will be consumed in bytes
+* **submitdate** Sets Job submit date.  Should be milliseconds since [Epoch][3]
+* **startdate** Sets Job start date.  Should be milliseconds since [Epoch][3]
+* **finishdate** Sets Job Finish date.  Should be milliseconds since [Epoch][3]
+* **submittedtosched** Set to true if Job has been submitted to cluster or false if not.
+* **jobid** Sets the cluster job id
+* **downloadurl**
+
+##### Return: `Json representation of Job with changes` [Example return][2]
+##### Error: `Returns 500 Internal Service Error`
+
+Example **CURL** call:
+``` bash
+curl -X POST -H "Content-Type: application/json" \
+-d '{}' \ 
+https://crbsworkflow.appspot.com/rest/jobs/123234?userlogin=bob&usertoken=23490fsdf890sdf0&status=Error&estcpu=123&estruntime=4444&estdisk=234234&submitdate=1400201297000&startdate=1400201297000&finishdate=1400201297000&submittedtosched=true&jobid=34545
+```
+
+## Get a Job
+
+Obtains a single Job in [Json][2] format by **id**
+
+##### Method: `GET`   
+##### Path: `/rest/jobs/<JOB ID>?userlogin=<LOGIN USERNAME>&usertoken=<TOKEN STRING>`
+##### Content-Type: `application/json`
+##### Return: `Json representation of Job` [Example return][2]
+##### Error: `Returns 500 Internal Service Error`
+
+Example **CURL** call:
+``` bash
+curl -X GET \ 
+https://crbsworkflow.appspot.com/rest/jobs/1?userlogin=bob&usertoken=23490fsdf890sdf0
+```
+
+## Get a list of Jobs
+
+Obtains a list of Jobs in [Json][2] format.  The list can be filtered by parameters added to the URL.
+
+##### Method: `GET`   
+##### Path: `/rest/jobs/<JOB ID>?userlogin=<LOGIN USERNAME>&usertoken=<TOKEN STRING>&status=[]&owner=[]&noparams=[]&noworkflowparams=[]&notsubmittedtoscheduler=[]`
+##### Content-Type: `application/json`
+##### Query Parameters:
+* **status** Only return jobs matching status
+* **owner** Only return jobs matching owner
+* **noparams** If set to true omit Parameters for Job
+* **noworkflowparams** If set to true omit Parameters in Workflow
+* **notsubmittedtoscheduler** If set to true return Jobs that have **NOT** been submitted to cluster for processing
+
+##### Return: `Json representation of Job` [Example return][2]
+##### Error: `Returns 500 Internal Service Error`
+
+Example **CURL** call:
+``` bash
+curl -X GET \ 
+https://crbsworkflow.appspot.com/rest/jobs/1?userlogin=bob&usertoken=23490fsdf890sdf0&status=Running&owner=bob&noparams=true&noworkflowparams=true&notsubmittedtoscheduler=true
+```
+

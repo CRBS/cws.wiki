@@ -1,7 +1,7 @@
 ``` Json
 {
   "id" : null,
-  "name" : "some task",
+  "name" : "some job",
   "owner" : "someuser",
   "status" : "Running",
   "createDate" : 1405827699187,
