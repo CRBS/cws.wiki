@@ -28,6 +28,10 @@ In the **Search Components** text field enter **Rectangle** and click the **Sear
 
 ## Step 4 -- Label Rectangles
 
+Move mouse over the upper right rectangle and **right click** to bring up a sub menu.  Select **Customize Name** out of the menu and rename the **Name** and **Display name** to **Workflow Name** (circled in green).  Also check the **Show name** check box (circled in red).  When finished click **Commit** button
+
+![Label Workflow Name](technical-documentation/images/label_workflow_name_rectangle.png)
+
 ## Step 5 -- Add Annotations
 
 ## Step 6 -- Update Annotations
