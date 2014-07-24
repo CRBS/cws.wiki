@@ -34,7 +34,7 @@ Move mouse over the upper right rectangle and **right click** to bring up a sub 
 
 After clicking **Commit** the **Rectangle** should now have the label **Workflow Name** as seen below
 
-![Labeled Workflow Name](technical-documentation/images/label_workflow_name.png)
+![Labeled Workflow Name](technical-documentation/images/labeled_workflow_name.png)
 
 ## Step 5 -- Add Annotations
 
