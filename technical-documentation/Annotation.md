@@ -1,11 +1,12 @@
+[1]: https://kepler-project.org/
 
-Description of **Annotation** from Kepler documentation:
+Description of **Annotation** from [Kepler][1] documentation:
 
     Use the Annotation attribute to annotate a workflow. Double-click the 
     attribute to customize the content, font size, color, and basic 
     formatting (bold and italics).
 
-Example of Kepler with **Annotation** on the canvas
+Example of [Kepler][1] with **Annotation** on the canvas
 
 ![Example Workflow](technical-documentation/images/annotation_labeled.png)
 
