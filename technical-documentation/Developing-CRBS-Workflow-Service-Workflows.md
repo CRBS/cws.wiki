@@ -1,9 +1,10 @@
 [1]: technical-documentation/workflows/example.kar.gz
 [2]: /CAMERA/cws/wiki/Rectangle
 [3]: https://kepler-project.org/
+[4]: /CAMERA/cws/wiki/Annotation
 CRBS Workflow Service Workflows are Kepler Workflows built following a set of conventions to enable them to be run on "headless" (no graphical user display) compute nodes in a cluster.  This document describes conventions to follow to successfully build a Kepler Workflow that can be uploaded and run in the CRBS Workflow Service (CWS)
 
-Screenshot of [example.kar][1] *(Be sure to gunzip file before opening file in [Kepler][3])* workflow which uses [Rectangles][2] and **Annotations**
+Screenshot of [example.kar][1] *(Be sure to gunzip file before opening file in [Kepler][3])* workflow which uses [Rectangles][2] and [Annotations][4]
 to denote parameters that the user should set and see from CRBS Workflow Service (CWS)
 
 ![Example Workflow](technical-documentation/images/example_wf_zoomedout.png)
