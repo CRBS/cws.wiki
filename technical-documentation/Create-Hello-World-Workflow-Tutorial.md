@@ -60,7 +60,7 @@ Replace the **Double click to edit text.** with **Hello World** and click **Comm
 
 ![Hello World Named](technical-documentation/images/hello_world_named.png)
 
-Now do the same for the other **Annotations* as follows:
+Now do the same for the other **Annotations** as follows:
 
 * For the **Annotation** in **Description** setting it to the following
 
@@ -70,10 +70,10 @@ Now do the same for the other **Annotations* as follows:
 
     -- First revistion
 
-* For the **Annotation** in the **User Settable Parameter enter the following on 2 lines
+* For the **Annotation** in the **User Settable Parameter** enter the following on 2 lines
 
-    type=text
-    help=Example text field
+         type=text
+         help=Example text field
 
 Here is a screenshot of the workflow with all of the above changes:
 
