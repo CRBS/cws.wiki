@@ -22,9 +22,9 @@ The **DDF Director** should be listed in the left pane (pointed to by red arrow)
 
 ## Step 3 -- Add Rectangles
 
-In the **Search Components** text field enter **Rectangle** and click the **Search** button.  Drag **5** of these **Rectangles** onto the canvas as seen below, resize and position roughly seen as below.
+In the **Search Components** text field enter **Rectangle** and click the **Search** button.  Drag **4** of these **Rectangles** onto the canvas as seen below.  Be sure to resize and position roughly in a similar fashion.
 
-five_rectangles.png
+![Four Rectangles](technical-documentation/images/four_rectangles.png)
 
 ## Step 4 -- Label Rectangles
 
