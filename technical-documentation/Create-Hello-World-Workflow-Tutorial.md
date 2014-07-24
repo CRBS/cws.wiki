@@ -36,6 +36,14 @@ After clicking **Commit** the **Rectangle** should now have the label **Workflow
 
 ![Labeled Workflow Name](technical-documentation/images/labeled_workflow_name.png)
 
+Using the same technique change the names for all the other Rectangles to the following: 
+
+* For the right center **Rectangle** change its name to **Description** 
+* For the bottom right **Rectangle** change its name to **Release Notes**
+* For the left **Rectangle** change its name to **User Settable Parameter**
+
+![Labeled Rectangles](technical-documentation/images/all_rectangles_labeled.png)
+
 ## Step 5 -- Add Annotations
 
 ## Step 6 -- Update Annotations
