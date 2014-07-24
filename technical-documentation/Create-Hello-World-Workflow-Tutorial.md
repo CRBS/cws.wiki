@@ -12,7 +12,7 @@ Download [Kepler][3], install and launch [Kepler][3]
 
 ## Step 2
 
-In the **Search Components** text field enter **DDF Director** (circled in green) and click the **Search** button (circled in red)
+In the **Search Components** text field enter **DDF Director** (circled in green) and click the **Search** button (circled in red).  This should update the left pane and show the **DDF Director** as seen below.
 
 ![Director Search](technical-documentation/images/director_search.png)
 
