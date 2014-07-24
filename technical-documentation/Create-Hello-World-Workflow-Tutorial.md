@@ -46,7 +46,42 @@ Using the same technique change the names for all the other Rectangles to the fo
 
 ## Step 5 -- Add Annotations
 
+In the **Search Components** text field enter **Annotation** and click the **Search** button.  Drag an **Annotation** into each of the four boxes as seen below.  When dragging the **Annotation** first drop it outside the the **Rectangle**, deselect it, then reselect and drag into the **Rectangle**
+
+![Annotated Rectangles](technical-documentation/images/annotated_rectangles.png)
+
 ## Step 6 -- Update Annotations
+
+Double click on the **Annotation** in the **Workflow Name** **Rectangle**  A dialog like the one should appear:
+
+![Annotated Rectangles](technical-documentation/images/hello_world_annotation_dialog.png)
+
+Replace the **Double click to edit text.** with **Hello World** and click **Commit** to save which should look like this:
+
+![Hello World Named](technical-documentation/images/hello_world_named.png)
+
+Now do the same for the other **Annotations* as follows:
+
+* For the **Annotation** in **Description** setting it to the following
+
+    This workflow prints the value of the parameter to a display actor
+
+* For the **Annotation** in the **Release Notes** enter the following
+
+    -- First revistion
+
+* For the **Annotation** in the **User Settable Parameter enter the following on 2 lines
+
+    type=text
+    help=Example text field
+
+Here is a screenshot of the workflow with all of the above changes:
+
+![All Rectangles Annotated](technical-documentation/images/all_rectangles_annotated.png)
+
+Make sure the **Annotation** is within the **Rectangles** and if needed resize the **Rectangles**
+
+
 
 ## Step 7 -- Add Parameter
 
