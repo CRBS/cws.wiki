@@ -20,3 +20,6 @@ The **DDF Director** should be listed in the left pane (pointed to by red arrow)
 
 ![Director Drag](technical-documentation/images/director_dragged.png)
 
+## Step 3
+
+In the **Search Components** text field enter **Rectangle** and click the **Search** button.  Drag **4** of these **Rectangles** onto the canvas as seen below
