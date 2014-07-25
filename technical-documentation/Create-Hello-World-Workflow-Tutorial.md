@@ -81,9 +81,23 @@ Here is a screenshot of the workflow with all of the above changes:
 
 Make sure the **Annotation** is within the **Rectangles** and if needed resize the **Rectangles**
 
-
-
 ## Step 7 -- Add Parameter
+
+In the **Search Components** text field enter **StringParameter** and click the **Search** button.  Drag an **StringParameter** into the **User Settable Parameter** **Rectangle**.  When dragging the **StringParameter** first drop it outside the the **Rectangle**, deselect it, then reselect and drag into the **Rectangle**
+
+![String Parameter](technical-documentation/images/string_parameter.png)
+
+Right click on the **StringParameter** that was just added and select **Customize Name** in the submenu.  Set the **Name** to **myparam** and the **Display Name** to **My Parameter**  Click **Commit** when finished.  
+
+![All Rectangles Annotated](technical-documentation/images/string_parameter_rename.png)
+
+Double click on the **My Parameter** and set the value in the text field to **hello** and click **OK**
+
+![String Parameter Value](technical-documentation/images/string_parameter_value.png)
+
+Here is what the workflow should look like:
+
+![String Parameter Done](technical-documentation/images/string_parameter_done.png)
 
 ## Step 8 -- Add String Constant 
 
