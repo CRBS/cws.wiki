@@ -10,7 +10,10 @@ CRBS Workflow Service Workflows are Kepler Workflows built following a set of co
 ### [Create Hello World Workflow Tutorial][6]
 
 
+### Conventions
 
+
+### Example Workflow
 
 Screenshot of [example.kar][1] *(Be sure to gunzip file before opening file in [Kepler][3])* workflow which uses a combination of [Rectangles][2],[Annotations][4], and **Parameters**
 to describe and denote parameters that the user should set and see from CRBS Workflow Service (CWS)
