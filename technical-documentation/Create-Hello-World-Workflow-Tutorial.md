@@ -1,10 +1,10 @@
-[1]: technical-documentation/workflows/example.kar.gz
+[1]: technical-documentation/workflows/helloworld.kar.gz
 [2]: /CAMERA/cws/wiki/Rectangle
 [3]: https://kepler-project.org/
 [4]: /CAMERA/cws/wiki/Annotation
 [5]: http://en.wikipedia.org/wiki/Headless_computer
 
-This tutorial provides instructions on how to create this "Hello World" workflow 
+This tutorial provides instructions on how to create this ["Hello World"][1] workflow 
 
 ![Display Connected](technical-documentation/images/display_connected.png)
 
@@ -141,5 +141,5 @@ If successful, this dialog should appear
 
 ![Run Dialog](technical-documentation/images/run_dialog.png)
 
-Congratulations on creating your first workflow.  Be sure to save the workflow by going to **File->Save** in the menu.
+Congratulations on creating your first workflow.  Be sure to save the workflow by going to **File->Save** in the menu.  Here is a copy of ["Hello World"][1] Workflow
 
