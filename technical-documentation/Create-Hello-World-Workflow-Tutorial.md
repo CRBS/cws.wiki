@@ -83,7 +83,7 @@ Make sure the **Annotation** is within the **Rectangles** and if needed resize t
 
 ## Step 7 -- Add Parameter
 
-In the **Search Components** text field enter **StringParameter** and click the **Search** button.  Drag an **StringParameter** into the **User Settable Parameter** **Rectangle**.  When dragging the **StringParameter** first drop it outside the the **Rectangle**, deselect it, then reselect and drag into the **Rectangle**
+In the **Search Components** text field enter **StringParameter** and click the **Search** button.  Drag a **StringParameter** into the **User Settable Parameter** **Rectangle**.  When dragging the **StringParameter** first drop it outside the the **Rectangle**, deselect it, then reselect and drag into the **Rectangle**
 
 ![String Parameter](technical-documentation/images/string_parameter.png)
 
@@ -101,11 +101,11 @@ Here is what the workflow should look like:
 
 ## Step 8 -- Add String Constant
 
-In the **Search Components** text field enter **String Constant** and click the **Search** button.  Drag an **String Constant** onto the Canvas. 
+In the **Search Components** text field enter **String Constant** and click the **Search** button.  Drag a **String Constant** onto the Canvas. 
 
 ![String Constant](technical-documentation/images/string_constant.png)
 
-Double click on the **String Constant** on the canvas which will bring up the following dialog.  Change **NONE** to **1** and set **Value** to **$myparam world** as seen below and click **OK**
+Double click on the **String Constant** on the canvas which will bring up the following dialog.  Change **NONE** to **1** and set **value** to **$myparam world** as seen below and click **OK**
 
 ![String Constant Set](technical-documentation/images/string_constant_set.png)
 
@@ -113,16 +113,20 @@ When done the workflow should look like this:
 
 ![String Constant Done](technical-documentation/images/string_constant_done.png)
 
-
-
- 
-
 ## Step 9 -- Add Display Parameter
 
-## Step 10 -- Save
+In the **Search Components** text field enter **Display** and click the **Search** button.  Drag a **Display** onto the Canvas and put it to the right of the **String Constant** as seen in the figure below.  Scrolling may be needed to find the **Display** actor.
+
+![Display](technical-documentation/images/display.png)
+
+Connect the **String Constant** by holding a left click on the black arrow head (circled in red) and dragging the mouse to the other clear arrow head on the **Display** actor (circled in green).  The figure below shows this action in mid drag
+
+![Display Connect](technical-documentation/images/display_connect.png)
+
+When completed the workflow should look like this:
+
+![Display Connected](technical-documentation/images/display_connected.png)
 
 
+## Step 10 -- Run
 
-
-
-Select 
