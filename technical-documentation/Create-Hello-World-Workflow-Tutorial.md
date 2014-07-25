@@ -130,3 +130,14 @@ When completed the workflow should look like this:
 
 ## Step 10 -- Run
 
+Click the **Run** icon (circled in red) to try out the workflow. 
+
+![Run](technical-documentation/images/run.png)
+
+If successful, this dialog should appear
+
+![Run Dialog](technical-documentation/images/run_dialog.png)
+
+Congratulations on creating your first workflow.  Be sure to save the workflow by going to **File->Save** in the menu.
+
+
