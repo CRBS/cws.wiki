@@ -99,7 +99,23 @@ Here is what the workflow should look like:
 
 ![String Parameter Done](technical-documentation/images/string_parameter_done.png)
 
-## Step 8 -- Add String Constant 
+## Step 8 -- Add String Constant
+
+In the **Search Components** text field enter **String Constant** and click the **Search** button.  Drag an **String Constant** onto the Canvas. 
+
+![String Constant](technical-documentation/images/string_constant.png)
+
+Double click on the **String Constant** on the canvas which will bring up the following dialog.  Change **NONE** to **1** and set **Value** to **$myparam world** as seen below and click **OK**
+
+![String Constant Set](technical-documentation/images/string_constant_set.png)
+
+When done the workflow should look like this:
+
+![String Constant Done](technical-documentation/images/string_constant_done.png)
+
+
+
+ 
 
 ## Step 9 -- Add Display Parameter
 
