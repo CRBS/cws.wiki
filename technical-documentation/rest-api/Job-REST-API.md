@@ -77,6 +77,12 @@ https://crbsworkflow.appspot.com/rest/jobs/123234?userlogin=bob&usertoken=23490f
 
 Obtains a single Job in [Json][2] format by **id**
 
+The output of this method is affected by the permissions the account.  If the account
+is authorized to see all jobs then call will return the job associated with **id** regardless
+of owner.  If the account only is authorized to see their jobs then the job will only 
+be returned if the owner of the job matches the account.  If there is no match then no 
+job will be returned.  
+
 ##### Method: `GET`   
 ##### Path: `/rest/jobs/<JOB ID>?userlogin=<LOGIN USERNAME>&usertoken=<TOKEN STRING>`
 ##### Content-Type: `application/json`
