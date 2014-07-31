@@ -77,7 +77,8 @@ https://crbsworkflow.appspot.com/rest/jobs/123234?userlogin=bob&usertoken=23490f
 
 Obtains a single Job in [Json][2] format by **id**
 
-The output of this method is affected by the permissions the account.  If the account
+The output of this method is affected by the permissions of the account used for
+authentication.  If the account
 is authorized to see all jobs then call will return the job associated with **id** regardless
 of owner.  If the account only is authorized to see their jobs then the job will only 
 be returned if the owner of the job matches the account.  If there is no match then no 
@@ -99,7 +100,8 @@ https://crbsworkflow.appspot.com/rest/jobs/1?userlogin=bob&usertoken=23490fsdf89
 
 Obtains a list of Jobs in [Json][2] format.  The list can be filtered by parameters added to the URL.  
 
-The output of this method is affected by the permissions the account.  If the account
+The output of this method is affected by the permissions of the account used for
+authentication.  If the account
 is authorized to see all jobs then all parameters below are valid.  If the account only is 
 authorized to see their jobs then the **owner** query parameter must be omitted or set to the
 same value as the account login or to a user they **are** allowed to run as.  Any request that
