@@ -91,7 +91,13 @@ https://crbsworkflow.appspot.com/rest/jobs/1?userlogin=bob&usertoken=23490fsdf89
 
 ## Get a list of Jobs
 
-Obtains a list of Jobs in [Json][2] format.  The list can be filtered by parameters added to the URL.
+Obtains a list of Jobs in [Json][2] format.  The list can be filtered by parameters added to the URL.  
+
+The output of this method is effected by the permissions of the **userlogin** passed in.  If the **userlogin**
+is authorized to see all jobs then all parameters below are valid.  If the **userlogin** only is 
+authorized to see their jobs then the **owner** query parameter must be omitted or set to the
+same value as **userlogin** or the user they are allowed to run as, if permitted.  Any request that
+attempts to retrieve data they don't have permission to will result in an error
 
 ##### Method: `GET`   
 ##### Path: `/rest/jobs/<JOB ID>?userlogin=<LOGIN USERNAME>&usertoken=<TOKEN STRING>&status=[]&owner=[]&noparams=[]&noworkflowparams=[]&notsubmittedtoscheduler=[]`
