@@ -13,7 +13,7 @@ The CRBS Workflow Service REST API provides methods to create workflows, jobs, a
 
  * *runasuser* -- login of user to perform the operation as.  The authentication still relies on values of **userlogin** and **usertoken**.  This is useful for web gateways running jobs for other users.  
 
-**NOTE: If *runasuser* is added as a query param, but the user is not authorized to perform tasks as that user, all service calls will fail**
+**NOTE:** If *runasuser* is added as a query param, but the user is not authorized to perform tasks as that user, all service calls will fail
 
 
 ### [WorkspaceFiles][5]
