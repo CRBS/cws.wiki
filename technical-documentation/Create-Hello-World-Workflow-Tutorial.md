@@ -11,7 +11,7 @@ This tutorial provides instructions on how to create this ["Hello World"][1] wor
 
 ## Step 1  -- Initial setup
 
-Download [Kepler][3], install and launch [Kepler][3]
+Download, install and launch [Kepler][3].
 
 ## Step 2  -- Add a Director
 
@@ -142,4 +142,3 @@ If successful, this dialog should appear
 ![Run Dialog](technical-documentation/images/run_dialog.png)
 
 Congratulations on creating your first workflow.  Be sure to save the workflow by going to **File->Save** in the menu.  Here is a copy of ["Hello World"][1] Workflow
-
