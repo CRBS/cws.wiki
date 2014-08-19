@@ -42,15 +42,16 @@ The **type** field defines the type of input the parameter requires.
 
 ```JSON
 {
-    "type" : "text|textarea|dropdown|number|file|hidden",
+    "type" : "text|textarea|checkbox|dropdown|number|file|hidden",
 }
 ```
 
 Currently supported types:
 * **text**  is a html input control with attribute **type** set to [text][htmlinputlink]
 
-
 * **textarea**  is a html [textarea tag][htmltextarealink]
+
+* **checkbox** is a html input control with attribute **type** set to [checkbox][htmlinputlink]
 
 * **dropdown** is a html [select tag][htmlselectlink]
 
