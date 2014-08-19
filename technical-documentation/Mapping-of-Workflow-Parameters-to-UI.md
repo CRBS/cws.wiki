@@ -11,7 +11,7 @@ Below is a Parameter extracted from a [Workflow][workflowjson] in JSON format.
 
 ``` JSON
 {
-    "type" : "text|textarea|dropdown|file|hidden",
+    "type" : "text|textarea|checkbox|dropdown|file|hidden",
     "displayName" : "Text to display next to field for user",
     "help" : "Tooltip to display for user",
     "maxLength" : 0,
