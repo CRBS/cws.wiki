@@ -149,7 +149,7 @@ Currently supported types:
 
 ### **nameValueDelimiter**
 
-Defines the delimiter used when parsing data from URL in **value** field for parameters of type **dropdown**.  A default delimiter is **==**
+Defines the delimiter used when parsing data from URL in **value** field for parameters of type **dropdown**.  A suggested delimiter is **==**
 
 ```JSON
 {
