@@ -9,7 +9,7 @@
 Creates a new Workflow.  Upon success a [Json][1] representation of the Workflow is returned with **id** set.  
 
 ##### Method: `POST`   
-##### Path: `/rest/workflows?userlogin=<LOGIN USERNAME>&usertoken=<TOKEN STRING>`
+##### Path: `/rest/workflows`
 ##### Content-Type: `application/json`
 ##### Content: 
 
@@ -22,7 +22,7 @@ Example **CURL** call:
 ``` bash
 curl -X POST -H "Content-Type: application/json" \
 -d '{"name":"wf9","id":9,"parameters":[{"type":null,"hidden":false,"displayName":"displayP","required":false,"valueMap":null,"help":null,"delimiterValue":null,"validationType":null,"advanced":false,"validationHelp":null,"maxValue":0.0,"minValue":0.0,"maxLength":0,"validationRegex":null,"maxFileSize":0,"name":"pname","value":"theValue"},{"type":null,"hidden":false,"displayName":"displayP2","required":false,"valueMap":null,"help":null,"delimiterValue":null,"validationType":null,"advanced":false,"validationHelp":null,"maxValue":0.0,"minValue":0.0,"maxLength":0,"validationRegex":null,"maxFileSize":0,"name":"pname2","value":"theValue2"}],"description":"workflow 9"}' \ 
-https://crbsworkflow.appspot.com/rest/workflows?userlogin=bob&usertoken=23490fsdf890sdf0
+https://crbsworkflow.appspot.com/rest/workflows
 ```
 
 ## Get a Workflow
@@ -30,7 +30,7 @@ https://crbsworkflow.appspot.com/rest/workflows?userlogin=bob&usertoken=23490fsd
 Obtains a single Workflow in [Json][1] format
 
 ##### Method: `GET`   
-##### Path: `/rest/workflows/<WORKFLOW ID>?userlogin=<LOGIN USERNAME>&usertoken=<TOKEN STRING>`
+##### Path: `/rest/workflows/<WORKFLOW ID>`
 ##### Content-Type: `application/json`
 ##### Return: `Json representation of Workflow` [Example return][1]
 ##### Error: `Returns 500 Internal Service Error`
@@ -38,7 +38,7 @@ Obtains a single Workflow in [Json][1] format
 Example **CURL** call:
 ``` bash
 curl -X GET \ 
-https://crbsworkflow.appspot.com/rest/workflows/1?userlogin=bob&usertoken=23490fsdf890sdf0
+https://crbsworkflow.appspot.com/rest/workflows/1
 ```
 
 ## Get a list of Workflows
@@ -46,7 +46,7 @@ https://crbsworkflow.appspot.com/rest/workflows/1?userlogin=bob&usertoken=23490f
 Gets a list of Workflows in [Json][1] format.  
 
 ##### Method: `GET`   
-##### Path: `/rest/workflows?userlogin=<LOGIN USERNAME>&usertoken=<TOKEN STRING>`
+##### Path: `/rest/workflows`
 ##### Content-Type: `application/json`
 ##### Return: `Json representation of Workflows` [Example return][1]
 ##### Error: `Returns 500 Internal Service Error`
@@ -54,6 +54,6 @@ Gets a list of Workflows in [Json][1] format.
 Example **CURL** call:
 ``` bash
 curl -X GET \ 
-https://crbsworkflow.appspot.com/rest/workflows?userlogin=bob&usertoken=23490fsdf890sdf0
+https://crbsworkflow.appspot.com/rest/workflows
 ```
 
