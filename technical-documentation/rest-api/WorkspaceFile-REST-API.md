@@ -6,7 +6,7 @@
 Obtains a list of WorkspaceFiles in [Json][4] format.
 
 ##### Method: `GET`
-##### Path: `/rest/workspacefiles?userlogin=<LOGIN USERNAME>&usertoken=<TOKEN STRING>&synced=[]`
+##### Path: `/rest/workspacefiles?synced=[]`
 ##### Content-Type: `application/json`
 ##### Query Parameters:
 
@@ -18,7 +18,7 @@ Obtains a list of WorkspaceFiles in [Json][4] format.
 Example **CURL** call:
 ``` bash
 curl -X GET \
-https://crbsworkflow.appspot.com/rest/workspacefiles?userlogin=bob&usertoken=23490fsdf890sdf0&synced=true
+https://crbsworkflow.appspot.com/rest/workspacefiles?synced=true
 ```
 
 ## Get a Workspace File
@@ -26,7 +26,7 @@ https://crbsworkflow.appspot.com/rest/workspacefiles?userlogin=bob&usertoken=234
 Obtains a single WorkspaceFile in [Json][4] format.  An optional parameter causes inclusion of upload URL that can be used to a upload a file, see **Query Parameters** below.
 
 ##### Method: `GET`
-##### Path: `/rest/workspacefiles/<WORKSPACEFILE ID>?userlogin=<LOGIN USERNAME>&usertoken=<TOKEN STRING>&adduploadurl=[]`
+##### Path: `/rest/workspacefiles/<WORKSPACEFILE ID>?adduploadurl=[]`
 ##### Content-Type: `application/json`
 ##### Query Parameters:
 
@@ -38,7 +38,7 @@ Obtains a single WorkspaceFile in [Json][4] format.  An optional parameter cause
 Example **CURL** call:
 ``` bash
 curl -X GET \
-https://crbsworkflow.appspot.com/rest/workspacefiles/1?userlogin=bob&usertoken=23490fsdf890sdf0&adduploadurl=true
+https://crbsworkflow.appspot.com/rest/workspacefiles/1?adduploadurl=true
 ```
 
 ## Create WorkspaceFile
@@ -46,7 +46,7 @@ https://crbsworkflow.appspot.com/rest/workspacefiles/1?userlogin=bob&usertoken=2
 Creates a new WorkspaceFile.  Upon success a [Json][4] representation of the WorkspaceFile is returned with **id** set and depending on **query parameters** set the **uploadURL** is also set.  The caller can then post the file to this url setting the id to workspace id. [See for example][5]
 
 ##### Method: `POST`   
-##### Path: `/rest/workspacefile?userlogin=<LOGIN USERNAME>&usertoken=<TOKEN STRING>&adduploadurl=[]`
+##### Path: `/rest/workspacefile?adduploadurl=[]`
 ##### Content-Type: `application/json`
 ##### Content: 
 
@@ -58,14 +58,14 @@ Creates a new WorkspaceFile.  Upon success a [Json][4] representation of the Wor
 Example **CURL** call:
 ``` bash
 curl -X POST -H "Content-Type: application/json" \
--d '{"createDate" : null,"description" : "text about file","blobKey" : null,"md5" : null,"deleted" : false, "dir" : false, "sourceJobId" : null, "uploadURL" : null, "owner" : "bob", "id" : null, "type" : "png", "path" : null, "name" : "foo.png", "size" : 123123}' https://crbsworkflow.appspot.com/rest/workspacefiles?userlogin=bob&usertoken=23490fsdf890sdf0
+-d '{"createDate" : null,"description" : "text about file","blobKey" : null,"md5" : null,"deleted" : false, "dir" : false, "sourceJobId" : null, "uploadURL" : null, "owner" : "bob", "id" : null, "type" : "png", "path" : null, "name" : "foo.png", "size" : 123123}' https://crbsworkflow.appspot.com/rest/workspacefiles
 ```
 ## Update WorkspaceFile
 
 Updates an existing WorkspaceFile.  At the moment update lets caller update the **path** via a **query parameter**
 
 ##### Method: `POST`   
-##### Path: `/rest/workspacefiles/<WORKSPACEFILE_ID>?userlogin=<LOGIN USERNAME>&usertoken=<TOKEN STRING>&path=[]`
+##### Path: `/rest/workspacefiles/<WORKSPACEFILE_ID>?path=[]`
 ##### Content-Type: `application/json`
 ##### Content: 
 
@@ -81,6 +81,6 @@ None
 Example **CURL** call:
 ``` bash
 curl -X POST -H "Content-Type: application/json" \
--d '{}' https://crbsworkflow.appspot.com/rest/workspacefiles/1?userlogin=bob&usertoken=23490fsdf890sdf0&path=%2Fhome%2Ffoo%2Ffoo.png
+-d '{}' https://crbsworkflow.appspot.com/rest/workspacefiles/1?path=%2Fhome%2Ffoo%2Ffoo.png
 ```
 
