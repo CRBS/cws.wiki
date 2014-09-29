@@ -11,7 +11,7 @@
 Creates a Job
 
 ##### Method: `POST`   
-##### Path: `/rest/jobs?userlogin=<LOGIN USERNAME>&usertoken=<TOKEN STRING>`
+##### Path: `/rest/jobs`
 ##### Content-Type: `application/json`
 ##### Content:
 
@@ -36,7 +36,7 @@ curl -X POST -H "Content-Type: application/json" \
     "parentWorkflow" : null
   }
 }' \ 
-https://crbsworkflow.appspot.com/rest/jobs?userlogin=bob&usertoken=23490fsdf890sdf0
+https://crbsworkflow.appspot.com/rest/jobs
 ```
 
 ## Update a Job
@@ -44,7 +44,7 @@ https://crbsworkflow.appspot.com/rest/jobs?userlogin=bob&usertoken=23490fsdf890s
 Updates a Job using Query Parameters attached to end of URL.  
 
 ##### Method: `POST`   
-##### Path: `/rest/jobs/<JOB ID>?userlogin=<LOGIN USERNAME>&usertoken=<TOKEN STRING>&status=[]&estcpu=[]&estruntime=[]&estdisk=[]&submitdate=[]&startdate=[]&finishdate=[]&submittedtosched=[]&jobid=[]`
+##### Path: `/rest/jobs/<JOB ID>?status=[]&estcpu=[]&estruntime=[]&estdisk=[]&submitdate=[]&startdate=[]&finishdate=[]&submittedtosched=[]&jobid=[]`
 ##### Content-Type: `application/json`
 ##### Content:
 
@@ -85,7 +85,7 @@ be returned if the owner of the job matches the account.  If there is no match t
 job will be returned.  
 
 ##### Method: `GET`   
-##### Path: `/rest/jobs/<JOB ID>?userlogin=<LOGIN USERNAME>&usertoken=<TOKEN STRING>`
+##### Path: `/rest/jobs/<JOB ID>`
 ##### Content-Type: `application/json`
 ##### Return: `Json representation of Job` [Example return][2]
 ##### Error: `Returns 500 Internal Service Error`
@@ -108,7 +108,7 @@ same value as the account login or to a user they **are** allowed to run as.  An
 attempts to retrieve data they don't have permission for will result in an error.
 
 ##### Method: `GET`   
-##### Path: `/rest/jobs/<JOB ID>?userlogin=<LOGIN USERNAME>&usertoken=<TOKEN STRING>&status=[]&owner=[]&noparams=[]&noworkflowparams=[]&notsubmittedtoscheduler=[]`
+##### Path: `/rest/jobs/<JOB ID>?status=[]&owner=[]&noparams=[]&noworkflowparams=[]&notsubmittedtoscheduler=[]`
 ##### Content-Type: `application/json`
 ##### Query Parameters:
 * **status** Only return jobs matching status
