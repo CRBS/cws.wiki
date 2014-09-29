@@ -70,7 +70,7 @@ Example **CURL** call:
 ``` bash
 curl -X POST -H "Content-Type: application/json" \
 -d '{}' \ 
-https://crbsworkflow.appspot.com/rest/jobs/123234?userlogin=bob&usertoken=23490fsdf890sdf0&status=Error&estcpu=123&estruntime=4444&estdisk=234234&submitdate=1400201297000&startdate=1400201297000&finishdate=1400201297000&submittedtosched=true&jobid=34545
+https://crbsworkflow.appspot.com/rest/jobs/123234?status=Error&estcpu=123&estruntime=4444&estdisk=234234&submitdate=1400201297000&startdate=1400201297000&finishdate=1400201297000&submittedtosched=true&jobid=34545
 ```
 
 ## Get a Job
@@ -93,7 +93,7 @@ job will be returned.
 Example **CURL** call:
 ``` bash
 curl -X GET \ 
-https://crbsworkflow.appspot.com/rest/jobs/1?userlogin=bob&usertoken=23490fsdf890sdf0
+https://crbsworkflow.appspot.com/rest/jobs/1
 ```
 
 ## Get a list of Jobs
@@ -123,6 +123,6 @@ attempts to retrieve data they don't have permission for will result in an error
 Example **CURL** call:
 ``` bash
 curl -X GET \ 
-https://crbsworkflow.appspot.com/rest/jobs/1?userlogin=bob&usertoken=23490fsdf890sdf0&status=Running&owner=bob&noparams=true&noworkflowparams=true&notsubmittedtoscheduler=true
+https://crbsworkflow.appspot.com/rest/jobs/1?status=Running&owner=bob&noparams=true&noworkflowparams=true&notsubmittedtoscheduler=true
 ```
 
