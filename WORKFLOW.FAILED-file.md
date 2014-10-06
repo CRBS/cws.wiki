@@ -13,7 +13,7 @@ The workflow developer should add two **KEY** values to inform other application
 * **detailed.error.message**
   * Should be set to a more detailed technical message describing the error
 
-Example:
+**Example:**
 
     simple.error.message=Unable to create CHM Train job
     detailed.error.message=Non zero exit code received from $createCHMTrainJob \
