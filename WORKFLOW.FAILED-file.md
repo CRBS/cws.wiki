@@ -8,10 +8,10 @@ This file is written by the workflow to inform calling application or service th
 The workflow developer should add two **KEY** values to inform other applications about the failure.  
 
 * simple.error.message
-** Should be set to a human readable high level message describing the error
+* * Should be set to a human readable high level message describing the error
 
 * detailed.error.message
-** Should be set to a more detailed technical message describing the error
+* * Should be set to a more detailed technical message describing the error
 
 Example:
 
