@@ -1,7 +1,7 @@
-WORKFLOW.FAILED.TXT file
+WORKFLOW.FAILED.txt file
 ====================
 
-This file is written by the workflow to inform calling application or service that an error was encountered and workflow could **NOT** complete.  The file should be in all **capital letters** ex: **WORKFLOW.FAILED.TXT** so that any user downloading the results of a workflow job will see the file.
+This file is written by the workflow to inform calling application or service that an error was encountered and workflow could **NOT** complete.  The file should be in all **capital letters** with the exception of the suffix **.txt** ex: **WORKFLOW.FAILED.txt** so that any user downloading the results of a workflow job will see the file.
 
 This file follows the java properties file format:
 
