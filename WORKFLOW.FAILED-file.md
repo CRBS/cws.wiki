@@ -1,0 +1,20 @@
+WORKFLOW.FAILED file
+====================
+
+This file is written by the workflow to inform calling application or service that an error was encountered and workflow could **NOT** complete.  This file follows the java properties file format:
+
+    KEY=VALUE
+
+The workflow developer should add two **KEY** values to inform other applications about the failure.  
+
+* simple.error.message
+** Should be set to a human readable high level message describing the error
+
+* detailed.error.message
+** Should be set to a more detailed technical message describing the error
+
+Example:
+
+    simple.error.message=Unable to create CHM Train job
+    detailed.error.message=Non zero exit code received from $createCHMTrainJob \
+     See $CWS_outputdir/$createchmtrainout for more information.
