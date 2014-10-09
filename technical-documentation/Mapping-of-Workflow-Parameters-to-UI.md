@@ -120,15 +120,6 @@ Text to display upon validation failure.
    "validationHelp" : "Please enter a whole number between 1 and 10"
 }
 ```
-### **name**
-
-Internal name for Parameter.  This value matches the internal name of the Parameter in the [Kepler][kepler] workflow.
-
-```JSON
-{
-    "name" : "examplefileparam",
-}
-```
 
 ### **validationType**
 
@@ -155,6 +146,27 @@ Defines the delimiter used when parsing data from URL in **value** field for par
 ```JSON
 {
   "nameValueDelimiter" : "=="
+}
+```
+
+### **isAdvanced**
+
+If set to **true** then this parameter should be displayed under an **Advanced** tab or denoted in such a way so the user understands this is parameter is for experts or those knowledgeable in the low level mechanics of the workflow.
+
+```JSON
+{
+  "isAdvanced" : "true"
+}
+```
+
+
+### **name**
+
+Internal name for Parameter.  This value matches the internal name of the Parameter in the [Kepler][kepler] workflow.
+
+```JSON
+{
+    "name" : "examplefileparam",
 }
 ```
 
