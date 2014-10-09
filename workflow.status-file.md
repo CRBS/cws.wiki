@@ -8,6 +8,8 @@ This file follows the java properties file format:
 
 The workflow developer can set values for the following **KEYS**  
 
+**Example:**
+
     #Time this file was updated
     time = unix time of event ie seconds since 1969 aka `date +%s`
  
@@ -51,8 +53,3 @@ The workflow developer can set values for the following **KEYS**
     estimated.total.diskspace =
     estimated.total.diskspace.help =
 
-**Example:**
-
-    one=Unable to create CHM Train job
-    two=Non zero exit code received from $createCHMTrainJob \
-     See $CWS_outputdir/$createchmtrainout for more information.
