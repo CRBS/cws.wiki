@@ -6,7 +6,12 @@ This file follows the java properties file format:
 
     KEY=VALUE
 
+
+
 The workflow developer can set values for the following **KEYS**  
+
+* time
+* * Current time of update in seconds since epoch since 1969
 
 **Example:**
 
@@ -17,12 +22,19 @@ The workflow developer can set values for the following **KEYS**
     estimated.total.cpu.seconds = # seconds this workflow will take
     estimated.total.cpu.seconds.help =
  
+    # Estimated total disk space for job.  
+    estimated.total.diskspace =
+    estimated.total.diskspace.help =
+
+    # If applicable, this sets the total number of subjobs to run for this job
     total.number.subjobs =
     total.number.subjobs.help =
  
+    # If applicable, this sets the current number of running subjobs
     number.subjobs.running =
     number.subjobs.running.help =
  
+    # If applicable, this sets the number of sub jobs remaining
     number.subjobs.remaining =
     number.subjobs.remaining.help =
  
@@ -31,13 +43,15 @@ The workflow developer can set values for the following **KEYS**
     cpu.seconds.consumed =
     cpu.seconds.consumed.help =
  
-    # Estimated completion of job as percentage
+    # Estimated completion of job as percentage 100 means 100% 0 equals 0% done
     percent.complete =
     percent.complete.help =
  
+    # Denotes current phase of processing, should be a phase in phase.list below
     phase =
     phase.help =
  
+    # Lists the phases that this workflow runs through
     phase.list =
     phase.list.help =
  
@@ -49,8 +63,3 @@ The workflow developer can set values for the following **KEYS**
  
     disk.space.consumed =
     disk.space.consumed.help =
- 
- 
-    estimated.total.diskspace =
-    estimated.total.diskspace.help =
-
