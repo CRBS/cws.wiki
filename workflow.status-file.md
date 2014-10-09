@@ -1,0 +1,1 @@
+The **workflow.status** file lets the workflow developer inform the service of the current status of the workflow
