@@ -1,3 +1,5 @@
+# NOTE:  Service is currently NOT parsing this output, but there is a plan to do it
+
 The **workflow.status** file lets the workflow developer inform the service of the current status of the workflow.  
 
  Put the file in **$CWS_outputdir** directory
