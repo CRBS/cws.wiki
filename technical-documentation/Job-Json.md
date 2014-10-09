@@ -44,6 +44,15 @@
 
 ## Parameters
 
+```JSON
+ "parameters" : [ {
+    "name" : "param1",
+    "value" : "some value",
+    "workflowParameter" : null,
+    "isWorkspaceId" : false
+  } ],
+```
+
 Within each Job is optionally a list of Parameters.  This section describes the fields for each Parameter.
 
 ### name
