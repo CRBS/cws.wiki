@@ -48,8 +48,16 @@ Within each Job is optionally a list of Parameters.  This section describes the 
 
 ### name
 
+Name of parameter in Workflow.  This **name** should match the **name** in the **WorkflowParameter** which is used to map this parameter to the **WorkflowParameter**
+
 ### value
+
+Value for parameter
 
 ### workflowParameter
 
+More of an internal value, this is set on the service side to id of **WorkflowParameter** 
+
 ### isWorkspaceId
+
+**true** means the **value** field above contains a **workspacefile id**  The service checks this to decide whether to replace the **value** with a valid file system path
