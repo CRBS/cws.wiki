@@ -39,3 +39,17 @@
 }
 
 ```
+
+# Description of fields
+
+## Parameters
+
+Within each Job is optionally a list of Parameters.  This section describes the fields for each Parameter.
+
+### name
+
+### value
+
+### workflowParameter
+
+### isWorkspaceId
