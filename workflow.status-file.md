@@ -11,7 +11,7 @@ The workflow developer can set values for the following **KEYS**
 **Example:**
 
     #Time this file was updated
-    time = unix time of event ie seconds since 1969 aka `date +%s`
+    time = # unix time of event ie seconds since 1969 aka `date +%s`
  
     # This is the wall time the workflow will take to run
     estimated.total.cpu.seconds = # seconds this workflow will take
@@ -31,6 +31,7 @@ The workflow developer can set values for the following **KEYS**
     cpu.seconds.consumed =
     cpu.seconds.consumed.help =
  
+    # Estimated completion of job as percentage
     percent.complete =
     percent.complete.help =
  
