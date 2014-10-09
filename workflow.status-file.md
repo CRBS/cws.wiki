@@ -10,10 +10,14 @@ This file follows the java properties file format:
 
 The workflow developer can set values for the following **KEYS**  
 
-* time
+* **time**
  * Current time of update in seconds since epoch since 1969
 
-**Example:**
+* **estimated.total.cpu.seconds** & **.help**
+ * If known estimated amount of CPU in seconds this job will consume. The **.help** field lets caller set information about the estimate that can be displayed to the user. 
+
+## Example:
+
 
     #Time this file was updated
     time = # unix time of event ie seconds since 1969 aka `date +%s`
