@@ -11,7 +11,7 @@ This file follows the java properties file format:
 The workflow developer can set values for the following **KEYS**  
 
 * time
- * * Current time of update in seconds since epoch since 1969
+ * Current time of update in seconds since epoch since 1969
 
 **Example:**
 
