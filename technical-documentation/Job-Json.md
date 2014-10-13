@@ -51,7 +51,35 @@ Below is an example of a Job with all fields.  Under the example is a descriptio
 
 **id**
 
-Numeric id for Job.  This value is set when Job is **POSTED** to [create a job][1] REST call
+Numeric id for Job.  This value is set when Job is created via [create a job][1] REST call.
+
+**name**
+
+**owner**
+
+**status**
+
+**createDate**
+
+**submitDate**
+
+**startDate**
+
+**finishDate**
+
+**deleted**
+
+**downloadURL**
+
+**error**
+
+**estimatedCpuInSeconds**
+
+**estimatedDiskInBytes**
+
+**estimatedRunTime**
+
+**hasJobBeenSubmittedToScheduler**
 
 
 ## Parameters
