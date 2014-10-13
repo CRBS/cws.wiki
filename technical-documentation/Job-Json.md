@@ -24,6 +24,7 @@ Below is an example of a Job with all fields.  Under the example is a descriptio
   "estimatedDiskInBytes" : 234234234,
   "estimatedRunTime" : 334343,
   "hasJobBeenSubmittedToScheduler" : false,
+  "schedulerJobId" : "12322",
   "parameters" : [ {
     "name" : "param1",
     "value" : "some value",
@@ -31,7 +32,6 @@ Below is an example of a Job with all fields.  Under the example is a descriptio
     "isWorkspaceId" : false
   } ],
   "parametersWithErrors" : null,
-  "schedulerJobId" : "12322",
   "workflow" : {
     "id" : 10,
     "name" : "workflowname",
