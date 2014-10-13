@@ -1,5 +1,6 @@
 [1]: /CAMERA/cws/wiki/Job-REST-API#create-a-job
 [2]: http://en.wikipedia.org/wiki/Unix_time
+[3]: /CAMERA/cws/wiki/Job-REST-API#get-a-job
 # Job Json
 
 Below is an example of a Job with all fields.  Under the example is a description of every field.
@@ -102,9 +103,9 @@ Date when job stops running.  Value is seconds since [Epoch][2]
 
 ### downloadURL
 
-If set, contains URL that can be used to retreive the output of the Job after it has completed.
+Set via [get a job][3] REST call, this field contains a URL that can be used to retreive the output of the Job after it has completed.
 
-**NOTE:** Due to high cost of storing data in Google App Engine, many jobs may NOT have this value set.
+**NOTE:** Due to high cost of storing data in Google App Engine, a Job NOT have this value set.
 
 ### error
 
