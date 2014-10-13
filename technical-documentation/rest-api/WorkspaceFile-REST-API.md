@@ -6,11 +6,12 @@
 Obtains a list of WorkspaceFiles in [Json][4] format.
 
 ##### Method: `GET`
-##### Path: `/rest/workspacefiles?synced=[]`
+##### Path: `/rest/workspacefiles?synced=[]&owner=[]`
 ##### Content-Type: `application/json`
 ##### Query Parameters:
 
 * **synced**  If set to **true** returns only [WorkspaceFiles][4] that have been synchronized to cluster (valid values **true**|**false**)
+* **owner** Returns only files owned by that user
 
 ##### Return: `Json representation of WorkspaceFiles` [Example return][4]
 ##### Error: `Returns 500 Internal Service Error`
