@@ -64,7 +64,8 @@ The user running the job.
 **status**
 
 The current state of the job which can be one of the following:
-* **In Queue**
+* **In Queue** 
+ * * Your job is in the queue, awaiting completion of your current running or pending job(s).
 * **Pending**
 * **Workspace Sync**
 * **Running**
