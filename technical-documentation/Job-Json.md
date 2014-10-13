@@ -50,11 +50,11 @@ Below is an example of a Job with all fields.  Under the example is a descriptio
 
 # Description of fields
 
-**id**
+### id
 
 Numeric id for Job.  This value is set when Job is created via [create a job][1] REST call.  
 
-**name**
+### name
 
 The name the user wants to give the job.  Examples: 'my chm train workflow'
 
