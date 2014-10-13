@@ -1,5 +1,9 @@
 # Job Json
 
+Below is an example of a Job with all fields.  Under the example is a description of every field.
+
+**NOTE:** Not all the fields below are required to submit a job to the REST service.  
+
 ``` Json
 {
   "id" : null,
