@@ -15,10 +15,10 @@ found no attempt is made at **Query Parameter Authentication**
 * *usertoken* -- A unique token string
 
 
-
-      # Example call to get Job (1) using query parameter authentication
-      curl -X GET https://crbsworkflow.appspot.com/rest/jobs/1?userlogin=somebody&usertoken=23498fj4fjsd
-
+``` Bash
+# Example call to get Job (1) using query parameter authentication
+curl -X GET https://crbsworkflow.appspot.com/rest/jobs/1?userlogin=somebody&usertoken=23498fj4fjsd
+```
 
 #### Running on behalf of another user
 
