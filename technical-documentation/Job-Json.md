@@ -150,4 +150,4 @@ More of an internal value, this is set on the service side to id of **WorkflowPa
 
 ### isWorkspaceId
 
-**true** means the **value** field above contains a **workspacefile id**  The service checks this to decide whether to replace the **value** with a valid file system path
+**true** means the **value** field above contains a **workspacefile id**  The service checks this to decide whether to replace the **value** with a valid file system path.  If omitted during [create a job][1] REST call the value is assumed to be **false**
