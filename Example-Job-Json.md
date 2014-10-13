@@ -29,19 +29,9 @@ Below is example JSON for a job with a few parameters.
 
 ``` JSON
 {
-  "id":null,
   "name":"blah",
   "owner":"smith",
   "parameters" : [ {
-    "name" : "CWS_outputdir",
-    "value" : "well"  
-  }, {
-    "name" : "CWS_user",
-    "value" : "uh"  
-  }, {
-    "name" : "CWS_jobname",
-    "value" : "tasky"  
-  }, {
     "name" :"exampletext",
     "value" : "blah"  
   }, {
@@ -49,7 +39,8 @@ Below is example JSON for a job with a few parameters.
     "value":"false"
   }, {
     "name":"examplefile",
-    "value":"/path"
+    "value":"1234213",
+    "isWorkspaceId":"true"
   } ],
   "workflow":{
     "id":12345
