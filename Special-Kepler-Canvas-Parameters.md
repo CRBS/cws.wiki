@@ -6,7 +6,9 @@
 [6]: /CAMERA/cws/wiki/Job-Json#owner
 [7]: /CAMERA/cws/wiki/Job-REST-API#create-a-job
 
-This page describes five **special** [Kepler][1] canvas [parameters][2] that are set when the Workflow runs.  
+This page describes five **special** [Kepler][1] canvas [parameters][2] that are set when the Workflow runs.
+
+**NOTE** To utilize these variables they must be set on the canvas of the [Kepler][1] Workflow.  
 
 ## CWS_outputdir
 
