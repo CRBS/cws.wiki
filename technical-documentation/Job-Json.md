@@ -65,13 +65,19 @@ The user running the job.
 
 The current state of the job which can be one of the following:
 * **In Queue** 
- * * Your job is in the queue, awaiting completion of your current running or pending job(s).
+ * Your job is in the queue, awaiting completion of your current running or pending job(s).
 * **Pending**
+ * Your job is ready to run, pending availability of resources.
 * **Workspace Sync**
+ * Your job is ready to run, pending synchronization of workspace files.
 * **Running**
+ * Your job is running.
 * **Completed**
+ * Your job has completed.
 * **Error**
+ * Your job has failed due to a detected error.
 * **Paused**
+ * Your job has been paused by the system and will automatically resume
 
 **createDate**
 
