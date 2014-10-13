@@ -26,7 +26,7 @@ Set to [owner][6] of [Job][4].
 
 ## CWS_notifyemail
 
-Set to email of [owner][6] to use for notification of status changes during Workflow run.  
+Set to email of [owner][6] to optionally use for notification of status changes during Workflow run.  
 
 **NOTE:** Service will by default send email notification upon job start and completion.
 
