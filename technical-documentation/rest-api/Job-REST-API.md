@@ -17,9 +17,7 @@ Creates a Job
 
 [Json][2] representation of Job.  If create date is not set, it is set to time of insert.  A Workflow must be set in Job with at least the **id** field set.  
 
-The **owner** field if left null will be set to the **runasuser** if permitted otherwise to **login** of the user who made the request.  
-
-If the **owner** field is already set then the service verifies the value matches **runasuser** if permitted otherwise **login** of user who made the request.  An inconsistent value will result in failure of job creation. 
+The **owner** field should be set to the value of **runasuser**, who is the person logged into the portal or workflow service.
 
 ##### Return: `Json representation of Job with id set` [Example return][2]
 ##### Error: `Returns 500 Internal Service Error`
