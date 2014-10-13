@@ -58,11 +58,11 @@ Numeric id for Job.  This value is set when Job is created via [create a job][1]
 
 The name the user wants to give the job.  Examples: 'my chm train workflow'
 
-**owner**
+### owner
 
 The user running the job.
 
-**status**
+### status
 
 The current status of the job can be **null** for unknown, or one of the following:
 * **In Queue** 
@@ -80,37 +80,47 @@ The current status of the job can be **null** for unknown, or one of the followi
 * **Paused**
  * Your job has been paused by the system and will automatically resume
 
-**createDate**
+### createDate
 
 Date when job is created via [create a job][1] REST call.  Value is seconds since [Epoch][2] 
 
-**submitDate**
+### submitDate
 
 Date when job is submitted to scheduler.  Value is seconds since [Epoch][2] 
 
-**startDate**
+### startDate
 
 Date when job starts running.  Value is seconds since [Epoch][2] 
 
-**finishDate**
+### finishDate
 
 Date when job stops running.  Value is seconds since [Epoch][2] 
 
-**deleted**
+### deleted
 
 **true** means Job has been deleted, **false** otherwise
 
-**downloadURL**
+### downloadURL
 
-**error**
+### error
 
-**estimatedCpuInSeconds**
+Set by [create a job][1] REST call and contains problems encountered with Job creation.
 
-**estimatedDiskInBytes**
+### estimatedCpuInSeconds
 
-**estimatedRunTime**
+If set, denotes an estimate in seconds of compute time to complete the Job.
 
-**hasJobBeenSubmittedToScheduler**
+### estimatedDiskInBytes
+
+If set, denotes an estimate of the disk that will be used by the output of the Job.
+
+### estimatedRunTime
+
+If set, denotes an estimate of the wall run time of this Job in seconds.
+
+### hasJobBeenSubmittedToScheduler
+
+**true** means the job has been submitted to the scheduler, **false** otherwise.  This is an internal parameter used to quickly find what jobs have been submitted.
 
 
 ## Parameters
