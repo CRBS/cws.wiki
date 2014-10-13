@@ -102,6 +102,10 @@ Date when job stops running.  Value is seconds since [Epoch][2]
 
 ### downloadURL
 
+If set, contains URL that can be used to retreive the output of the Job after it has completed.
+
+**NOTE:** Due to high cost of storing data in Google App Engine, many jobs may NOT have this value set.
+
 ### error
 
 Set by [create a job][1] REST call and contains problems encountered with Job creation.
