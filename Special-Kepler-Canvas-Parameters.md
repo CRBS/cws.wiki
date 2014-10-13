@@ -4,6 +4,7 @@
 [4]: /CAMERA/cws/wiki/Job-Json
 [5]: /CAMERA/cws/wiki/Job-Json#id
 [6]: /CAMERA/cws/wiki/Job-Json#owner
+[7]: /CAMERA/cws/wiki/Job-REST-API#create-a-job
 
 This page describes four **special** [Kepler][1] canvas [parameters][2] that are set when the Workflow runs.  
 
@@ -22,3 +23,11 @@ Set to [id][5] of [Job][4].
 ## CWS_user
 
 Set to [owner][6] of [Job][4].
+
+## CWS_notifyemail
+
+Set to email of [owner][6] to use for notification of status changes during Workflow run.  
+
+**NOTE:** Service will by default send email notification upon job start and completion.
+
+
