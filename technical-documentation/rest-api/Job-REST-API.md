@@ -5,6 +5,7 @@
 [5]: /CAMERA/cws/wiki/WorkspaceFile-REST-API
 [6]: /CAMERA/cws/wiki/Workflow-REST-API
 [7]: /CAMERA/cws/wiki/Authentication
+[8]: /CAMERA/cws/wiki/Example-Job-Json
 
 
 ## Create a Job
@@ -16,9 +17,9 @@ Creates a Job
 ##### Content-Type: `application/json`
 ##### Content:
 
-[Json][2] representation of Job.  If create date is not set, it is set to time of insert.  A Workflow must be set in Job with at least the **id** field set.  
+Content needs to be a Job in [Json][2] format.  See [Example Job Json][8] for the minimum fields required to create a Job.
 
-The **owner** field should be set to the value of **[runasuser][7]**, who is the person logged into the portal or workflow service.
+**NOTE** The **owner** field should be set to the value of **[runasuser][7]**, who is the person logged into the portal or workflow service.
 
 ##### Return: `Json representation of Job with id set` [Example return][2]
 ##### Error: `Returns 500 Internal Service Error`
@@ -27,7 +28,6 @@ Example **CURL** call:
 ``` bash
 curl -X POST -H "Content-Type: application/json" \
 -d '{
-  "id" : null,
   "name" : "some job",
   "owner" : "someuser",
   "parameters" : [ {
@@ -36,7 +36,6 @@ curl -X POST -H "Content-Type: application/json" \
   } ],
   "workflow" : {
     "id" : 10,
-    "parentWorkflow" : null
   }
 }' \ 
 https://crbsworkflow.appspot.com/rest/jobs
