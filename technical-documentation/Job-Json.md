@@ -51,13 +51,26 @@ Below is an example of a Job with all fields.  Under the example is a descriptio
 
 **id**
 
-Numeric id for Job.  This value is set when Job is created via [create a job][1] REST call.
+Numeric id for Job.  This value is set when Job is created via [create a job][1] REST call.  
 
 **name**
 
+The name the user wants to give the job.  Examples: 'my chm train workflow'
+
 **owner**
 
+The user running the job.
+
 **status**
+
+The current state of the job which can be one of the following:
+* **In Queue**
+* **Pending**
+* **Workspace Sync**
+* **Running**
+* **Completed**
+* **Error**
+* **Paused**
 
 **createDate**
 
