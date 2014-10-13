@@ -4,6 +4,7 @@
 [4]: /CAMERA/cws/wiki/WorkspaceFile-Json
 [5]: /CAMERA/cws/wiki/WorkspaceFile-REST-API
 [6]: /CAMERA/cws/wiki/Workflow-REST-API
+[7]: /CAMERA/cws/wiki/Authentication
 
 
 ## Create a Job
@@ -17,7 +18,7 @@ Creates a Job
 
 [Json][2] representation of Job.  If create date is not set, it is set to time of insert.  A Workflow must be set in Job with at least the **id** field set.  
 
-The **owner** field should be set to the value of **runasuser**, who is the person logged into the portal or workflow service.
+The **owner** field should be set to the value of **[runasuser][7]**, who is the person logged into the portal or workflow service.
 
 ##### Return: `Json representation of Job with id set` [Example return][2]
 ##### Error: `Returns 500 Internal Service Error`
