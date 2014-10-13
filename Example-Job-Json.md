@@ -47,3 +47,4 @@ Below is example JSON for a job with a few parameters.
   }
 }
 ```
+**NOTE:** **isWorkspaceId** has a default value of **false** so it can be omitted unless it needs to be set to **true** as in the case with the **examplefile** parameter above.  
