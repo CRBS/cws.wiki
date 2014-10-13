@@ -127,6 +127,9 @@ If set, denotes an estimate of the wall run time of this Job in seconds.
 
 **true** means the job has been submitted to the scheduler, **false** otherwise.  This is an internal parameter used to quickly find what jobs have been submitted.
 
+### schedulerJobId
+
+Contains id for Job from scheduler.  This is an internal parameter.
 
 ## Parameters
 
