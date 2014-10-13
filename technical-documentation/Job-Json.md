@@ -1,4 +1,5 @@
 [1]: /CAMERA/cws/wiki/Job-REST-API#create-a-job
+[2]: http://en.wikipedia.org/wiki/Unix_time
 # Job Json
 
 Below is an example of a Job with all fields.  Under the example is a description of every field.
@@ -63,7 +64,7 @@ The user running the job.
 
 **status**
 
-The current state of the job which can be one of the following:
+The current status of the job can be **null** for unknown, or one of the following:
 * **In Queue** 
  * Your job is in the queue, awaiting completion of your current running or pending job(s).
 * **Pending**
@@ -81,13 +82,23 @@ The current state of the job which can be one of the following:
 
 **createDate**
 
+Date when job is created via [create a job][1] REST call.  Value is seconds since [Epoch][2] 
+
 **submitDate**
+
+Date when job is submitted to scheduler.  Value is seconds since [Epoch][2] 
 
 **startDate**
 
+Date when job starts running.  Value is seconds since [Epoch][2] 
+
 **finishDate**
 
+Date when job stops running.  Value is seconds since [Epoch][2] 
+
 **deleted**
+
+**true** means Job has been deleted, **false** otherwise
 
 **downloadURL**
 
