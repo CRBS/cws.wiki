@@ -1,7 +1,9 @@
 [1]: http://en.wikipedia.org/wiki/Basic_access_authentication
 # Authentication
 
-CRBS Workflow Service REST API authenticates each request by validating a **user login** and **user token** passed with each request.  These values can be passed via [Basic HTTP Authentication][1] or by Query Parameters.  The preferred method is [Basic HTTP Authentication][1].  Both approaches are described below.
+CRBS Workflow Service REST API authenticates each request by validating a **user login** and **user token** passed with each request.  These values can be passed via [Basic HTTP Authentication][1] or by Query Parameters.  Both approaches are described below.
+
+**NOTE:**  The preferred method is [Basic HTTP Authentication][1].
 
 ### Basic HTTP Authentication
   In this mode the **user login** is extracted from the **user** part of the [Basic HTTP Authentication][1] string and the **user token** is extracted from the **password** part.  This mode is checked first and if
