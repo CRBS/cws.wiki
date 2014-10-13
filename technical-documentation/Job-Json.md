@@ -1,3 +1,4 @@
+[1]: /CAMERA?cws/wiki/Job-REST-API#create-a-job
 # Job Json
 
 Below is an example of a Job with all fields.  Under the example is a description of every field.
@@ -48,7 +49,14 @@ Below is an example of a Job with all fields.  Under the example is a descriptio
 
 # Description of fields
 
+**id**
+
+Numeric id for Job.  This value is set when Job is **POSTED** to [create a job][1] REST call
+
+
 ## Parameters
+
+Within each Job is optionally a list of Parameters.  This section describes the fields for each Parameter.
 
 ```JSON
  "parameters" : [ {
@@ -58,8 +66,6 @@ Below is an example of a Job with all fields.  Under the example is a descriptio
     "isWorkspaceId" : false
   } ],
 ```
-
-Within each Job is optionally a list of Parameters.  This section describes the fields for each Parameter.
 
 ### name
 
