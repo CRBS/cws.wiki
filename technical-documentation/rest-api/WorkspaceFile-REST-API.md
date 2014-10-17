@@ -66,7 +66,7 @@ curl -X POST -H "Content-Type: application/json" \
 Updates an existing WorkspaceFile.  At the moment update lets caller update the **path** via a **query parameter**
 
 ##### Method: `POST`   
-##### Path: `/rest/workspacefiles/<WORKSPACEFILE_ID>?path=[]`
+##### Path: `/rest/workspacefiles/<WORKSPACEFILE_ID>?path=[]&size=[]`
 ##### Content-Type: `application/json`
 ##### Content: 
 
@@ -75,6 +75,7 @@ None
 ##### Query Parameters:
 
 * **path** Set to path where file resides on cluster or null if file is not synchronized
+* **size** Set to size of file or directory on cluster in bytes
 
 ##### Return: `Json representation of WorkspaceFile with path` [Example return][4]
 ##### Error: `Returns 500 Internal Service Error`
@@ -82,6 +83,6 @@ None
 Example **CURL** call:
 ``` bash
 curl -X POST -H "Content-Type: application/json" \
--d '{}' https://crbsworkflow.appspot.com/rest/workspacefiles/1?path=%2Fhome%2Ffoo%2Ffoo.png
+-d '{}' https://crbsworkflow.appspot.com/rest/workspacefiles/1?path=%2Fhome%2Ffoo%2Ffoo.png&size=5345345
 ```
 
