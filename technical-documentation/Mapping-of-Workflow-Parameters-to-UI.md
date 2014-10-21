@@ -127,7 +127,7 @@ Defines the type of data expected for this parameter.
 
 ```JSON
 {
-  "validationType" : "number|digits|string"
+  "validationType" : "number|digits|string|email"
 }
 ```
 Currently supported types:
@@ -138,6 +138,7 @@ Currently supported types:
 
 * **string** Allow ASCI characters.  Can be limited by **validationRegex** 
 
+* **email** Allow valid email addresses.
 
 ### **nameValueDelimiter**
 
