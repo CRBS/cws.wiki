@@ -138,7 +138,8 @@ Currently supported types:
 
 * **string** Allow ASCI characters.  Can be limited by **validationRegex** 
 
-* **email** Allow valid email addresses.
+* **email** Allow valid email addresses.  Currently checked with this regular expression:
+    ^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,64}$
 
 ### **nameValueDelimiter**
 
