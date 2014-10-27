@@ -1,4 +1,4 @@
-# NOTE:  Service is currently NOT parsing this output, but there is a plan to do it
+# NOTE:  Service is currently NOT parsing this output, but there is a plan to do it (https://support.crbs.ucsd.edu/browse/CS-137)
 
 The **workflow.status** file lets the workflow developer inform the service of the current status of the workflow. 
 
