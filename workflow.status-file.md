@@ -48,10 +48,6 @@ The workflow developer can set values for the following **KEYS**
     cpu.seconds.consumed =
     cpu.seconds.consumed.help =
  
-    # Estimated completion of job as percentage 100 means 100% 0 equals 0% done
-    percent.complete =
-    percent.complete.help =
- 
     # Denotes current phase of processing, should be a phase in phase.list below
     phase =
     phase.help =
