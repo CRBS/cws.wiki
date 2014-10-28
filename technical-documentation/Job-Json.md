@@ -109,7 +109,8 @@ Set via [get a job][3] REST call, this field contains a URL that can be used to 
 
 ### error
 
-Set by [create a job][1] REST call and contains problems encountered with Job creation.
+Contains error encountered during the job creation ie [create a job][1] REST call or
+when the job is running.
 
 ### estimatedCpuInSeconds
 
