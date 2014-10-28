@@ -32,7 +32,7 @@ The workflow developer can set values for the following **KEYS**
     time = # unix time of event ie seconds since 1969 aka `date +%s`
  
     # This is the wall time the workflow will take to run
-    estimated.walltime.seconds = # 
+    estimated.walltime.seconds = # estimated walltime of job
     estimated.walltime.seconds.help =
 
     # This is the wall time the workflow will take to run
