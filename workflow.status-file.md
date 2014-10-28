@@ -43,11 +43,6 @@ The workflow developer can set values for the following **KEYS**
     estimated.total.diskspace =
     estimated.total.diskspace.help =
  
-    # Total number of seconds actually consumed on any cluster
-    # for workflow
-    cpu.seconds.consumed =
-    cpu.seconds.consumed.help =
- 
     # Denotes current phase of processing, should be a phase in phase.list below
     phase =
     phase.help =
@@ -58,6 +53,7 @@ The workflow developer can set values for the following **KEYS**
  
     #
     # the format of this field is clustername:seconds,clustername:seconds
+    # If clustername is not known just use 'unknown'
     #
     cpu.seconds.consumed.per.cluster.list=
     cpu.seconds.consumed.per.cluster.list.help=
