@@ -18,7 +18,7 @@ The workflow developer can set values for the following **KEYS**
  * Current time of update in seconds since epoch since 1969
 
 * **estimated.total.cpu.seconds** & **..help**
- * If known estimated amount of CPU in seconds this job will consume. The **estimated.total.cpu.seconds.help** field lets caller set information about the estimate that can be displayed to the user. 
+ * If known estimated amount of CPU in seconds this job will consume.  This is different then the walltime.  It is the the total amount of compute this workflow will consume. The **estimated.total.cpu.seconds.help** field lets caller set information about the estimate that can be displayed to the user. 
 
 * **estimated.total.diskspace** & **..help**
  * If known, estimated amount of disk in bytes this job will consume.  The **estimated.total.diskspace.help** field lets caller set information about the estimate that can be displayed to the user.
@@ -37,7 +37,11 @@ The workflow developer can set values for the following **KEYS**
     time = # unix time of event ie seconds since 1969 aka `date +%s`
  
     # This is the wall time the workflow will take to run
-    estimated.total.cpu.seconds = # seconds this workflow will take
+    estimated.walltime.seconds = # 
+    estimated.walltime.seconds.help =
+
+    # This is the wall time the workflow will take to run
+    estimated.total.cpu.seconds = # seconds of cpu time this workflow will consume
     estimated.total.cpu.seconds.help =
  
     # Estimated total disk space for job.  
@@ -56,7 +60,7 @@ The workflow developer can set values for the following **KEYS**
     number.subjobs.remaining =
     number.subjobs.remaining.help =
  
-    # Total number of seconds consumed on any cluster
+    # Total number of seconds actually consumed on any cluster
     # for workflow
     cpu.seconds.consumed =
     cpu.seconds.consumed.help =
@@ -79,5 +83,6 @@ The workflow developer can set values for the following **KEYS**
     cpu.seconds.consumed.per.cluster.list=
     cpu.seconds.consumed.per.cluster.list.help=
  
+    # actual disk space consumed by workflow
     disk.space.consumed =
     disk.space.consumed.help =
