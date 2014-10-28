@@ -23,11 +23,6 @@ The workflow developer can set values for the following **KEYS**
 * **estimated.total.diskspace** & **..help**
  * If known, estimated amount of disk in bytes this job will consume.  The **estimated.total.diskspace.help** field lets caller set information about the estimate that can be displayed to the user.
 
-* **total.number.subjobs** & **..help**
- * If known and/or appropriate, states the number of subjobs that this workflow needs to run.  The **total.number.subjob.help** field lets caller set information about these subjobs that will be displayed to the user
-
-* **number.subjobs.running** & **..help**
- * If known and/or appropriate, states the number of subjobs that are currently running.  The **number.subjobs.running.help** field provides information about these subjobs to the user
 
 
 ## Example:
@@ -47,18 +42,6 @@ The workflow developer can set values for the following **KEYS**
     # Estimated total disk space for job.  
     estimated.total.diskspace =
     estimated.total.diskspace.help =
-
-    # If applicable, this sets the total number of subjobs that will be run for this job
-    total.number.subjobs =
-    total.number.subjobs.help =
- 
-    # If applicable, this sets the current number of running subjobs
-    number.subjobs.running =
-    number.subjobs.running.help =
- 
-    # If applicable, this sets the number of sub jobs remaining
-    number.subjobs.remaining =
-    number.subjobs.remaining.help =
  
     # Total number of seconds actually consumed on any cluster
     # for workflow
