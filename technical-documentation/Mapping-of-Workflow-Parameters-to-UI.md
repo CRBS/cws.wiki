@@ -148,6 +148,15 @@ Currently supported types:
 
 Defines in a comma separated list the Workspace File types that can be passed to this parameter.  **Note:** This field only applies to **file** **type** Workflow Parameters.  A **null** value or empty string denotes any type of workspacefile is allowed.  
 
+In this example the WorkflowParameter could accept Workspace Files of type **NCMIR Data Import,CHM, or CHM Train**
+
+```JSON
+{
+  "acceptedWorkspaceFileTypes" : "NCMIR Data Import,CHM,CHM Train"
+}
+
+```
+
 ### **nameValueDelimiter**
 
 Defines the delimiter used when parsing data from URL in **value** field for parameters of type **dropdown**.  A suggested delimiter is **==**
