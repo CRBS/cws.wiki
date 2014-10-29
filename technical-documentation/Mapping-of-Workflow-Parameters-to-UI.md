@@ -142,6 +142,12 @@ Currently supported types:
 * **email** Allow valid email addresses.  Currently checked with this regular expression:
     ^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,64}$
 
+### **acceptedWorkspaceFileTypes**
+
+**NOT IMPLEMENTED YET**
+
+Defines in a comma separated list the Workspace File types that can be passed to this parameter.  **Note:** This field only applies to **file** **type** Workflow Parameters.  A **null** value or empty string denotes any type of workspacefile is allowed.  
+
 ### **nameValueDelimiter**
 
 Defines the delimiter used when parsing data from URL in **value** field for parameters of type **dropdown**.  A suggested delimiter is **==**
