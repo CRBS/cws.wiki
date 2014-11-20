@@ -18,6 +18,7 @@ Below is an example of a Job with all fields.  Under the example is a descriptio
   "startDate" : 1406140514438,
   "finishDate" : 1406140514438,
   "deleted" : false,
+  "detailedError": null,
   "downloadURL" : "http://foo.com/asdflkj",
   "error" : null,
   "estimatedCpuInSeconds" : 5345,
@@ -100,6 +101,11 @@ Date when job stops running.  Value is seconds since [Epoch][2]
 ### deleted
 
 **true** means Job has been deleted, **false** otherwise
+
+### detailedError
+
+Contains a more technical description of error encountered when Job is run
+
 
 ### downloadURL
 
