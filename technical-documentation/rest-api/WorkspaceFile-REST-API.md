@@ -6,12 +6,14 @@
 Obtains a list of WorkspaceFiles in [Json][4] format.
 
 ##### Method: `GET`
-##### Path: `/rest/workspacefiles?synced=[]&owner=[]`
+##### Path: `/rest/workspacefiles?synced=[]&owner=[]&sourcejobid=[]&isfailed=[]&type=[]`
 ##### Content-Type: `application/json`
 ##### Query Parameters:
 
 * **synced**  If set to **true** returns only [WorkspaceFiles][4] that have been synchronized to cluster (valid values **true**|**false**)
 * **owner** Returns only files owned by that user
+* **isfailed** If set to **true** only returns [WorkspaceFiles][4] whose Jobs have failed. If **false** only [WorkspaceFiles][4] whose Jobs succeeded.
+* **type** If set restricts [WorkspaceFiles][4] returned to those with types in comma delimited list passed in.
 
 ##### Return: `Json representation of WorkspaceFiles` [Example return][4]
 ##### Error: `Returns 500 Internal Service Error`
@@ -66,7 +68,7 @@ curl -X POST -H "Content-Type: application/json" \
 Updates an existing WorkspaceFile.  At the moment update lets caller update the **path** via a **query parameter**
 
 ##### Method: `POST`   
-##### Path: `/rest/workspacefiles/<WORKSPACEFILE_ID>?path=[]&size=[]`
+##### Path: `/rest/workspacefiles/<WORKSPACEFILE_ID>?path=[]&size=[]&isfailed=[]`
 ##### Content-Type: `application/json`
 ##### Content: 
 
@@ -76,6 +78,7 @@ None
 
 * **path** Set to path where file resides on cluster or null if file is not synchronized
 * **size** Set to size of file or directory on cluster in bytes
+* **isfailed** Set to **true** if WorkspaceFile is from a failed Job otherwise **false** or omit.
 
 ##### Return: `Json representation of WorkspaceFile with path` [Example return][4]
 ##### Error: `Returns 500 Internal Service Error`
@@ -85,4 +88,3 @@ Example **CURL** call:
 curl -X POST -H "Content-Type: application/json" \
 -d '{}' https://crbsworkflow.appspot.com/rest/workspacefiles/1?path=%2Fhome%2Ffoo%2Ffoo.png&size=5345345
 ```
-
