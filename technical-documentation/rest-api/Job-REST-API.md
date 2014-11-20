@@ -46,7 +46,7 @@ https://crbsworkflow.appspot.com/rest/jobs
 Updates a Job using Query Parameters attached to end of URL.  
 
 ##### Method: `POST`   
-##### Path: `/rest/jobs/<JOB ID>?status=[]&estcpu=[]&estruntime=[]&estdisk=[]&submitdate=[]&startdate=[]&finishdate=[]&submittedtosched=[]&jobid=[]`
+##### Path: `/rest/jobs/<JOB ID>?status=[]&estcpu=[]&estruntime=[]&estdisk=[]&submitdate=[]&startdate=[]&finishdate=[]&submittedtosched=[]&jobid=[]&deleted=[]&error=[]&detailederror=[]`
 ##### Content-Type: `application/json`
 ##### Content:
 
@@ -61,9 +61,12 @@ Just pass **{}** since the **id** of the Job is passed in the URL.
 * **submitdate** Sets Job submit date.  Should be milliseconds since [Epoch][3]
 * **startdate** Sets Job start date.  Should be milliseconds since [Epoch][3]
 * **finishdate** Sets Job Finish date.  Should be milliseconds since [Epoch][3]
-* **submittedtosched** Set to true if Job has been submitted to cluster or false if not.
+* **submittedtosched** Set to **true** if Job has been submitted to cluster or **false** if not.
 * **jobid** Sets the cluster job id
 * **downloadurl**
+* **deleted** Sets deletion value of Job.  **true** for deleted **false** if not.
+* **error** Sets error for Job
+* **detailederror** Sets detailed error for Job.
 
 ##### Return: `Json representation of Job with changes` [Example return][2]
 ##### Error: `Returns 500 Internal Service Error`
