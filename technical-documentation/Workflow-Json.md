@@ -55,7 +55,9 @@
     "rows" : 0,
     "columns" : 0,
     "maxFileSize" : 0,
-    "selected" : null
+    "selected" : null,
+    "allowedWorkspaceFileTypes" : null,
+    "allowFailedWorkspaceFile" : false
   } ],
   "parentWorkflow" : null,
   "workflowFileUploadURL" : null
