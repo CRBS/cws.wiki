@@ -32,7 +32,9 @@ Below is a Parameter extracted from a [Workflow][workflowjson] in JSON format.
     "valueMap" : null,
     "name" : "examplefileparam",
     "value" : "/somepath",
-    "selected" : "Defines selected name for parameters of type dropdown"
+    "selected" : "Defines selected name for parameters of type dropdown",
+    "allowedWorkspaceFileTypes" : null,
+    "allowFailedWorkspaceFile" : false
   }
 ```
 
