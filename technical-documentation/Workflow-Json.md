@@ -28,7 +28,9 @@
     "rows" : 0,
     "columns" : 0,
     "maxFileSize" : 0,
-    "selected" : null
+    "selected" : null,
+    "allowedWorkspaceFileTypes" : null,
+    "allowFailedWorkspaceFile" : false
   }, {
     "name" : "bar",
     "value" : "displayName1==value1;displayName2==value2;displayName3==value3",
