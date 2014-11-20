@@ -1,5 +1,6 @@
 ```Json
 {
+  "failed" : false,
   "name" : "foo.png",
   "id" : 123123,
   "type" : "png",
