@@ -234,7 +234,7 @@ If set to **true** then WorkspaceFiles that have their **failed** field set to *
 
 ```JSON
 {
-   "allowFailedWorkspaceFile": "true"
+   "allowFailedWorkspaceFile": true
 }
 ```
 
