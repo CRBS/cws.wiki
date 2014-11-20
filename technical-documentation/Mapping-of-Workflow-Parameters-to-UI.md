@@ -218,6 +218,25 @@ Defines selected value for parameters of type **dropdown**  This value is the va
 }
 ```
 
+### **allowedWorkspaceFileTypes**
+
+Defines a comma delimited list of valid WorkspaceFile types valid for the associated Parameter.  The UI should only let the user select WorkspaceFiles that are in this list if set.  The WorkspaceFile REST call supports a **type** field that will automatically restrict WorkspaceFiles.
+
+```JSON
+{
+   "allowedWorkspaceFileTypes": "NCMIR Data Import,CHM image dataset"
+}
+```
+
+### **allowFailedWorkspaceFile**
+
+If set to **true** then WorkspaceFiles that have their **failed** field set to **false** are allowed as input for the given parameter.  Otherwise this value is assumed to be **false**.  The UI should only let the user select WorkspaceFiles that match this criteria.  The WorkspaceFile REST call supports a **isfailed** field that will automatically restrict WorkspaceFiles.
+
+```JSON
+{
+   "allowFailedWorkspaceFile": "true"
+}
+```
 
 # Examples
 
