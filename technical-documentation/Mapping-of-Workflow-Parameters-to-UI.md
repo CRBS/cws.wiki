@@ -54,7 +54,7 @@ Currently supported types:
 
 * **textarea**  is a html [textarea tag][htmltextarealink]
 
-* **checkbox** is a html input control with attribute **type** set to [checkbox][htmlinputlink]
+* **checkbox** is a html input control with attribute **type** set to [checkbox][htmlinputlink]  If **value** set to **true** then the **checkbox** is checked and **false** if **NOT** checked.
 
 * **dropdown** is a html [select tag][htmlselectlink]
 
