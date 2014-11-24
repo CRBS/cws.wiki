@@ -21,7 +21,6 @@ Below is a Parameter extracted from a [Workflow][workflowjson] in JSON format.
     "validationHelp" : "Text to display upon validation failure",
     "validationType" : "number|digits|string|email",
     "validationRegex" : null,
-    "acceptedWorkspaceFileTypes" : null,
     "maxValue" : 0.0,
     "minValue" : 0.0,
     "nameValueDelimiter" : null,
@@ -143,21 +142,6 @@ Currently supported types:
 
 * **email** Allow valid email addresses.  Currently checked with this regular expression:
     ^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,64}$
-
-### **acceptedWorkspaceFileTypes**
-
-**NOT IMPLEMENTED YET**
-
-Defines in a comma separated list the Workspace File types that can be passed to this parameter.  **Note:** This field only applies to **file** **type** Workflow Parameters.  A **null** value or empty string denotes any type of workspacefile is allowed.  
-
-In this example the WorkflowParameter could accept Workspace Files of type **NCMIR Data Import,CHM, or CHM Train**
-
-```JSON
-{
-  "acceptedWorkspaceFileTypes" : "NCMIR Data Import,CHM,CHM Train"
-}
-
-```
 
 ### **nameValueDelimiter**
 
