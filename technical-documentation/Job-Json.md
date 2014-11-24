@@ -104,14 +104,14 @@ Date when job stops running.  Value is seconds since [Epoch][2]
 
 ### detailedError
 
-Contains a more technical description of error encountered when Job is run
+Contains a more technical description of error encountered when Job is run.
 
 
 ### downloadURL
 
 Set via [get a job][3] REST call, this field contains a URL that can be used to retreive the output of the Job after it has completed.
 
-**NOTE:** Due to high cost of storing data in Google App Engine, a Job NOT have this value set.
+**NOTE:** Due to high cost of storing data in Google App Engine, a Job does NOT have this value set.
 
 ### error
 
