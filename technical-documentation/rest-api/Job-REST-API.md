@@ -113,7 +113,7 @@ same value as the account login or to a user they **are** allowed to run as.  An
 attempts to retrieve data they don't have permission for will result in an error.
 
 ##### Method: `GET`   
-##### Path: `/rest/jobs/<JOB ID>?status=[]&owner=[]&noparams=[]&noworkflowparams=[]&notsubmittedtoscheduler=[]`
+##### Path: `/rest/jobs/<JOB ID>?status=[]&owner=[]&noparams=[]&noworkflowparams=[]&notsubmittedtoscheduler=[]&showdeleted=`
 ##### Content-Type: `application/json`
 ##### Query Parameters:
 * **status** Only return jobs matching status
@@ -121,6 +121,7 @@ attempts to retrieve data they don't have permission for will result in an error
 * **noparams** If set to true omit Parameters for Job
 * **noworkflowparams** If set to true omit Parameters in Workflow
 * **notsubmittedtoscheduler** If set to true return Jobs that have **NOT** been submitted to cluster for processing
+* **showdeleted** If set to **true** then all [Workflows][1] including those who have been deleted logically will be displayed.  If set to **false** or omitted then only [Workflows][1] that have **NOT** been logically deleted will be displayed
 
 ##### Return: `Json representation of Job` [Example return][2]
 ##### Error: `Returns 500 Internal Service Error`
@@ -130,4 +131,3 @@ Example **CURL** call:
 curl -X GET \ 
 https://crbsworkflow.appspot.com/rest/jobs/1?status=Running&owner=bob&noparams=true&noworkflowparams=true&notsubmittedtoscheduler=true
 ```
-
