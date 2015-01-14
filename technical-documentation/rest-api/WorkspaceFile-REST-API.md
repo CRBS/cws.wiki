@@ -12,7 +12,7 @@ Obtains a list of WorkspaceFiles in [Json][4] format.
 
 * **synced**  If set to **true** returns only [WorkspaceFiles][4] that have been synchronized to cluster (valid values **true**|**false**)
 * **owner** Returns only files owned by that user
-* **isfailed** If set to **true** only returns [WorkspaceFiles][4] whose Jobs have failed. If **false** only [WorkspaceFiles][4] whose Jobs succeeded.  If calling to populate [WorkspaceFiles][4] for parameter input, set **isfailed** to **true** if **allowFailedWorkspaceFile** parameter in json is **true** otherwise omit this query parameter.
+* **isfailed** If set to **true** only returns [WorkspaceFiles][4] whose Jobs have failed. If **false** only [WorkspaceFiles][4] whose Jobs succeeded.  If calling to populate [WorkspaceFiles][4] for parameter input, set **isfailed** to **false** if **allowFailedWorkspaceFile** parameter in json is **false** otherwise omit this query parameter.
 * **type** If set restricts [WorkspaceFiles][4] returned to those with types in comma delimited list passed in.  If calling to populate [WorkspaceFiles][4] then set this value with the non **null** value from **allowedWorkspaceFileTypes** in json.
 
 ##### Return: `Json representation of WorkspaceFiles` [Example return][4]
