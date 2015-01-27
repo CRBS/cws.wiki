@@ -2,11 +2,15 @@
 [6]: /CAMERA/cws/wiki/Workflow-REST-API
 [7]: /CAMERA/cws/wiki/Job-REST-API
 [8]: /CAMERA/cws/wiki/Authentication
+[9]: http://en.wikipedia.org/wiki/Basic_access_authentication
+[10]: http://en.wikipedia.org/wiki/Transport_Layer_Security
 # REST API
 
 The CRBS Workflow Service REST API provides methods to create workflows, jobs, and workspace files as well as obtain a list of those objects.
 
 ## [Authentication][8]
+
+CRBS Workflow Service uses [Basic HTTP Authentication][9] over [SSL][10] for authentication.  Please [click here][8] for more information.
 
 
 
