@@ -4,6 +4,13 @@
 [4]: /CAMERA/cws/wiki/WorkspaceFile-Json
 [5]: /CAMERA/cws/wiki/WorkspaceFile-REST-API
 
+| Call | Example URL |
+|------|-------------|
+|[Create a Workflow](#create-a-workflow) |  /rest/workflows |
+|[Get a Workflow](#get-a-workflow) | /rest/workflows/1234 |
+|[Get a list of Workflows](#get-a-list-of-workflows) | /rest/workflows |
+
+
 ## Create a Workflow
 
 Creates a new Workflow.  Upon success a [Json][1] representation of the Workflow is returned with **id** set.  
@@ -56,4 +63,3 @@ Example **CURL** call:
 curl -X GET \ 
 https://crbsworkflow.appspot.com/rest/workflows
 ```
-
