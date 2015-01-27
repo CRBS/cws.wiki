@@ -8,12 +8,6 @@
 
 The CRBS Workflow Service REST API provides methods to create workflows, jobs, and workspace files as well as obtain a list of those objects.
 
-## [Authentication][8]
-
-CRBS Workflow Service uses [Basic HTTP Authentication][9] over [SSL][10] for authentication.  Please [click here][8] for more information.
-
-
-
 ### [Workflows][6]
 
 ### [Jobs][7]
@@ -34,3 +28,7 @@ CRBS Workflow Service uses [Basic HTTP Authentication][9] over [SSL][10] for aut
 |[Get a Workspace File](WorkspaceFile-REST-API#get-a-workspace-file)| /rest/workspacefiles/1234 |
 |[Create WorkspaceFile](WorkspaceFile-REST-API#create-workspacefile)| /rest/workspacefile |
 |[Update WorkspaceFile](WorkspaceFile-REST-API#update-workspacefile)| /rest/workspacefiles/1234?size=2222 |
+
+## [Authentication][8]
+
+CRBS Workflow Service uses [Basic HTTP Authentication][9] over [SSL][10] for authentication.  Please [click here][8] for more information.
