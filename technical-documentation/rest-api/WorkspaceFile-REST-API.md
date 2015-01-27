@@ -4,8 +4,8 @@
 
 |  Call                       | Example URL         |
 |------------------------------|---------------------|
-|[Get a list of Workspace Files](#Get a list of Workspace Files)| /rest/workspacefiles|
-|[Get a Workspace File](.#Get a Workspace File)| /rest/workspacefiles/1234 |
+|[Get a list of Workspace Files](#get-a-list-of-workspace-files)| /rest/workspacefiles|
+|[Get a Workspace File](#get-a-workspace-file)| /rest/workspacefiles/1234 |
 
 ## Get a list of Workspace Files
 
