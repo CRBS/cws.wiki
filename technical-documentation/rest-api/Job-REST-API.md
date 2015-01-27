@@ -17,7 +17,7 @@
 
 ## Create a Job
 
-Creates a Job
+Creates a Job which is an invocation of a Workflow.  
 
 ##### Method: `POST`   
 ##### Path: `/rest/jobs`
