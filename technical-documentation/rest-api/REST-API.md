@@ -14,6 +14,14 @@ The CRBS Workflow Service REST API provides methods to create workflows, jobs, a
 
 ### [Jobs][7]
 
+| [Jobs][7] | Example URL |
+|------|-------------|
+|[Creates a Job](Job-REST-API#creates-a-job)| /rest/jobs |
+|[Update a Job](Job-REST-API#update-a-job)| /rest/jobs/12345?status=Error |
+|[Get a Job](Job-REST-API#get-a-job)| /rest/jobs/1234 |
+|[Get a list of Jobs](Job-REST-API#get-a-list-of-jobs)| /rest/jobs |
+
+
 ### [WorkspaceFiles][5]
 
 |  [WorkspaceFiles][5]                       | Example URL         |
