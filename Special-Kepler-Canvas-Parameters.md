@@ -12,7 +12,7 @@ This page describes five **special** [Kepler][1] canvas [parameters][2] that are
 
 ## CWS_outputdir
 
-This is set to a full directory path where the output for the [Job][4] should be written to.
+This is set to a full directory path where the output for the [Job][4] should be written to.  This should also be the current working directory for the job when it runs.
 
 ## CWS_jobname
 
