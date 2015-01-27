@@ -1,6 +1,12 @@
 [4]: /CAMERA/cws/wiki/WorkspaceFile-Json
 [5]: /CAMERA/cws/wiki/Posting-workspace-file-to-upload-url
 
+
+|  Call                       | Example URL         |
+------------------------------|---------------------|
+|Get a list of Workspace Files| /rest/workspacefiles|
+
+
 ## Get a list of Workspace Files
 
 Obtains a list of WorkspaceFiles in [Json][4] format.
