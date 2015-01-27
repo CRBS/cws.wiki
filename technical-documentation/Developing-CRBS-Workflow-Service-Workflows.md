@@ -14,6 +14,8 @@ CRBS Workflow Service Workflows are Kepler Workflows built following a set of co
 ### Conventions
 
 * There are several [Special Canvas Parameters][7] set when the Workflow runs.
+* [How to let CRBS Workflow Service know the workflow job has failed](WORKFLOW.FAILED.TXT-file)
+* [How to let CRBS Workflow Service know the current status of the workflow job](workflow.status-file)
 
 
 
