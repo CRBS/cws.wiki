@@ -8,6 +8,13 @@
 [8]: /CAMERA/cws/wiki/Example-Job-Json
 
 
+| Call | Example URL |
+|------|-------------|
+|[Creates a Job](#creates-a-job)| /rest/jobs |
+|[Update a Job](#update-a-job)| /rest/jobs/12345?status=Error |
+|[Get a Job](#get-a-job)| /rest/jobs/1234 |
+|[Get a list of Jobs](#get-a-list-of-jobs)| /rest/jobs |
+
 ## Create a Job
 
 Creates a Job
