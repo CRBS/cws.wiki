@@ -59,5 +59,5 @@ The workflow developer can set values for the following **KEYS**
     cpu.seconds.consumed.per.cluster.list.help=
  
     # actual disk space consumed by workflow
-    disk.space.consumed =
-    disk.space.consumed.help =
+    diskspace.consumed =
+    diskspace.consumed.help =
