@@ -35,7 +35,7 @@ The workflow developer can set values for the following **KEYS**
     estimated.walltime.seconds = # estimated walltime of job
     estimated.walltime.seconds.help =
 
-    # This is the wall time the workflow will take to run
+    # This is the estimated total cpu time the workflow will take to run
     estimated.total.cpu.seconds = # seconds of cpu time this workflow will consume
     estimated.total.cpu.seconds.help =
  
