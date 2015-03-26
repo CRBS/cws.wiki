@@ -3,6 +3,7 @@
 [3]: http://en.wikipedia.org/wiki/Unix_time
 [4]: /CAMERA/cws/wiki/WorkspaceFile-Json
 [5]: /CAMERA/cws/wiki/WorkspaceFile-REST-API
+[deleteworkflowreport]: /CAMERA/cws/wiki/DeleteWorkflowReport-Json
 
 | Call | Example URL |
 |------|-------------|
