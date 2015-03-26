@@ -9,3 +9,17 @@ Below is an example of a DeleteWorkflowReport.  Under the example is a descripti
   "successful":false
 }
 ```
+
+# Description of fields
+
+### id
+
+Id of Workflow that was being interacted with.
+
+### reason
+
+If unsuccessful **successful** set to **false** this field will contain a string describing the reason of the failure.
+
+### successful
+
+**true** for successful deletion **false** otherwise.
