@@ -25,7 +25,7 @@ Creates a new Workflow.  Upon success a [Json][1] representation of the Workflow
 ##### Return: `Json representation of Workflow with id set` [Example return][1]
 ##### Error: `Returns 500 Internal Service Error`
 
-Example **CURL** call:
+Example **Curl** call:
 ``` bash
 curl -X POST -H "Content-Type: application/json" \
 -d '{"name":"wf9","id":9,"parameters":[{"type":null,"hidden":false,"displayName":"displayP","required":false,"valueMap":null,"help":null,"delimiterValue":null,"validationType":null,"advanced":false,"validationHelp":null,"maxValue":0.0,"minValue":0.0,"maxLength":0,"validationRegex":null,"maxFileSize":0,"name":"pname","value":"theValue"},{"type":null,"hidden":false,"displayName":"displayP2","required":false,"valueMap":null,"help":null,"delimiterValue":null,"validationType":null,"advanced":false,"validationHelp":null,"maxValue":0.0,"minValue":0.0,"maxLength":0,"validationRegex":null,"maxFileSize":0,"name":"pname2","value":"theValue2"}],"description":"workflow 9"}' \ 
@@ -42,7 +42,7 @@ Obtains a single Workflow in [Json][1] format
 ##### Return: `Json representation of Workflow` [Example return][1]
 ##### Error: `Returns 500 Internal Service Error`
 
-Example **CURL** call:
+Example **Curl** call:
 ``` bash
 curl -X GET \ 
 https://crbsworkflow.appspot.com/rest/workflows/1
@@ -58,8 +58,22 @@ Gets a list of Workflows in [Json][1] format.
 ##### Return: `Json representation of Workflows` [Example return][1]
 ##### Error: `Returns 500 Internal Service Error`
 
-Example **CURL** call:
+Example **Curl** call:
 ``` bash
 curl -X GET \ 
 https://crbsworkflow.appspot.com/rest/workflows
+```
+
+## Delete a Workflow
+
+##### Method: `DELETE`
+##### Path: `/rest/workflows/<WORKFLOW ID>`
+##### Content-Type: `application/json`
+##### Return: `Json representation of a DeleteWorkflowReport` [Example return][deleteworkflowreport]
+##### Error: `Returns 500 Internal Service Error`
+
+Example **Curl** call:
+``` bash
+curl -X DELETE \ 
+https://crbsworkflow.appspot.com/rest/workflows/12345
 ```
