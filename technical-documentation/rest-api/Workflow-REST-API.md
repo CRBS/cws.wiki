@@ -68,7 +68,7 @@ https://crbsworkflow.appspot.com/rest/workflows
 
 ## Delete a Workflow
 
-Deletes a Workflow.  Default operation is to perform a logical delete where **deleted** field is set to **true.**  This method will return [Json][deleteworkflowreport] denoting outcome of operation.  A workflow can only be deleted if `no` jobs have been run against it.  
+Deletes a Workflow.  Default operation is to perform a logical delete where **deleted** field is set to **true.**  This method will return [Json][deleteworkflowreport] denoting outcome of operation.  A workflow can only be deleted if **no** jobs have been run against it.  
 
 ##### Method: `DELETE`
 ##### Path: `/rest/workflows/<WORKFLOW ID>?permanentlydelete=[]`
