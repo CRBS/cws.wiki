@@ -18,7 +18,7 @@ Id of Workflow that was being interacted with.
 
 ### reason
 
-If unsuccessful **successful** set to **false** this field will contain a string describing the reason of the failure.
+This field will contain a string describing the reason of the failure and should only contain data if **successful** field is set to **false**
 
 ### successful
 
