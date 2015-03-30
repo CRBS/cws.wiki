@@ -4,7 +4,7 @@ Below is an example of a DeleteWorkflowReport.  Under the example is a descripti
 
 ```Json
 {
-  "id":null,
+  "id":1231324123,
   "reason":"Workflow (5629499534213120) not found",
   "successful":false
 }
