@@ -108,3 +108,12 @@ Deletes a WorkspaceFile.  Default operation is to perform a logical delete where
 
 * **permanentlydelete** If set to **true** then delete will completely remove WorkspaceFile from system, otherwise a logical delete will be performed if unset or **false**
 
+##### Content-Type: `application/json`
+##### Return: `Json representation of a DeleteWorkspaceFileReport` [Example return][deleteworkspacefilereport]
+##### Error: `Returns 500 Internal Service Error`
+
+Example **Curl** call:
+``` bash
+curl -X DELETE \ 
+https://crbsworkflow.appspot.com/rest/workspacefiles/12345
+```
