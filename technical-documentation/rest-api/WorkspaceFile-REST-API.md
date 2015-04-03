@@ -1,6 +1,6 @@
 [4]: /CAMERA/cws/wiki/WorkspaceFile-Json
 [5]: /CAMERA/cws/wiki/Posting-workspace-file-to-upload-url
-
+[deleteworkspacefilereport]: /CAMERA/cws/wiki/DeleteWorkspaceFileReport-Json
 
 |  Call                       | Example URL         |
 |------------------------------|---------------------|
