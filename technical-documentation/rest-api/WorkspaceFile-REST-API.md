@@ -96,3 +96,15 @@ Example **CURL** call:
 curl -X POST -H "Content-Type: application/json" \
 -d '{}' https://crbsworkflow.appspot.com/rest/workspacefiles/1?path=%2Fhome%2Ffoo%2Ffoo.png&size=5345345
 ```
+
+## Delete a WorkspaceFile
+
+Deletes a WorkspaceFile.  Default operation is to perform a logical delete where **deleted** field is set to **true.**  This method will return [Json][deleteworkspacefilereport] denoting outcome of operation.  A WorkspaceFile can only be deleted if **no** Jobs are using it for input and if its not output of an existing Job.
+
+##### Method: `DELETE`
+##### Path: `/rest/workspacefiles/<WORKSPACEFILE ID>?permanentlydelete=[]`
+
+##### Query Parameters:
+
+* **permanentlydelete** If set to **true** then delete will completely remove WorkspaceFile from system, otherwise a logical delete will be performed if unset or **false**
+
