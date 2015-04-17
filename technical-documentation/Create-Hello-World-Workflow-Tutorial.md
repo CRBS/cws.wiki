@@ -4,7 +4,7 @@
 [4]: /CAMERA/cws/wiki/Annotation
 [5]: http://en.wikipedia.org/wiki/Headless_computer
 
-This tutorial provides instructions on how to create this ["Hello World"][1] workflow 
+This tutorial provides instructions on how to create this ["Hello World"][1] [Kepler][3] workflow 
 
 ![Display Connected](technical-documentation/images/display_connected.png)
 
