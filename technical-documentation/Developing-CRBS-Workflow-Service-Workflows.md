@@ -6,7 +6,9 @@
 [6]: /CAMERA/cws/wiki/Create-Hello-World-Workflow-Tutorial
 [7]: /CAMERA/cws/wiki/Special-Kepler-Canvas-Parameters
 
-CRBS Workflow Service Workflows are Kepler Workflows built following a set of conventions to enable them to be run on ["headless"][5] (no graphical user display) compute nodes in a cluster.  This document provides a tutorial on how to successfully build a Kepler Workflow that can be uploaded and run in the CRBS Workflow Service (CWS) as well as documents the conventions to follow when building Kepler Workflows
+CRBS Workflow Service Workflows are [Kepler][3] Workflows built following a set of conventions to enable them to be run on ["headless"][5] (no graphical user display) compute nodes in a cluster.  This document provides a tutorial on how to successfully build a Kepler Workflow that can be uploaded and run in the CRBS Workflow Service (CWS) as well as documents the conventions to follow when building Kepler Workflows
+
+Download [Kepler here][3]
 
 
 ### [Create Hello World Workflow Tutorial][6]
