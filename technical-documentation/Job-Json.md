@@ -23,7 +23,7 @@ Below is an example of a Job with all fields.  Under the example is a descriptio
   "error" : null,
   "estimatedCpuInSeconds" : 5345,
   "estimatedDiskInBytes" : 234234234,
-  "estimatedRunTime" : 334343,
+  "estimatedRunTimeInSeconds" : 334343,
   "hasJobBeenSubmittedToScheduler" : false,
   "schedulerJobId" : "12322",
   "parameters" : [ {
