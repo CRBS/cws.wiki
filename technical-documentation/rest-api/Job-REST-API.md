@@ -6,6 +6,8 @@
 [6]: /CAMERA/cws/wiki/Workflow-REST-API
 [7]: /CAMERA/cws/wiki/Authentication
 [8]: /CAMERA/cws/wiki/Example-Job-Json
+[deletereport]: /CAMERA/cws/wiki/DeleteReport-Json
+
 
 
 | Call | Example URL |
@@ -143,7 +145,7 @@ https://crbsworkflow.appspot.com/rest/jobs/1?status=Running&owner=bob&noparams=t
 ## Delete a Job
 
 Deletes a Job.  A Job can only be deleted if its output WorkspaceFile is **NOT** being used as input for
-any other Jobs.  By default the delete is a logical delete.  
+any other Jobs.  By default the delete is a logical delete.  This job will return the status in [Json][deletereport]
 
 ##### Method: `DELETE`   
 ##### Path: `/rest/jobs/<JOB ID>?permanentlydelete=[]`
@@ -156,7 +158,7 @@ Just pass **{}** since the **id** of the Job is passed in the URL.
 
 * **permanentlydelete** If set to **true** then the [Job][2] will be physically deleted instead of just logically deleted which is the case if set to **false** or omitted.
 
-##### Return: `Json representation of Job with changes` [Example return][2]
+##### Return: `Json denoting success or failure of deletion` [Example return][deletereport]
 
 ##### Error: `Returns 500 Internal Service Error`
 
