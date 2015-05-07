@@ -14,6 +14,7 @@
 |[Update a Job](#update-a-job)| /rest/jobs/12345?status=Error |
 |[Get a Job](#get-a-job)| /rest/jobs/1234 |
 |[Get a list of Jobs](#get-a-list-of-jobs)| /rest/jobs |
+|[Delete a Job](#delete-a-job)| /rest/jobs/1234 |
 
 ## Create a Job
 
@@ -139,9 +140,10 @@ curl -X GET \
 https://crbsworkflow.appspot.com/rest/jobs/1?status=Running&owner=bob&noparams=true&noworkflowparams=true&notsubmittedtoscheduler=true
 ```
 
-## Update a Job
+## Delete a Job
 
-Updates a Job using Query Parameters attached to end of URL.  
+Deletes a Job.  A Job can only be deleted if its output WorkspaceFile is **NOT** being used as input for
+any other Jobs.  By default the delete is a logical delete.  
 
 ##### Method: `DELETE`   
 ##### Path: `/rest/jobs/<JOB ID>?permanentlydelete=[]`
