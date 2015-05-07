@@ -13,7 +13,7 @@
 | Call | Example URL |
 |------|-------------|
 |[Creates a Job](#creates-a-job)| /rest/jobs |
-|[Update a Job (deprecated)](#update-a-job-deprecated)| /rest/jobs/12345?status=Error |
+|[Partial Update a Job ](#partial-update-a-job)| /rest/jobs/12345?status=Error |
 |[Update a Job](#update-a-job)| /rest/jobs/12345 |
 |[Get a Job](#get-a-job)| /rest/jobs/1234 |
 |[Get a list of Jobs](#get-a-list-of-jobs)| /rest/jobs |
@@ -52,7 +52,7 @@ curl -X POST -H "Content-Type: application/json" \
 https://crbsworkflow.appspot.com/rest/jobs
 ```
 
-## Update a Job (deprecated)
+## Partial Update a Job
 
 Updates a Job using Query Parameters attached to end of URL.  
 
