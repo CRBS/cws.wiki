@@ -13,7 +13,7 @@
 | Call | Example URL |
 |------|-------------|
 |[Creates a Job](#creates-a-job)| /rest/jobs |
-|[Update a Job](#update-a-job)| /rest/jobs/12345?status=Error |
+|[Update a Job (deprecated)](#update-a-job)| /rest/jobs/12345?status=Error |
 |[Get a Job](#get-a-job)| /rest/jobs/1234 |
 |[Get a list of Jobs](#get-a-list-of-jobs)| /rest/jobs |
 |[Delete a Job](#delete-a-job)| /rest/jobs/1234 |
@@ -51,7 +51,7 @@ curl -X POST -H "Content-Type: application/json" \
 https://crbsworkflow.appspot.com/rest/jobs
 ```
 
-## Update a Job
+## Update a Job (deprecated)
 
 Updates a Job using Query Parameters attached to end of URL.  
 
@@ -86,6 +86,30 @@ Example **CURL** call:
 curl -X POST -H "Content-Type: application/json" \
 -d '{}' \ 
 https://crbsworkflow.appspot.com/rest/jobs/123234?status=Error&estcpu=123&estruntime=4444&estdisk=234234&submitdate=1400201297000&startdate=1400201297000&finishdate=1400201297000&submittedtosched=true&jobid=34545
+```
+
+## Update a Job
+
+Updates a Job with [Json][2] representation set in content of call.  
+
+##### Method: `PUT`   
+##### Path: `/rest/jobs/<JOB ID>`
+##### Content-Type: `application/json`
+##### Content:
+
+Should contain [JSON][2] representation of Job.  NOTE: The job id in the Json will be ignored and replaced with value of **<JOB ID>** set in URL.
+
+##### Query Parameters:
+
+##### Return: `Json representation of Job with changes` [Example return][2]
+
+##### Error: `Returns 500 Internal Service Error`
+
+Example **CURL** call:
+``` bash
+curl -X POST -H "Content-Type: application/json" \
+-d '{<JSON REPRESENTATION OF JOB>}' \ 
+https://crbsworkflow.appspot.com/rest/jobs/123234
 ```
 
 ## Get a Job
