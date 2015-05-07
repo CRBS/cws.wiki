@@ -154,7 +154,7 @@ Just pass **{}** since the **id** of the Job is passed in the URL.
 
 ##### Query Parameters:
 
-* **permanentlydelete** If set to **true** then the [Job][2] will be physically deleted instead of just logically deleted
+* **permanentlydelete** If set to **true** then the [Job][2] will be physically deleted instead of just logically deleted which is the case if set to **false** or omitted.
 
 ##### Return: `Json representation of Job with changes` [Example return][2]
 
