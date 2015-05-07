@@ -138,3 +138,27 @@ Example **CURL** call:
 curl -X GET \ 
 https://crbsworkflow.appspot.com/rest/jobs/1?status=Running&owner=bob&noparams=true&noworkflowparams=true&notsubmittedtoscheduler=true
 ```
+
+## Update a Job
+
+Updates a Job using Query Parameters attached to end of URL.  
+
+##### Method: `DELETE`   
+##### Path: `/rest/jobs/<JOB ID>?permanentlydelete=[]`
+##### Content-Type: `application/json`
+##### Content:
+
+Just pass **{}** since the **id** of the Job is passed in the URL.  
+
+##### Query Parameters:
+
+* **permanentlydelete** If set to **true** then the [Job][2] will be physically deleted instead of just logically deleted
+##### Return: `Json representation of Job with changes` [Example return][2]
+##### Error: `Returns 500 Internal Service Error`
+
+Example **CURL** call:
+``` bash
+curl -X DELETE -H "Content-Type: application/json" \
+-d '{}' \ 
+https://crbsworkflow.appspot.com/rest/jobs/123234
+```
