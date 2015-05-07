@@ -1,6 +1,6 @@
 [4]: /CAMERA/cws/wiki/WorkspaceFile-Json
 [5]: /CAMERA/cws/wiki/Posting-workspace-file-to-upload-url
-[deleteworkspacefilereport]: /CAMERA/cws/wiki/DeleteWorkspaceFileReport-Json
+[deletereport]: /CAMERA/cws/wiki/DeleteReport-Json
 
 |  Call                       | Example URL         |
 |------------------------------|---------------------|
@@ -100,7 +100,7 @@ curl -X POST -H "Content-Type: application/json" \
 
 ## Delete a WorkspaceFile
 
-Deletes a WorkspaceFile.  Default operation is to perform a logical delete where **deleted** field is set to **true.**  This method will return [Json][deleteworkspacefilereport] denoting outcome of operation.  A WorkspaceFile can only be deleted if **no** Jobs are using it for input and if its not output of an existing Job.
+Deletes a WorkspaceFile.  Default operation is to perform a logical delete where **deleted** field is set to **true.**  This method will return [Json][deletereport] denoting outcome of operation.  A WorkspaceFile can only be deleted if **no** Jobs are using it for input and if its not output of an existing Job.
 
 ##### Method: `DELETE`
 ##### Path: `/rest/workspacefiles/<WORKSPACEFILE ID>?permanentlydelete=[]`
@@ -110,7 +110,7 @@ Deletes a WorkspaceFile.  Default operation is to perform a logical delete where
 * **permanentlydelete** If set to **true** then delete will completely remove WorkspaceFile from system, otherwise a logical delete will be performed if unset or **false**
 
 ##### Content-Type: `application/json`
-##### Return: `Json representation of a DeleteWorkspaceFileReport` [Example return][deleteworkspacefilereport]
+##### Return: `Json representation of a DeleteReport` [Example return][deletereport]
 ##### Error: `Returns 500 Internal Service Error`
 
 Example **Curl** call:
