@@ -91,7 +91,7 @@ https://crbsworkflow.appspot.com/rest/jobs/123234?status=Error&estcpu=123&estrun
 
 ## Update a Job
 
-Updates a Job with [Json][2] representation set in content of call.  
+Updates a Job with [Json][2] representation set in content of call.  **WARNING** this method performs no checks and will completely replace the Job with the Json contents.
 
 ##### Method: `PUT`   
 ##### Path: `/rest/jobs/<JOB ID>`
