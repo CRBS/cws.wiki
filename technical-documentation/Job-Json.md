@@ -137,7 +137,7 @@ If set, denotes an estimate in seconds of compute time to complete the Job.
 
 If set, denotes an estimate of the disk that will be used by the output of the Job.
 
-### estimatedRunTimeInSeconds
+### estimatedWallTimeInSeconds
 
 If set, denotes an estimate of the wall run time of this Job in seconds.
 
