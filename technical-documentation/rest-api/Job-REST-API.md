@@ -155,7 +155,9 @@ Just pass **{}** since the **id** of the Job is passed in the URL.
 ##### Query Parameters:
 
 * **permanentlydelete** If set to **true** then the [Job][2] will be physically deleted instead of just logically deleted
+
 ##### Return: `Json representation of Job with changes` [Example return][2]
+
 ##### Error: `Returns 500 Internal Service Error`
 
 Example **CURL** call:
