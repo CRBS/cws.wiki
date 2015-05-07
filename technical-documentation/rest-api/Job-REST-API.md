@@ -13,7 +13,8 @@
 | Call | Example URL |
 |------|-------------|
 |[Creates a Job](#creates-a-job)| /rest/jobs |
-|[Update a Job (deprecated)](#update-a-job)| /rest/jobs/12345?status=Error |
+|[Update a Job (deprecated)](#update-a-job-(deprecated))| /rest/jobs/12345?status=Error |
+|[Update a Job](#update-a-job)| /rest/jobs/12345 |
 |[Get a Job](#get-a-job)| /rest/jobs/1234 |
 |[Get a list of Jobs](#get-a-list-of-jobs)| /rest/jobs |
 |[Delete a Job](#delete-a-job)| /rest/jobs/1234 |
