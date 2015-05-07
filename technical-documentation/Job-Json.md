@@ -13,10 +13,10 @@ Below is an example of a Job with all fields.  Under the example is a descriptio
   "name" : "some job",
   "owner" : "someuser",
   "status" : "Running",
-  "createDate" : 1431007475201,
-  "submitDate" : 1431007475201,
-  "startDate" : 1431007475201,
-  "finishDate" : 1431007475201,
+  "createDate" : 1431009608003,
+  "submitDate" : 1431009608003,
+  "startDate" : 1431009608003,
+  "finishDate" : 1431009608003,
   "cpuSecondsPerCluster" : null,
   "cpuSecondsPerClusterHelp" : null,
   "deleted" : false,
@@ -29,9 +29,7 @@ Below is an example of a Job with all fields.  Under the example is a descriptio
   "estimatedCpuInSecondsHelp" : null,
   "estimatedDiskInBytes" : 234234234,
   "estimatedDiskInBytesHelp" : null,
-  "estimatedRunTimeInSeconds" : 334343,
-  "estimatedRunTimeInSecondsHelp" : null,
-  "estimatedWallTimeInSeconds" : 0,
+  "estimatedWallTimeInSeconds" : 334343,
   "estimatedWallTimeInSecondsHelp" : null,
   "hasJobBeenSubmittedToScheduler" : false,
   "parameters" : [ {
@@ -49,7 +47,7 @@ Below is an example of a Job with all fields.  Under the example is a descriptio
   "workflow" : {
     "id" : 10,
     "name" : "workflowname",
-    "createDate" : 1431007475202,
+    "createDate" : 1431009608004,
     "version" : 2,
     "description" : "Contains description of workflow displayable to the user",
     "releaseNotes" : "Contains release notes for this release of Workflow",
@@ -61,7 +59,6 @@ Below is an example of a Job with all fields.  Under the example is a descriptio
     "workflowFileUploadURL" : null
   }
 }
-
 ```
 
 # Description of fields
