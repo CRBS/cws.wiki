@@ -189,7 +189,6 @@ Just pass **{}** since the **id** of the Job is passed in the URL.
 
 Example **CURL** call:
 ``` bash
-curl -X DELETE -H "Content-Type: application/json" \
--d '{}' \ 
+curl -X DELETE -H "Content-Type: application/json" \ 
 https://crbsworkflow.appspot.com/rest/jobs/123234
 ```
