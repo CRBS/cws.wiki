@@ -77,7 +77,7 @@ curl -X POST -H "Content-Type: application/json" \
 Updates an existing WorkspaceFile.  At the moment update lets caller update the **path** via a **query parameter**
 
 ##### Method: `POST`   
-##### Path: `/rest/workspacefiles/<WORKSPACEFILE_ID>?path=[]&size=[]&isfailed=[]`
+##### Path: `/rest/workspacefiles/<WORKSPACEFILE_ID>?path=[]&size=[]&isfailed=[]&deleted=[]`
 ##### Content-Type: `application/json`
 ##### Content: 
 
@@ -88,6 +88,7 @@ None
 * **path** Set to path where file resides on cluster or null if file is not synchronized
 * **size** Set to size of file or directory on cluster in bytes
 * **isfailed** Set to **true** if WorkspaceFile is from a failed Job otherwise **false** or omit.
+* **deleted** Set to **true** to set delete or **false** to undelete or omit to not touch it.
 
 ##### Return: `Json representation of WorkspaceFile with path` [Example return][4]
 ##### Error: `Returns 500 Internal Service Error`
