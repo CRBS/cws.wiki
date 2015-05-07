@@ -145,7 +145,7 @@ https://crbsworkflow.appspot.com/rest/jobs/1?status=Running&owner=bob&noparams=t
 ## Delete a Job
 
 Deletes a Job.  A Job can only be deleted if its output WorkspaceFile is **NOT** being used as input for
-any other Jobs.  By default the delete is a logical delete.  This job will return the status in [Json][deletereport]
+any other Jobs.  By default the delete is a logical delete.  This job will return the status in [Json][deletereport] format.
 
 ##### Method: `DELETE`   
 ##### Path: `/rest/jobs/<JOB ID>?permanentlydelete=[]`
