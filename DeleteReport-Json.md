@@ -1,6 +1,6 @@
-# DeleteWorkflowReport Json
+# DeleteReport Json
 
-Below is an example of a DeleteWorkflowReport.  Under the example is a description of every field.
+Below is an example of a DeleteReport.  Under the example is a description of every field.
 
 ```Json
 {
@@ -14,7 +14,7 @@ Below is an example of a DeleteWorkflowReport.  Under the example is a descripti
 
 ### id
 
-Id of Workflow that was being interacted with.
+Id of Object that was being interacted with.
 
 ### reason
 
