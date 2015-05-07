@@ -10,7 +10,7 @@
 |[Create a Workflow](#create-a-workflow) |  /rest/workflows |
 |[Get a Workflow](#get-a-workflow) | /rest/workflows/1234 |
 |[Get a list of Workflows](#get-a-list-of-workflows) | /rest/workflows |
-|[Delete a Workflow](#delete-a-workflow) | /rest/workflows |
+|[Delete a Workflow](#delete-a-workflow) | /rest/workflows/1234 |
 
 
 ## Create a Workflow
