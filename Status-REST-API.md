@@ -1,3 +1,4 @@
+[servicestatus]: /CAMERA/cws/wiki/ServiceStatus-Json
 | Call | Example URL |
 |------|-------------|
 |[Status](#status)| /rest/status |
@@ -11,7 +12,7 @@ Returns status of Application
 ##### Content-Type: `application/json`
 ##### Content: No content needed
 
-##### Return: `Json representation of ServiceStatus` 
+##### Return: `Json representation of ServiceStatus` [Example Json][servicestatus] 
 ##### Error: `Returns 500 Internal Service Error`
 
 Example **CURL** call:
