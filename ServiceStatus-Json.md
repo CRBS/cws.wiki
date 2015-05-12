@@ -1,0 +1,4 @@
+
+``` JSON
+{"applicationId":"REPLACE_WITH_YOUR_APPLICATION_NAME_FROM_GAE","blobStoreStatus":{"capability":{"packageName":"blobstore","name":"*"},"status":"ENABLED","scheduledDate":null},"dataStoreReadStatus":{"capability":{"packageName":"datastore_v3","name":"*"},"status":"ENABLED","scheduledDate":null},"dataStoreWriteStatus":{"capability":{"packageName":"datastore_v3","name":"write"},"status":"ENABLED","scheduledDate":null},"memCacheStatus":{"capability":{"packageName":"memcache","name":"*"},"status":"ENABLED","scheduledDate":null},"urlFetchStatus":{"capability":{"packageName":"urlfetch","name":"*"},"status":"ENABLED","scheduledDate":null},"applicationVersionId":"v1-26.1"}
+```
