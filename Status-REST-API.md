@@ -1,5 +1,6 @@
 | Call | Example URL |
 |------|-------------|
+|[Status](#status)| /rest/status |
 
 ## Status
 
