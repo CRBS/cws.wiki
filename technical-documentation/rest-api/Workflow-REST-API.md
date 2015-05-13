@@ -8,6 +8,7 @@
 | Call | Example URL |
 |------|-------------|
 |[Create a Workflow](#create-a-workflow) |  /rest/workflows |
+|[Update a Workflow](#update-a-workflow) | /rest/workflows/1234 |
 |[Get a Workflow](#get-a-workflow) | /rest/workflows/1234 |
 |[Get a list of Workflows](#get-a-list-of-workflows) | /rest/workflows |
 |[Delete a Workflow](#delete-a-workflow) | /rest/workflows/1234 |
