@@ -34,6 +34,25 @@ curl -X POST -H "Content-Type: application/json" \
 https://crbsworkflow.appspot.com/rest/workflows
 ```
 
+## Update a Workflow
+
+Updates version and delete status of Workflow
+
+##### Method: `POST`
+##### Path: `/rest/workflows/<WORKFLOW ID>?deleted=[]&resave=[]&version=[]`
+##### Content-Type: `application/json`
+##### Content:
+
+Just pass **{}** since the **id** of the Workflow is passed in the URL.  
+##### Query Parameters:
+
+* **deleted** Sets deletion value of Workflow.  **true** for deleted **false** if not.
+* **version** Sets version value of Workflow.  Should be a value >= 1
+
+##### Return: `Json representation of Workflow with changes` [Example return][1]
+##### Error: `Returns 500 Internal Service Error`
+
+
 ## Get a Workflow
 
 Obtains a single Workflow in [Json][1] format
