@@ -47,11 +47,17 @@ Just pass **{}** since the **id** of the Workflow is passed in the URL.
 ##### Query Parameters:
 
 * **deleted** Sets deletion value of Workflow.  **true** for deleted **false** if not.
+* **resave** If set to **true** workflow is resaved in data store.  Note: **deleted** and **version** are ignored if this is set to **true**
 * **version** Sets version value of Workflow.  Should be a value >= 1
 
 ##### Return: `Json representation of Workflow with changes` [Example return][1]
 ##### Error: `Returns 500 Internal Service Error`
 
+Example **Curl** call:
+``` bash
+curl -X POST -H "Content-Type: application/json" \
+-d '{}' http://localhost:8080/rest/workflows/123?deleted=true&version=3
+```
 
 ## Get a Workflow
 
