@@ -6,7 +6,7 @@
 [workflowjson]: Workflow-Json
 This page describes how to map Workflow Parameters to HTML Input fields.  Each [Workflow][workflowjson] can have multiple Parameters.
 
-* WARNING:  When annotating parameters in [Kepler][kepler] use all lowercase for parameter keywords ie: allowedworkspacefiletypes=foo..
+**WARNING:**  When annotating parameters in [Kepler][kepler] use all lowercase for parameter keywords ie: allowedworkspacefiletypes=foo..
 * NOTE:  When rendering the workflow to the user also be sure to let the user set a name for their job.  This value can be then used for the name field in the [Job][jobjson] 
 
 Below is a Parameter extracted from a [Workflow][workflowjson] in JSON format.
