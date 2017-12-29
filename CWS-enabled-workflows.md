@@ -25,3 +25,5 @@ This page contains a list of [Kepler][kepler] Workflows already designed and bui
 [CHM Image Dataset from MRC File](https://github.com/slash-segmentation/chmimagedatasetfrommrc)
 
 [CHM Train Workflow](https://github.com/slash-segmentation/chmtrainworkflow)
+
+[NBCR Data Import Workflow](https://github.com/slash-segmentation/nbcrdataimport)
