@@ -27,3 +27,5 @@ This page contains a list of [Kepler][kepler] Workflows already designed and bui
 [CHM Train Workflow](https://github.com/slash-segmentation/chmtrainworkflow)
 
 [NBCR Data Import Workflow](https://github.com/slash-segmentation/nbcrdataimport)
+
+[Export NBCR Data Workflow](https://github.com/slash-segmentation/exportdatanbcr)
