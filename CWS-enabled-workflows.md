@@ -2,6 +2,8 @@
 
 This page contains a list of [Kepler][kepler] Workflows already designed and built for CWS
 
+[Example Workflow](https://github.com/slash-segmentation/exampleworkflows)
+
 [CHM Training Dataset Workflow](https://github.com/slash-segmentation/chmtrainingdatasetworkflow)
 
 [NCMIR Data Import Workflow](https://github.com/slash-segmentation/ncmirdataimport)
