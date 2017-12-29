@@ -8,7 +8,7 @@ This tutorial provides instructions on how to create this ["Hello World"][1] [Ke
 
 ![Display Connected](technical-documentation/images/display_connected.png)
 
-**WARNING:**  When annotating parameters in [Kepler][kepler] use all lowercase for parameter keywords ie: allowedworkspacefiletypes=foo..
+**WARNING:**  When annotating parameters in [Kepler][3] use all lowercase for parameter keywords ie: allowedworkspacefiletypes=foo..
 
 ## Step 1  -- Initial setup
 
