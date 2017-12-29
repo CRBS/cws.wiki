@@ -18,3 +18,5 @@ This page contains a list of [Kepler][kepler] Workflows already designed and bui
 
 [CHM Image Dataset Workflow](https://github.com/slash-segmentation/chmimagedatasetworkflow)
 
+[MRC File Workflow](https://github.com/slash-segmentation/mrcfileworkflow)
+
