@@ -13,3 +13,5 @@ TODO: Write setup guide
 
 ### Install other workflows
 
+[Workflows already compatible with CWS](CWS-enabled-workflows)
+
