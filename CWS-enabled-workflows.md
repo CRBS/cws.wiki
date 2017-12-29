@@ -12,3 +12,9 @@ This page contains a list of [Kepler][kepler] Workflows already designed and bui
 
 [Segmenter Tiled Image Workflow](https://github.com/slash-segmentation/segmentertiledimage)
 
+[Single CHM Image Dataset Workflow](https://github.com/slash-segmentation/singlechmimagedataset)
+
+[CHM Workflow](https://github.com/slash-segmentation/chmworkflow)
+
+[CHM Image Dataset Workflow](https://github.com/slash-segmentation/chmimagedatasetworkflow)
+
